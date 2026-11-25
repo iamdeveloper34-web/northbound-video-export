@@ -1,0 +1,11 @@
+node_modules/
+*/cl/
+*/stills/
+*/r*.mp4
+*/r*.log
+*/base.mp4
+*/voice.f32
+*/bgm.f32
+*/*.m4a
+*.mp4
+!foot/**/*.mp4
