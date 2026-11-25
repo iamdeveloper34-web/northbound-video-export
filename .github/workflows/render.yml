@@ -2,7 +2,7 @@ name: render
 on:
   push:
     branches: [main]
-    paths: ['jobs/render.json']
+    paths: ['jobs/render.json', '.github/workflows/render.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -33,6 +33,7 @@ jobs:
     needs: plan
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
         r: ${{ fromJson(needs.plan.outputs.ranges) }}
     env:
@@ -56,7 +57,7 @@ jobs:
           m=$(python3 -c "print(round(($a+$b)/2*30)/30)")
           node render24.js video $a $m $EP/p${i}a.mp4 > a.log 2>&1 &
           node render24.js video $m $b $EP/p${i}b.mp4 > b.log 2>&1 &
-          wait; tail -2 a.log b.log
+          wait; tail -n 3 a.log b.log || true
           printf "file 'p${i}a.mp4'\nfile 'p${i}b.mp4'\n" > $EP/l.txt
           ffmpeg -v error -y -f concat -safe 0 -i $EP/l.txt -c copy part$(printf %02d $i).mp4
       - uses: actions/upload-artifact@v4
