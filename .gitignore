@@ -9,3 +9,4 @@ node_modules/
 */*.m4a
 *.mp4
 !foot/**/*.mp4
+__pycache__/

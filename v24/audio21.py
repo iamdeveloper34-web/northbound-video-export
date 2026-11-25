@@ -1,6 +1,6 @@
-import sys,json;sys.path.insert(0,'/home/claude/vid/sfx')
+import sys,json;sys.path.insert(0,__import__('os').path.join(__import__('os').environ.get('NB_ROOT','/home/claude/vid'),'sfx'))
 from mix import mix,typed
-D='/home/claude/vid/v24/'
+import os;D=os.path.join(os.environ.get('NB_ROOT','/home/claude/vid'),os.environ.get('EP','v24'))+'/'
 TL=json.load(open(D+'tl.json'));A=json.load(open(D+'anch.json'))['A']
 C=[(t,n,g) for t,n,g in TL['SX']]
 C+=typed(0.1,1.0,22)

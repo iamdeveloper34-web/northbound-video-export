@@ -1,4 +1,4 @@
-import numpy as np, subprocess, sys, json
+import os, numpy as np, subprocess, sys, json
 from scipy.io import wavfile
 from scipy.signal import butter, sosfilt
 SR=48000
@@ -8,7 +8,7 @@ def load(p):
 LIB={}
 def sfx(n):
     if n not in LIB:
-        sr,x=wavfile.read(f'/home/claude/vid/sfx/lib/{n}.wav');LIB[n]=x.astype(np.float32)/32767
+        sr,x=wavfile.read(os.path.join(os.environ.get('NB_ROOT','/home/claude/vid'),'sfx','lib',n+'.wav'));LIB[n]=x.astype(np.float32)/32767
     return LIB[n]
 def lp(x,f): return sosfilt(butter(2,f,btype='low',fs=SR,output='sos'),x,axis=0)
 def music(dur,pulse_ranges,seed=3):
@@ -29,7 +29,7 @@ def music(dur,pulse_ranges,seed=3):
     swell=0.75+0.25*np.sin(2*np.pi*t/31-1)
     m*=swell
     # heartbeat pulse in tense ranges
-    sr,p=wavfile.read('/home/claude/vid/sfx/lib/pulse.wav');p=p[:,0].astype(np.float32)/32767
+    sr,p=wavfile.read(os.path.join(os.environ.get('NB_ROOT','/home/claude/vid'),'sfx','lib','pulse.wav'));p=p[:,0].astype(np.float32)/32767
     for a,b in pulse_ranges:
         k=a
         while k<b:

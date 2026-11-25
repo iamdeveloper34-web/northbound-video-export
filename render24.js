@@ -1,4 +1,5 @@
 const http=require('http'),fs=require('fs'),path=require('path'),{spawn}=require('child_process');
+const EP=process.env.EP||'v24';
 const {chromium}=require('playwright');
 const mime={'.html':'text/html','.js':'application/javascript','.woff2':'font/woff2','.json':'application/json'};
 const srv=http.createServer((q,r)=>{const f=path.join(__dirname,decodeURIComponent(q.url.split('?')[0]));fs.readFile(f,(e,d)=>{if(e){r.writeHead(404);return r.end();}r.writeHead(200,{'Content-Type':mime[path.extname(f)]||'application/octet-stream'});r.end(d);});});
@@ -7,12 +8,12 @@ const srv=http.createServer((q,r)=>{const f=path.join(__dirname,decodeURICompone
   const mode=process.argv[2];
   const b=await chromium.launch({args:['--disable-web-security']});const pg=await b.newPage({viewport:{width:1920,height:1080}});
   pg.on('console',m=>console.log('PAGE:',m.text()));pg.on('pageerror',e=>console.log('ERR:',e.message));
-  await pg.goto(`http://127.0.0.1:${port}/v24/index.html`);await pg.evaluate(()=>window.ready);
-  if(mode==='dump'){fs.writeFileSync('v24/tl.json',JSON.stringify(await pg.evaluate(()=>window.TL)));console.log('dumped');}
+  await pg.goto(`http://127.0.0.1:${port}/${EP}/index.html`);await pg.evaluate(()=>window.ready);
+  if(mode==='dump'){fs.writeFileSync(EP+'/tl.json',JSON.stringify(await pg.evaluate(()=>window.TL)));console.log('dumped');}
   else if(mode==='stills'){
-    fs.mkdirSync('v24/stills',{recursive:true});
+    fs.mkdirSync(EP+'/stills',{recursive:true});
     for(const t of process.argv.slice(3).map(Number)){const t0=Date.now();await pg.evaluate(async t=>{await window.prepFrame(t);renderFrame(t);},t);
-      await pg.locator('canvas').screenshot({path:`v24/stills/t${String(t).padStart(6,'0')}.png`});console.log(t,Date.now()-t0,'ms');}
+      await pg.locator('canvas').screenshot({path:`${EP}/stills/t${String(t).padStart(6,'0')}.png`});console.log(t,Date.now()-t0,'ms');}
   } else {
     const [a,bnd,out]=[+process.argv[3],+process.argv[4],process.argv[5]];const fps=30;
     const ff=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-framerate',''+fps,'-c:v','mjpeg','-i','-','-c:v','libx264','-preset','veryfast','-crf','18','-pix_fmt','yuv420p',out],{stdio:['pipe','inherit','inherit']});
