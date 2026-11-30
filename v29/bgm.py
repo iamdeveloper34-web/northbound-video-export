@@ -11,7 +11,7 @@ prog=[(45,[57,60,64]),(41,[57,60,65]),(38,[57,62,65]),(40,[56,59,64])]
 L=np.zeros(N); R=np.zeros(N)
 seg=2*bar
 def env(n,a,r):
-    e=np.ones(n);ai=int(a*SR);ri=int(r*SR)
+    e=np.ones(n);ai=max(1,min(int(a*SR),n//2));ri=max(1,min(int(r*SR),n//2))
     e[:ai]=np.linspace(0,1,ai);e[-ri:]*=np.linspace(1,0,ri);return e
 k=0;pos=0.0
 while pos<END+1:
