@@ -1,6 +1,6 @@
 # Original synthesized cinematic news bed (no samples, no third-party music) + VO-ducking ("down/up")
 import numpy as np, subprocess, json, sys
-SR=44100; D='/home/claude/vid/v29/'
+SR=44100; import os;D=os.path.join(os.environ.get('NB_ROOT','/home/claude/vid'),os.environ.get('EP','v28'))+'/'
 END=json.load(open(D+'tl.json'))['END']; N=int(SR*(END+1))
 t=np.arange(N)/SR
 rng=np.random.default_rng(7)
