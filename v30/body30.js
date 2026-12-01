@@ -30,7 +30,7 @@ function flares(ll,t,t0,col='#ffdf6b'){if(t<t0)return;const [x,y]=pr(ll);for(let
 // ---------------- HOOK ----------------
 B('Two hundred sixty Russian warship','olf1',0,(t,l,s)=>{dim(.15);kin('260 RUSSIAN WARSHIP ESCORTS',W/2,H/2,t,s.t0+.15,s.t1,104,C.white,{ls:4});},{shk:[[.4,.25]]});
 B('Now NATO has sent an','awe',2,(t,l,s)=>{dim(.15);kin('NATO AWACS → LITHUANIA',W/2,H/2,t,s.t0+.1,s.t1,110,C.cyan,{ls:4});});
-S('The radar plane landed on',[23.4,55.89,6.6,7.6],(t,l,s)=>{hl('440',t,s.t0,C.cyan,'',{fa:.3});pin(PL.siau,t,s.t0+.3,C.cyan,90);site(PL.siau,'ŠIAULIAI','Air base · Lithuania',t,s.t0+.6,{dx:-260,dy:-150,col:C.cyan,size:32});photoCard('img_awacsph',W-430,330,560,t,s.t0+1.2,'LITHUANIAN AIR FORCE PHOTO');});
+S('The radar plane landed on',[23.4,55.89,6.6,7.6],(t,l,s)=>{hl('440',t,s.t0,C.cyan,'',{fa:.3});pin(PL.siau,t,s.t0+.3,C.cyan,90);site(PL.siau,'ŠIAULIAI','Air base · Lithuania',t,s.t0+.6,{dx:-260,dy:-150,col:C.cyan,size:32});photoCard('img_awacsph',W-430,330,560,t,s.t0+1.2,'LITHUANIAN AIR FORCE PHOTO · APRIL 2025 (ARCHIVE)');});
 S('From up there, it can',[21.5,57.2,5.2,5.4],(t,l,s)=>{natoAll(t,s.t0-1);radar(PL.siau,250,t,s.t0+.1,{n:16,hit:true});pin(PL.siau,t,s.t0,C.cyan,60);APX('Radar coverage illustrative');});
 S('Lithuania\'s Defense Minister, Robertas',[23.4,55.89,7.0,7.1],(t,l,s)=>{bg(.82);PP(t,s,W/2,H/2-110,150,'ph_kaunas','flag_lt','ROBERTAS KAUNAS','LITHUANIA’S DEFENSE MINISTER',s.t0+.1,C.cyan);});
 S('said it will let NATO',[23.4,55.89,7.1,7.2],(t,l,s)=>{bg(.82);photoCard('img_kam',W/2,H/2-40,1150,t,s.t0+.1,'LITHUANIAN DEFENCE MINISTRY · 30 NOV');chip('“DETECT THREATS EARLIER”',0,0,t,s.t0+.9,C.cyan);},{sx:[[0,'paper',-12]]});
