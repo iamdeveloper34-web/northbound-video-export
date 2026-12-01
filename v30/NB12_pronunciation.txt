@@ -1,0 +1,26 @@
+NB12 — NAMES TO TEST IN THE NEW TTS MODEL (script is plain text; only if one sounds wrong, tell me and I'll respell it)
+
+All together:
+AWACS, Šiauliai, Robertas Kaunas, Kira K, Primorsk, Bayreuth, Soobrazitelny, Gedser, Mette Frederiksen, Lars Løkke Rasmussen, Bornholm, Ivo Värk, Vaindloo, Ust-Luga, Kaliningrad, Alexander Stubb, Jonas Gahr Støre, Radosław Sikorski, Margus Tsahkna, Thomas Röwekamp, Alexander Voloshin, NATO, Pentagon
+
+How they should sound:
+AWACS — AY-wax
+Šiauliai — SHOW-lay
+Robertas Kaunas — ROH-ber-tas KOW-nas
+Primorsk — pree-MORSK
+Bayreuth — BY-roit
+Soobrazitelny — soh-ob-ra-ZEE-tel-nee
+Gedser — GESS-er
+Mette Frederiksen — MET-teh FREH-drik-sen
+Lars Løkke Rasmussen — lars LUR-keh RAS-moo-sen
+Bornholm — BORN-holm
+Ivo Värk — EE-vo VAIRK
+Vaindloo — VINE-dlo
+Ust-Luga — oost-LOO-ga
+Alexander Stubb — stoob
+Jonas Gahr Støre — YOO-nas gar STUR-eh
+Radosław Sikorski — ra-DOS-waf see-KOR-skee
+Margus Tsahkna — MAR-goos TSAHK-nah
+Thomas Röwekamp — RUR-veh-kamp
+Voloshin — vah-LOH-shin
+NATO — NAY-toe (not "Natto")
