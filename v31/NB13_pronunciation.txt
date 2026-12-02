@@ -1,0 +1,34 @@
+NB13 — hard words (paste in ElevenLabs to test)
+
+All together:
+Kyiv, Dnipro, Crompton, Klitschko, Cherkasy, Obolon, Burnham, Miliband, chargé d'affaires, Lublin, Rzeszow, Ustka, Ilyushin, transponder, Volodymyr Zelensky, Sobyanin, Vnukovo, Kaluga, Penza, Samara, Saratov, Bryansk, Azov, Iskander, Tver, Mark Rutte, Marco Rubio, Article Five
+
+One by one:
+Kyiv
+Dnipro
+Neil Crompton
+Vitali Klitschko
+Cherkasy
+Obolon
+Andy Burnham
+Ed Miliband
+chargé d'affaires
+Lublin
+Rzeszow
+Ustka
+Ilyushin twenty
+Volodymyr Zelensky
+Sergei Sobyanin
+Vnukovo
+Kaluga
+Penza
+Saratov
+Bryansk
+Azov
+Iskander
+Tver
+MiG thirty-one
+Mark Rutte
+Marco Rubio
+
+If any word sounds wrong, tell me and I'll respell it in the script.
