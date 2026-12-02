@@ -344,6 +344,7 @@ Object.assign(PL,{kyiv:[30.52,50.45],res:[30.515,50.452],obolon:[30.50,50.515],c
  bord7:[23.95,50.75],warsaw:[21.01,52.23],vilnius:[25.28,54.69],riga:[24.1,56.95],tallinn:[24.75,59.44],buch:[26.1,44.43]});
 Object.assign(HLR,{img_burn:[[60,191,1104,228],[62,367,367,404],[62,455,1097,492]],img_mil:[[60,279,974,316],[63,323,1128,360],[61,366,818,404]],img_rusemb:[[62,191,1094,228],[63,367,1025,404]],img_mod852:[[62,663,1132,700]],img_sob:[[63,443,1125,477],[63,531,1064,568]],img_pldm:[[62,663,1061,697],[63,751,1104,788],[62,795,1137,832]],img_dorsz:[[62,461,1059,498],[60,593,1116,630]]});
 Object.assign(FLAGOF,{'826':'flag_gb','804':'flag_ua','643':'flag_ru','616':'flag_pl','440':'flag_lt','428':'flag_lv','233':'flag_ee'});
+const _pc0=photoCard;photoCard=function(key,x,y,w,t,t0,src){return _pc0(key,x,y,w*(1+0.04*Math.max(0,Math.min(1,(t-t0)/7))),t,t0,src);};
 const BRG=[[30.535,50.488],[30.545,50.468],[30.556,50.452],[30.566,50.441],[30.572,50.428],[30.588,50.412],[30.598,50.395]];
 const EAST=['616','440','428','233','642'];
 function q2(str,src,t,s,col=C.white,size=74,y=H/2-30){kin(str,W/2,y,t,s.t0+.15,s.t1+.3,size,col,{ls:2});txt(src,W/2,y+62,{size:26,align:'center',a:A(t,s.t0+.6),color:C.amber,ls:3});}
@@ -403,7 +404,7 @@ S('The Russian embassy rejected the',[-0.19,51.509,11.0,11.2],(t,l,s)=>{bg(.85);
 B('It said Russian strikes are','kycc',0,(t,l,s)=>{dim(.55);q2('“ONLY MILITARY INFRASTRUCTURE”','Russian Embassy, London',t,s,C.white,70);});
 B('and that damage in Ukrainian','ky06',3,(t,l,s)=>{dim(.25);chip('BLAMES UKRAINE’S AIR DEFENCES',0,0,t,s.t0+.2,C.red);});
 
-S('Russia\'s defence ministry says its',[37.62,55.75,7.0,7.1],R_);
+B('Russia\'s defence ministry says its','kyc1',10,(t,l,s)=>{dim(.25);chip('RUSSIA: “WE DON’T ATTACK CIVILIAN TARGETS”',0,0,t,s.t0+.2,C.red);});
 S('So the two sides tell',[18,52,4.2,4.4],(t,l,s)=>{hl('826',t,s.t0,C.cyan,'',{fa:.3});hl('643',t,s.t0,C.red,'',{fa:.2});chip('TWO VERY DIFFERENT STORIES',0,0,t,s.t0+.3,C.white);});
 B('A building that belongs to','hquk',5,(t,l,s)=>{dim(.25);const t1=at('a nuclear-armed member of NATO');if(t>t1)chip('NUCLEAR-ARMED NATO MEMBER',0,0,t,t1,C.cyan);});
 // ---------------- POLAND ----------------
@@ -492,7 +493,7 @@ B('If diplomatic homes can be','ky03',0,(t,l,s)=>{dim(.2);});
 B('and every NATO mission still','hqb',10,(t,l,s)=>{dim(.2);chip('EVERY NATO MISSION MORE EXPOSED',0,0,t,s.t0+.2,C.red);});
 B('When one is damaged, even','ky12',0,(t,l,s)=>{dim(.15);});
 B('Britain has staff in that','ky09',2,(t,l,s)=>{dim(.2);});
-S('This time, the damage was',[30.515,50.452,10.8,10.6],(t,l,s)=>{dim(.4);chip('THIS TIME: MINOR DAMAGE',0,-50,t,s.t0+.1,C.cyan);const t1=at('Next time, there may be');if(t>t1)chip('NEXT TIME?',0,60,t,t1,C.red);});
+B('This time, the damage was','ky05',2,(t,l,s)=>{dim(.3);chip('THIS TIME: MINOR DAMAGE',0,0,t,s.t0+.1,C.cyan);const t1=at('Next time, there may be');if(t>t1)chip('NEXT TIME?',0,0,t,t1,C.red);});
 B('And that is the question','ky10',0,(t,l,s)=>{dim(.2);});
 B('If the attacks on Kyiv','nov20a',0,(t,l,s)=>{dim(.15);});
 B('the risk to the diplomats,','ky07',0,(t,l,s)=>{dim(.2);chip('DIPLOMATS · AID WORKERS · CONTRACTORS',0,0,t,s.t0+.3,C.amber);});
@@ -501,7 +502,7 @@ B('Here is what we will','plfb',0,(t,l,s)=>{dim(.3);},{sx:[[0,'whoosh_long',-20]
 S('First, London.',[-0.13,51.505,9.6,10],(t,l,s)=>{tag('1 · LONDON',t,s.t0,C.amber);pin(PL.london,t,s.t0+.2,C.cyan,70);const t1=at('new sanctions, or more air');if(t>t1)chip('SANCTIONS? AIR DEFENCE FOR KYIV?',0,0,t,t1,C.cyan);});
 S('If it now announces new',[-0.14,51.51,10.6,10.9],R_);
 
-B('Second, Poland\'s skies.','plpt',0,(t,l,s)=>{dim(.2);tag('2 · POLAND’S SKIES',t,s.t0,C.amber);});
+B('Second, Poland\'s skies.','migb',2,(t,l,s)=>{dim(.2);tag('2 · POLAND’S SKIES',t,s.t0,C.amber);});
 B('Every large Russian strike on','plfb',12,(t,l,s)=>{dim(.15);});
 S('If a missile or drone',[23.5,51,6.0,6.3],(t,l,s)=>{hl('616',t,s.t0-1,C.cyan,'',{fa:.22});strike([26.5,50.6],[22.8,51.0],t,s.t0+.2,2.2,{png:'khside',L:100,bend:.05,col:C.red});const t1=at('the question of NATO\'s red');if(t>t1)chip('RED LINES: NO LONGER THEORETICAL',0,0,t,t1,C.red);APX('Illustrative');});
 B('the question of NATO\'s red','tko',8,(t,l,s)=>{dim(.25);chip('RED LINES: NO LONGER THEORETICAL',0,0,t,s.t0+.2,C.red);});
