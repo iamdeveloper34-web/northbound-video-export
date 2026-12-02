@@ -50,6 +50,10 @@ Object.assign(V,{
  hqw:['foot/nb13/hq_wide.mp4','Allied flags at NATO Headquarters, Brussels (archive) · NATO / DVIDS (public domain)'],
  hqro:['foot/nb13/hq_ro.mp4','Allied flags at NATO Headquarters, Brussels (archive) · NATO / DVIDS (public domain)'],
  hqlv:['foot/nb13/hq_lv.mp4','Allied flags at NATO Headquarters, Brussels (archive) · NATO / DVIDS (public domain)'],
+ brg:['foot/nb13/bridge.mp4','Park Bridge over the Dnipro, Kyiv (archive) · Vadiko / Wikimedia Commons, CC BY-SA 4.0'],
+ aug25:['foot/nb13/aug25.mp4','Russian strike on Kyiv, 28 Aug 2025 (archive) · surveillance camera, public domain (Wikimedia Commons)'],
+ nov20a:['foot/nb13/nov20a.mp4','Kyiv after a Russian attack, 20 Nov 2026 (archive) · State Emergency Service of Ukraine, CC BY 4.0'],
+ nov20b:['foot/nb13/nov20b.mp4','Kyiv after a Russian attack, 20 Nov 2026 (archive) · State Emergency Service of Ukraine, CC BY 4.0'],
  tko:['foot/nb13/tko.mp4','NATO fighter jets on air policing duty (archive, illustrative) · NATO / DVIDS (public domain)']});
 Object.assign(PL,{kyiv:[30.52,50.45],res:[30.515,50.452],obolon:[30.50,50.515],cherk:[32.06,49.44],cdam:[32.13,49.47],london:[-0.127,51.507],rusemb:[-0.191,51.509],
  lublin:[22.71,51.24],rzeszow:[22.02,50.11],ustka:[16.86,54.58],il20:[16.9,55.03],kalin:[20.51,54.71],brussels:[4.42,50.88],
@@ -74,14 +78,14 @@ B('Sir Neil Crompton, Britain\'s ambassador','crc',0,(t,l,s)=>{dim(.15);const t1
 
 S('But a Russian attack had',[14,52,4.4,4.6],(t,l,s)=>{hl('826',t,s.t0,C.cyan,'',{fa:.3});hl('643',t,s.t0,C.red,'',{fa:.14});pin(PL.kyiv,t,s.t0+.3,C.red,70);strike(PL.london,PL.kyiv,t,s.t0+.6,1.2,{col:C.cyan,noHit:true,bend:.12,dash:[10,8]});tag('NATO COUNTRY’S AMBASSADOR',t,s.t0+.9,C.cyan);});
 B('And the morning was only','kycb',0,(t,l,s)=>{dim(.15);});
-S('Within hours, every bridge across',[30.56,50.44,9.3,9.6],(t,l,s)=>{bridges(t,s.t0+.3);kin('EVERY BRIDGE CLOSED',W/2,220,t,s.t0+.3,s.t1+.3,90,C.white,{ls:3});APX('Bridge positions approximate');});
+B('Within hours, every bridge across','brg',3,(t,l,s)=>{dim(.2);kin('EVERY BRIDGE CLOSED',W/2,H/2-30,t,s.t0+.2,s.t1+.3,110,C.white,{ls:4});});
 B('Ukraine\'s air force warned that','pata',0,(t,l,s)=>{dim(.15);chip('BALLISTIC MISSILES INBOUND',0,0,t,s.t0+.5,C.red);});
 B('Across the border in Poland,','migt',0,(t,l,s)=>{dim(.15);const t1=at('two airports stopped all flights');if(t>t1)chip('POLAND: JETS UP · 2 AIRPORTS SHUT',0,0,t,t1,C.amber);});
 // ---------------- THE DAY ----------------
 B('Here is how that day','ky04',0,(t,l,s)=>{dim(.3);kin('DECEMBER 1',W/2,H/2-40,t,s.t0+.3,s.t1+.3,150,C.white,{ls:10});},{sx:[[0,'whoosh_long',-20]]});
 S('Just after ten in the',[38,49.5,4.6,4.9],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.15});hl('643',t,s.t0-1,C.red,'',{fa:.12});[0,1,2].forEach(i=>strike([PL.engels[0]+i*.6,PL.engels[1]-i*.4],PL.kyiv,t,s.t0+.3+i*.4,3.4,{png:'khside',L:110,bend:.1,noHit:true}));clockT('10:00',W-300,180,t,s.t0+.2,C.amber);APX('Illustrative routes');});
 B('Attacks in daylight are rare.','kyca',3,(t,l,s)=>{dim(.25);kin('IN DAYLIGHT',W/2,H/2-30,t,s.t0+.1,s.t1+.3,150,C.amber,{ls:8});});
-S('Russia usually strikes Kyiv in',[30.52,50.45,8.3,8.0],(t,l,s)=>{night(.62);kyivDr(t,s.t0,6);chip('USUALLY: AT NIGHT',0,0,t,s.t0+.4,C.cyan);APX('Illustrative');});
+B('Russia usually strikes Kyiv in','nov20b',1,(t,l,s)=>{dim(.15);chip('USUALLY: AT NIGHT',0,0,t,s.t0+.4,C.cyan);});
 B('This time, the sirens sounded','ky08',2,(t,l,s)=>{dim(.25);siren(W/2,200,A(t,s.t0,.3),t);chip('SIRENS ON A WORK AND SCHOOL DAY',0,0,t,s.t0+.3,C.red);});
 S('Police closed every bridge in',[30.565,50.445,10.0,10.4],(t,l,s)=>{BRG.forEach((p,i)=>ping(p,t,s.t0+i*.15,C.amber,40));bridges(t,s.t0+.9);APX('Bridge positions approximate');});
 S('Mayor Vitali Klitschko said the',[30.565,50.445,10.4,10.5],(t,l,s)=>{bg(.82);PP(t,s,W/2,H/2-110,150,'ph_klitschko','flag_ua','VITALI KLITSCHKO','MAYOR OF KYIV',s.t0+.1,C.cyan);const t1=at('the bridges themselves could be');if(t>t1)chip('“THE BRIDGES ARE THE TARGETS”',0,0,t,t1,C.amber);});
@@ -145,7 +149,7 @@ B('If you want to know','shel',2,(t,l,s)=>{dim(.3);chip('SUBSCRIBE · NORTHBOUND
 B('We follow every move between','shel',14,(t,l,s)=>{dim(.25);});
 // ---------------- NOT THE FIRST TIME ----------------
 B('This is not the first','ky07',3,(t,l,s)=>{dim(.35);kin('NOT THE FIRST TIME',W/2,H/2-30,t,s.t0+.2,s.t1+.3,110,C.white,{ls:5});},{sx:[[0,'whoosh_long',-20]]});
-S('In August last year, a',[30.52,50.44,9.2,9.5],(t,l,s)=>{night(.3);kin('AUG 28, 2025',W/2,200,t,s.t0+.1,s.t1+.3,100,C.white,{ls:6});[[30.49,50.45,'BRITISH COUNCIL'],[30.535,50.43,'EU MISSION']].forEach((p,i)=>{const t1=at(i?'and the European Union\'s mission':'the British Council office')+.1;ping([p[0],p[1]],t,t1,C.red,50);site([p[0],p[1]],p[2],'Damaged',t,t1+.2,{dx:i?60:-320,dy:i?110:-120,col:C.red,size:26});});APX('Positions approximate');});
+B('In August last year, a','aug25',0,(t,l,s)=>{dim(.15);const t1=at('the British Council office in'),t2=at('and the European Union\'s mission');if(t>t2)chip('EU MISSION DAMAGED',0,0,t,t2,C.red);else if(t>t1)chip('BRITISH COUNCIL DAMAGED',0,0,t,t1,C.red);});
 S('Britain summoned Russia\'s ambassador then',[-0.13,51.505,10.6,10.9],(t,l,s)=>{pin(PL.london,t,s.t0,C.cyan,70);chip('2025: UK SUMMONED RUSSIA’S AMBASSADOR',0,0,t,s.t0+.3,C.cyan);});
 S('Now it has happened again,',[30.515,50.452,10.6,10.9],(t,l,s)=>{resPin(t,s.t0);chip('2026: THE AMBASSADOR’S HOME',0,0,t,s.t0+.5,C.red);APX('Location approximate');});
 S('There is another detail Ukraine',[30.52,50.45,8,8.1],(t,l,s)=>{bg(.82);PP(t,s,W/2,H/2-110,150,'ph_zel','flag_ua','VOLODYMYR ZELENSKY','PRESIDENT OF UKRAINE',s.t0+.1,C.cyan);});
@@ -208,7 +212,7 @@ B('When one is damaged, even','ky12',0,(t,l,s)=>{dim(.15);});
 B('Britain has staff in that','ky09',2,(t,l,s)=>{dim(.2);});
 S('This time, the damage was',[30.515,50.452,10.8,10.6],(t,l,s)=>{dim(.4);chip('THIS TIME: MINOR DAMAGE',0,-50,t,s.t0+.1,C.cyan);const t1=at('Next time, there may be');if(t>t1)chip('NEXT TIME?',0,60,t,t1,C.red);});
 B('And that is the question','ky10',0,(t,l,s)=>{dim(.2);});
-S('If the attacks on Kyiv',[33,51,5.4,5.6],(t,l,s)=>{[0,1,2].forEach(i=>bmAttack([PL.kursk[0]+i*.3,PL.kursk[1]],PL.kyiv,t,s.t0+.2+i*.4,{dur:2.2}));const t1=at('the risk to the diplomats');if(t>t1)chip('DIPLOMATS · AID WORKERS · CONTRACTORS',0,0,t,t1,C.amber);APX('Illustrative');});
+B('If the attacks on Kyiv','nov20a',0,(t,l,s)=>{dim(.15);});
 B('the risk to the diplomats,','ky07',0,(t,l,s)=>{dim(.2);chip('DIPLOMATS · AID WORKERS · CONTRACTORS',0,0,t,s.t0+.3,C.amber);});
 // ---------------- WATCH LIST ----------------
 B('Here is what we will','plfb',0,(t,l,s)=>{dim(.3);},{sx:[[0,'whoosh_long',-20]]});
