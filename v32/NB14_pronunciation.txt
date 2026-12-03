@@ -1,24 +1,18 @@
 NB14 — hard words (paste in ElevenLabs to test)
 
 All together:
-Kalibr, Kh-101, Nowy Lipowiec, Rudnik nad Sanem, Molodycz, Gripen, Rzeszow, Swidnik, Lublin, Nowa Deba, Donald Tusk, Mark Rutte, Tarnawa-Kolonia, Ilyushin, transponder, Radoslaw Sikorski, Kyrylo Budanov, Johann Wadephul, Elina Valtonen, Marco Rubio, metastasizing, Dmitry Peskov
+Kh-101, Rzeszow, Radoslaw Sikorski, Cezary Tomczyk, Johann Wadephul, Elina Valtonen, Marco Rubio, metastasizing, Dmitry Peskov, Jens Stoltenberg, Andrii Sybiha, Mark Rutte
 
 One by one:
-Kalibr
 Kh-101
-Nowy Lipowiec
-Rudnik nad Sanem
-Molodycz
-Gripen
 Rzeszow
-Swidnik
-Nowa Deba
-Tarnawa-Kolonia
 Radoslaw Sikorski
-Kyrylo Budanov
+Cezary Tomczyk
 Johann Wadephul
 Elina Valtonen
-Dmitry Peskov
 metastasizing
+Dmitry Peskov
+Jens Stoltenberg
+Andrii Sybiha
 
-Tip: if "Kh-101" is read wrongly, tell me and I'll write it as "K-H one-oh-one" in the script.
+Tip: if "Kh-101" or "Sybiha" comes out wrong, tell me and I'll respell it in the script (e.g. "K-H one-oh-one", "Sybeeha").
