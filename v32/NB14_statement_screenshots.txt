@@ -1,0 +1,54 @@
+NB14 — STATEMENT SCREENSHOTS (documentary style: screenshot as proof + exact line highlighted in yellow + speaker's photo in a circle)
+
+How to take them: open the link, screenshot the part that shows the headline/outlet name and the paragraph with the quote (desktop browser, no pop-ups). Send them as PNG with the file name below. I'll crop, add the yellow highlight on the exact words, and put the speaker's round photo beside it.
+(The cloud editor can't open news websites itself, so the screenshots have to come from you. If one link is blocked or paywalled, skip it; I'll use a plain "source card" with the outlet name, date and exact quote instead.)
+
+1. ss_rubio.png — Marco Rubio
+   https://www.euronews.com/2026/12/02/rubio-says-not-controversial-if-poland-wants-to-shoot-down-russian-missiles-over-ukraine
+   Highlight: "If you fire a missile at a country, that country has a right to shoot that missile down"
+   (also fine: https://www.yahoo.com/news/politics/articles/dont-see-why-controversial-rubio-022906041.html — "I don't know why that would be controversial")
+
+2. ss_rubio2.png — Rubio warning
+   https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in
+   Highlight: the line about the war spreading / "emergency level"
+
+3. ss_rutte.png — Mark Rutte
+   https://english.nv.ua/nation/nato-divided-over-poland-s-plan-to-down-russian-missiles-50664228.html
+   Highlight: "The thing is, there is no consensus on this."
+
+4. ss_wadephul.png — Johann Wadephul (Germany)
+   https://clashreport.com/world/articles/germany-nato-shoot-down-russian-missiles-ukraine-64jvp5tcdcu
+   Highlight: "not more and not less" and "firmness, clarity, and also proportionality are the right answer"
+
+5. ss_sikorski.png — Radoslaw Sikorski
+   (same Euronews link as #1)
+   Highlight: "we should anticipate how to neutralise threats, not just to wait for them"
+
+6. ss_tomczyk.png — Cezary Tomczyk (no-fly zone)
+   https://notesfrompoland.com/2026/11/25/poland-plans-no-fly-zone-on-eastern-border-to-aid-downing-of-Russian-missiles/
+   Highlight: the no-fly zone paragraph ("a dozen or a few dozen kilometres from the border")
+
+7. ss_stoltenberg.png — Stoltenberg 2024 (same Notes from Poland page as #6)
+   Highlight: "becoming part of the conflict"
+
+8. ss_peskov.png — Dmitry Peskov
+   https://www.newsquawk.com/headlines/russias-peskov-says-the-potential-decision-of-poland-to-shoot-down-drones-over-ukraine-is-a-confrontational-move
+   Highlight: "confrontational"
+
+9. ss_zalewski.png — Pawel Zalewski (drone sent on purpose)
+   https://www.eurointegration.com.ua/eng/news/2026/11/24/7250664/
+   Highlight: the line that Russia deliberately sent the drone
+
+10. ss_valtonen.png — Finland & Iceland
+    https://kyivindependent.com/finland-iceland-ready-to-discuss-polish-proposal-to-intercept-russian-missiles-over-ukraine/
+    Highlight: Iceland "interesting ... something we should not exclude" and Finland "open to new ideas"
+
+11. ss_wadephul_embassy.png — Wadephul after the German embassy was hit
+    https://en.h.ua/2026/12/02/russian-drone-damages-german-embassy-in-kyiv
+    Highlight: "Putin is attacking not only Ukraine but also its supporters in Europe"
+
+12. ss_bloomberg.png — some allies backed Poland (optional; Bloomberg may be paywalled)
+    https://kyivindependent.com/poland-plans-no-fly-zone-near-ukraine-border-asks-nato-to-intercept-russian-missiles-over-ukraine/
+    Highlight: the Bloomberg / ambassadors meeting line
+
+PORTRAITS for the round photo (from the footage request): Rubio, Rutte, Wadephul, Sikorski, Tomczyk, Stoltenberg, Peskov, Zalewski, Valtonen, Sybiha.
