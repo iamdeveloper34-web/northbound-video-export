@@ -6,7 +6,8 @@ Poland Asks NATO To Shoot Down Russian Missiles Over Ukraine — Now The Kremlin
 
 UPLOAD TIME: about 7 PM PKT (9 AM New York, 2 PM London). Change the title only after 24–48 hours, and only once.
 
-THUMBNAIL: thumbnb14/A_HD.jpg ("SHOOT THEM DOWN OVER UKRAINE?", locked white-banner + BREAKING + compass style). Backup: thumbnb14/B_HD.jpg ("NATO SPLIT OVER POLAND'S PLAN").
+THUMBNAIL (owner's new image, Putin / missile wreck / Tusk): thumbnb14/C_HD.jpg ("SHOOT THEM DOWN OVER UKRAINE?") or thumbnb14/D_HD.jpg ('KREMLIN: "CONFRONTATIONAL"'), locked white-banner + BREAKING + compass style.
+Earlier F-16 versions: thumbnb14/A_HD.jpg, thumbnb14/B_HD.jpg.
 
 
 DESCRIPTION
@@ -56,7 +57,7 @@ Poland NATO missiles, shoot down Russian missiles over Ukraine, Poland no-fly zo
 
 
 YOUTUBE SETTINGS
-- Altered or synthetic content: YES. The thumbnail is an AI-made image showing real people (Vladimir Putin and Radoslaw Sikorski) and a Polish F-16 with a missile that did not happen. The video uses real footage, official photos (cropped only) and real news screenshots; the hook animation and maps are labelled illustrations.
+- Altered or synthetic content: YES. The thumbnail is an AI-made image showing real people (Vladimir Putin and Donald Tusk; the F-16 version shows Putin and Radoslaw Sikorski) and an AI-made missile wreck scene. The video uses real footage, official photos (cropped only) and real news screenshots; the hook animation and maps are labelled illustrations.
 - Category: News & Politics. Language: English.
 
 PINNED COMMENT (suggestion)
