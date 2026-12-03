@@ -1,0 +1,39 @@
+NB14 — FOOTAGE / PHOTOS YOU PROVIDE (rule: photos/clips of public figures come from you)
+Title: "Poland Asks NATO To Shoot Down Russian Missiles Over Ukraine — Now The Kremlin Calls It Confrontational"
+Official sources only: governments, ministries, armed forces, NATO, official X/Telegram/YouTube.
+NO news channels or agencies (CNN, Reuters, AP, AFP, BBC, Sky, DW, Al Jazeera, Fox, RT, TASS, TVP news). NO logos (mic logos in doorstep clips will be cropped).
+English text wherever possible.
+
+MUST HAVE (first 30 seconds need real footage — retention lesson)
+A1. Polish Air Force F-16s / MiG-29s taking off, flying, or firing (Polish MoD / Operational Command official video). NEW clips only, not the NATO/DVIDS ones we used in NB13.
+A2. Polish air defence: Patriot ("Wisla") or NAREW launchers, radars (Polish MoD official video or photos).
+A3. NATO foreign ministers' meeting, Brussels, 2 Dec 2026 (nato.int multimedia): arrivals, meeting room, family photo.
+A4. Short real-voice clips (3–4 sec each, official sources only):
+    - Marco Rubio, Brussels 2 Dec: "If you fire a missile at a country, that country has a right to shoot that missile down" (state.gov or NATO video)
+    - Mark Rutte doorstep: "there is no consensus on this" (NATO)
+    - Radoslaw Sikorski: "we should anticipate how to neutralise threats, not just to wait for them" (Polish MFA official)
+A5. Official screenshots (crop only, no edits):
+    - Polish Defence Ministry / Cezary Tomczyk post about the eastern no-fly zone (25 Nov)
+    - Radoslaw Sikorski's post on shooting down missiles over Ukraine as self-defence
+    - German Foreign Office post after the German embassy in Kyiv was damaged (2 Dec)
+    - Kremlin / Peskov statement on Poland, 3 Dec (kremlin.ru or official Telegram only, not TASS/RT)
+A6. Portraits (official, clear face): Marco Rubio, Mark Rutte, Radoslaw Sikorski, Cezary Tomczyk, Johann Wadephul, Elina Valtonen, Dmitry Peskov, Andrii Sybiha. Optional: Jens Stoltenberg, Donald Tusk.
+
+OPTIONAL
+B1. German embassy in Kyiv damage, 2 Dec (German Foreign Office / DSNS / Kyiv city official photos). No gore.
+B2. Polish eastern border with Ukraine: border posts, fence, radar towers (Polish Border Guard official).
+B3. Thumbnail image (AI ok). Rule #14: Poland has only ASKED; nothing has been shot down over Ukraine yet. So no big explosion presented as fact.
+    Idea: Polish F-16 with a Russian cruise missile ahead of it, Polish/Ukrainian border line below, Putin on one side and Sikorski (or Rutte) on the other.
+    AI image of real people -> YouTube "Altered or synthetic content" = YES.
+
+I WILL FIND MYSELF (public domain / CC, nothing reused from NB13 or earlier):
+- New DVIDS clips: NATO air policing and Patriot units in Poland, F-16 / F-35 over the eastern flank, NATO HQ / ministerial B-roll if posted, State Department Rubio B-roll
+- PNG cutouts (Kh-101 cruise missile, F-16, Patriot) for the "Picture it" hook animation
+- Maps: Poland's eastern border + no-fly zone strip, Rzeszow, Kyiv, Brussels
+
+EDITING LESSONS APPLIED
+1. First 10–15 s = action: hook animation (radar lock -> F-16 fires -> missile destroyed over Ukraine), then real jet footage.
+2. No mid-video subscribe line in the VO; short on-screen overlay only.
+3. Maps never more than ~15 s without footage; each map scene max 2 times.
+4. One text at a time; English screenshots with slow zoom; no frozen frames.
+5. Full still sheets sent to you BEFORE the cloud render; per-second QA after.
