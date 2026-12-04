@@ -6,7 +6,7 @@ Russia Hits Ukraine's Grid 40 Times In 3 Days. Now Ukraine's Drones Hit Its Expl
 
 UPLOAD TIME: about 7 PM PKT (9 AM New York, 2 PM London). Change the title only after 24–48 hours, and only once.
 
-THUMBNAIL: thumbnb15/B_HD.jpg ("UKRAINE HITS THE EXPLOSIVES PLANT") — backup thumbnb15/A_HD.jpg ("40 STRIKES IN 3 DAYS"). Locked white-banner + BREAKING + compass style.
+THUMBNAIL: thumbnb15/C_HD.jpg ("UKRAINE HITS THE EXPLOSIVES PLANT", owner image: Putin / plant fire / Zelensky). Backup: thumbnb15/D_HD.jpg ("40 STRIKES IN 3 DAYS — THEN THIS"). Earlier versions: B_HD.jpg, A_HD.jpg. Locked white-banner + BREAKING + compass style.
 
 
 DESCRIPTION
@@ -55,7 +55,7 @@ Russia Ukraine war, Ukraine blackout, Russia strikes Ukraine energy, Ukraine pow
 
 
 YOUTUBE SETTINGS
-- Altered or synthetic content: YES. The thumbnail is an AI-made realistic image (a Ukrainian city in blackout and a Russian industrial plant with drones) that does not show a real place or moment. The video uses real footage, real news screenshots and labelled map illustrations.
+- Altered or synthetic content: YES. The thumbnail is an AI-made image showing real people (Vladimir Putin and Volodymyr Zelensky) and an AI-made factory fire that is not real footage of the Sverdlov plant. The video uses real footage, real news screenshots and labelled map illustrations.
 - Category: News & Politics. Language: English.
 
 PINNED COMMENT (suggestion)
