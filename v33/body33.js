@@ -18,6 +18,9 @@ Object.assign(V,{
  rumod:['foot/nb15/rumod.mp4','Russian MoD footage — Russian aerial bomb strikes'],
  kbr1:['foot/nb15/kbr1.mp4','SBU strike on the Crimean Bridge, 17 Nov 2026 · Security Service of Ukraine'],
  kbr2:['foot/nb15/kbr2.mp4','SBU strike on the Crimean Bridge, 17 Nov 2026 · Security Service of Ukraine'],
+ icpt2:['foot/nb15/icpt2.mp4','Interceptor-drone footage · Ukrainian Air Force'],
+ sky:['foot/nb15/sky.mp4','Air defence intercept, Ukraine (archive) · Ukrainian Air Force'],
+ kbr3:['foot/nb15/kbr3.mp4','SBU strike on the Crimean Bridge, 17 Nov 2026 · Security Service of Ukraine'],
  dz:['foot/nb15/dz.mp4','Dzerzhinsk, night of 4 Dec 2026 · social media video, unverified']});
 Object.assign(HLR,HL33);
 const Q3={dz:[43.40,56.245],yug:[43.22,56.285],nn:[44.00,56.33],nnair:[43.78,56.23],mos:[37.62,55.75],
@@ -38,9 +41,9 @@ function hookRoute(t,t0){drones(Q3.launch,Q3.dz,t,t0,5,{dur:3.4,sp:.5,gap:.3,noH
 // ---------------- HOOK ----------------
 B('Russia hits Ukraine\'s grid forty','zap4',0,(t,l,s)=>{dim(.42);counter(40,W/2,H/2-40,t,s.t0+.2,s.t0+1.6,{size:200,color:C.red,suf:' STRIKES'});txt('ON UKRAINE’S GRID · 3 DAYS',W/2,H/2+70,{size:44,align:'center',a:A(t,s.t0+.8),color:C.white,ls:6});});
 B('Now Ukraine\'s drones hit its','dz',7.6,(t,l,s)=>{dim(.1);chip('DZERZHINSK, RUSSIA · 4 DEC',0,330,t,s.t0+.2,C.red);});
-S('Two in the morning, Thursday,',[39.5,54.0,4.8,5.0],(t,l,s)=>{hl('643',t,s.t0-1,C.red,'',{fa:.12});ruler(Q3.launch,Q3.dz,'~730 KM',t,s.t0+.2,C.cyan);clockT('02:00',W-260,200,t,s.t0+.1,C.white);});
-S('In the Russian city of',[43.35,56.25,9.6,10.0],(t,l,s)=>{night(.4);site(Q3.dz,'DZERZHINSK','Nizhny Novgorod region',t,s.t0+.2,{col:C.red});radar(Q3.dz,120,t,s.t0+.3,{n:1,col:C.red});});
-S('Then the explosions start.',[43.40,56.245,11.6,12.0],(t,l,s)=>{night(.45);[0,.6,1.3].forEach(d=>{ping(Q3.dz,t,s.t0+d,C.amber,90);});fireG(...pr(Q3.dz),90,t,A(t,s.t0+.2,.3));APX('Illustration — location of reported strike');},{shk:[[.2,.8],[.8,.6]]});
+S('Two in the morning, Thursday,',[39.5,54.0,4.8,5.0],(t,l,s)=>{hl('643',t,s.t0-1,C.red,'',{fa:.1});hl('804',t,s.t0-1,C.amber,'',{fa:.12});ruler(Q3.launch,Q3.dz,'~730 KM FROM UKRAINE',t,s.t0+.2,C.cyan);pin(Q3.mos,t,s.t0+.6,C.white,50);cname([37.62,55.35],'MOSCOW',t,s.t0+.6,{size:26});site(Q3.dz,'DZERZHINSK','~400 km east of Moscow',t,s.t0+1.2,{col:C.red,dx:150,dy:-90});clockT('02:00',W-260,200,t,s.t0+.1,C.white);});
+S('In the Russian city of',[43.6,56.28,9.0,9.4],(t,l,s)=>{night(.4);site(Q3.dz,'DZERZHINSK','Chemical & explosives industry city',t,s.t0+.2,{col:C.red,dx:-240,dy:-110});radar(Q3.dz,120,t,s.t0+.3,{n:1,col:C.red});pin(Q3.nn,t,s.t0+.7,C.white,50);cname([44.0,56.4],'NIZHNY NOVGOROD',t,s.t0+.7,{size:24});cname([43.75,56.17],'OKA RIVER',t,s.t0+1.1,{size:20,col:'rgba(140,200,255,.9)'});});
+B('Then the explosions start.','dz',9.3,(t,l,s)=>{dim(.1);chip('EXPLOSIONS · DZERZHINSK',0,330,t,s.t0+.2,C.red);});
 S('Residents film fire over the',[43.40,56.245,12.2,12.5],(t,l,s)=>{night(.35);fireG(...pr(Q3.dz),100,t,1);site(Q3.dz,'SVERDLOV PLANT','Explosives maker · Dzerzhinsk',t,s.t0+.3,{col:C.red,dx:-200,dy:-140});APX('Satellite map · location only');});
 S('Fourteen kilometres away, more blasts,',[43.31,56.265,11.0,11.2],(t,l,s)=>{night(.35);fireG(...pr(Q3.dz),60,t,.7);ruler(Q3.dz,Q3.yug,'14 KM',t,s.t0+.2,C.amber);site(Q3.yug,'YUGANETS ARSENAL','Defence Ministry (approx. location)',t,s.t0+1,{col:C.amber,dx:-220,dy:-120});ping(Q3.yug,t,s.t0+1.2,C.amber,80);},{shk:[[1.3,.6]]});
 S('Russia\'s Defence Ministry says three',[40,54,4.2,4.4],(t,l,s)=>stmt('img_ss_mod332',null,null,'','',t,s,C.red,{src:'DPA VIA YAHOO NEWS'}));
@@ -51,12 +54,12 @@ B('And what happens next could','rep1',13,(t,l,s)=>{dim(.2);});
 // ---------------- WHAT RUSSIA IS HITTING ----------------
 S('Here is what Russia is',[33.0,49.0,5.6,5.8],(t,l,s)=>{grid3(t,s.t0,.28);kin('THE BLACKOUT WAR',W/2,H/2-30,t,s.t0+.2,s.t1+.3,120,C.white,{ls:8});},{sx:[[0,'whoosh_long',-20]]});
 S('On Wednesday, Ukraine\'s energy minister,',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_shmyhal40','ph_shmyhal','flag_ua','DENYS SHMYHAL','UKRAINE’S ENERGY MINISTER',t,s,C.amber,{src:'LB.UA'}));
-S('In the first three days',[31.8,48.9,5.8,6.0],(t,l,s)=>{hl('804',t,s.t0-1,C.amber,'',{fa:.12});alerts(t,s.t0+.1,C.red);counter(40,W-300,230,t,s.t0+.2,s.t0+1.4,{size:120,color:C.red,pre:'40+'.slice(0,0),suf:'+'});txt('STRIKES · 3 DAYS',W-300,300,{size:30,align:'center',a:A(t,s.t0+.6),color:C.white,ls:4});});
-S('The heaviest blows fell on',[33.2,48.6,6.4,6.6],(t,l,s)=>{grid3(t,s.t0+.1,.38);cname([36.3,47.25],'ZAPORIZHZHIA',t,s.t0+.3,{size:28});cname([34.2,48.85],'DNIPROPETROVSK',t,s.t0+.6,{size:28});cname([30.3,51.35],'KYIV',t,s.t0+.9,{size:28});});
+B('In the first three days','zap1',15,(t,l,s)=>{dim(.3);counter(40,W-300,230,t,s.t0+.2,s.t0+1.4,{size:120,color:C.red,suf:'+'});txt('STRIKES ON ENERGY · 3 DAYS',W-300,300,{size:28,align:'center',a:A(t,s.t0+.6),color:C.white,ls:4});});
+S('The heaviest blows fell on',[33.2,48.6,6.4,6.6],(t,l,s)=>{grid3(t,s.t0+.1,.38);ping(Q3.zap,t,s.t0+.4,C.red,50);ping(Q3.dnipro,t,s.t0+.7,C.red,50);ping(Q3.kyiv,t,s.t0+1.0,C.red,50);chip('MOST STRIKES: SOUTH, CENTRE, CAPITAL',0,330,t,s.t0+.4,C.red);cname([36.3,47.25],'ZAPORIZHZHIA',t,s.t0+.3,{size:28});cname([34.2,48.85],'DNIPROPETROVSK',t,s.t0+.6,{size:28});cname([30.3,51.35],'KYIV',t,s.t0+.9,{size:28});});
 B('And Shmyhal said something worse.','rep1',4,(t,l,s)=>{dim(.2);});
 S('Russia, he said, is now',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_shmyhal_crews','ph_shmyhal','flag_ua','DENYS SHMYHAL','UKRAINE’S ENERGY MINISTER',t,s,C.amber,{src:'LB.UA'}));
 B('Engineers go out to fix','rep2',7,(t,l,s)=>{dim(.2);});
-S('Then a second strike comes.',[35.05,48.46,8.6,8.9],(t,l,s)=>{night(.25);site(Q3.dnipro,'SUBSTATION','Repair crew on site',t,s.t0,{col:C.cyan,dx:180,dy:-110});const t2=s.t0+1.2;strike([37.8,47.6],Q3.dnipro,t,t2,1.4,{png:'shahed',L:80,col:C.red,bend:.1});APX('Illustration of a "double-tap" strike');},{shk:[[2.7,.8]]});
+B('Then a second strike comes.','zap3',17,(t,l,s)=>{dim(.2);chip('SECOND STRIKE ON THE SAME SITE',0,330,t,s.t0+.2,C.red);});
 B('Fix it, and it gets','zap2',5,(t,l,s)=>{dim(.2);chip('FIX IT — HIT AGAIN',0,330,t,s.t0+.2,C.red);});
 S('By Thursday, the national grid',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_q_ukrenergo',null,null,'','',t,s,C.amber,{src:'EUROMAIDAN PRESS'}));
 B('For hours at a time,','tent1',0,(t,l,s)=>{dim(.2);});
@@ -69,12 +72,12 @@ S('Moscow says it hits only',[37.62,55.75,6.2,6.4],(t,l,s)=>{hl('643',t,s.t0-1,C
 // ---------------- BRIDGES ----------------
 B('But the grid is not','road',0,(t,l,s)=>{dim(.35);kin('THE BRIDGES',W/2,H/2-30,t,s.t0+.2,s.t1+.3,120,C.white,{ls:8});},{sx:[[0,'whoosh_long',-20]]});
 S('On Wednesday night, Ukraine\'s government',[32.5,48.8,5.9,6.1],(t,l,s)=>{hl('804',t,s.t0-1,C.amber,'',{fa:.12});[[35.14,47.84],[36.23,49.99],[28.66,50.25],[30.73,46.48],[30.52,50.45],[34.8,50.91],[32.62,46.64]].forEach((p,i)=>ping(p,t,s.t0+.2+i*.25,C.red,50));chip('7 REGIONS · BRIDGES, RAILWAYS, POWER',0,330,t,s.t0+.3,C.red);});
-S('Guided bombs were dropped on',[33.0,48.9,6.0,6.2],(t,l,s)=>{dnipro(t,s.t0);cname([33.6,49.35],'DNIPRO RIVER',t,s.t0+.6,{size:30,col:'rgba(140,200,255,.95)'});});
+S('Guided bombs were dropped on',[32.9,49.1,6.7,6.9],(t,l,s)=>{dnipro(t,s.t0);cname([33.9,49.75],'DNIPRO RIVER',t,s.t0+.6,{size:26,col:'rgba(140,200,255,.95)'});[[Q3.kyiv,'KYIV',[-1.1,.2]],[Q3.cher,'CHERKASY',[-1.6,0]],[Q3.dnipro,'DNIPRO',[1.3,.25]],[Q3.zap,'ZAPORIZHZHIA',[1.9,-.15]]].forEach(([p,n,o],i)=>{ping(p,t,s.t0+.8+i*.3,C.white,22);cname([p[0]+o[0],p[1]+o[1]],n,t,s.t0+.8+i*.3,{size:24});});chip('BRIDGE CITIES ON THE DNIPRO',0,330,t,s.t0+.4,C.cyan);});
 S('In the city of Zaporizhzhia,',[35.14,47.84,9.0,9.3],(t,l,s)=>{site([35.11,47.86],'ZAPORIZHZHIA BRIDGE','Hit by an aerial bomb · 3 Dec',t,s.t0+.2,{col:C.red});});
 S('Two days earlier, a Russian',[32.1,49.43,8.2,8.4],(t,l,s)=>{site(Q3.cherdam,'CHERKASY DAM BRIDGE','Hit by a Russian missile · 1 Dec',t,s.t0+.2,{col:C.red,dx:160,dy:-120});});
 B('The road was closed, and','road',12,(t,l,s)=>{dim(.2);chip('ROAD CLOSED · LONG DETOURS',0,330,t,s.t0+.2,C.amber);});
 S('Zelensky said the damage, and',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_cherkasy','ph_zel','flag_ua','VOLODYMYR ZELENSKY','PRESIDENT OF UKRAINE',t,s,C.cyan,{src:'MEDUZA'}));
-S('In Kyiv, Russia began striking',[30.55,50.45,9.2,9.4],(t,l,s)=>{oblast('KyivCity',t,s.t0,C.amber,.12);chip('KYIV BRIDGES · STRIKES SINCE OCTOBER',0,330,t,s.t0+.3,C.red);});
+S('In Kyiv, Russia began striking',[30.56,50.45,10.0,10.2],(t,l,s)=>{oblast('KyivCity',t,s.t0,C.amber,.08);[[[30.53,50.487],'NORTHERN BRIDGE',C.red],[[30.545,50.466],'PODILSKYI BRIDGE',C.red],[[30.559,50.445],'METRO BRIDGE · NOT HIT',C.cyan],[[30.585,50.395],'SOUTHERN BRIDGE',C.red]].forEach(([p,n,c],i)=>site(p,n,c===C.red?'Hit 17 Nov':'',t,s.t0+.4+i*.35,{col:c,dx:i%2?-300:260,dy:[-90,-40,40,90][i]}));chip('KYIV BRIDGES · STRIKES SINCE OCTOBER',0,330,t,s.t0+.3,C.red);});
 S('Since then, five of the',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_kyivbridges',null,null,'','',t,s,C.amber,{src:'THE KYIV INDEPENDENT'}));
 S('Most hits so far have',[30.55,50.45,9.6,9.8],(t,l,s)=>{oblast('KyivCity',t,s.t0-1,C.amber,.1);chip('MOSTLY ROAD SURFACES DAMAGED',0,330,t,s.t0+.2,C.amber);});
 S('But each time the air',[30.55,50.45,9.8,10.0],(t,l,s)=>{oblast('KyivCity',t,s.t0-1,C.red,.14);chip('ALERT = ALL BRIDGES CLOSED',0,330,t,s.t0+.2,C.red);});
@@ -83,12 +86,12 @@ S('Every bridge across it carries',[31.8,48.9,5.6,5.8],(t,l,s)=>{dnipro(t,s.t0-1
 S('Analysts say breaking them will',[32.5,49.0,6.0,6.2],(t,l,s)=>{hl('804',t,s.t0-1,C.amber,'',{fa:.12});dnipro(t,s.t0-1);chip('NOT DECISIVE ON ITS OWN',0,330,t,s.t0+.2,C.amber);});
 S('But every closed bridge means',[32.5,49.0,6.2,6.4],(t,l,s)=>{dnipro(t,s.t0-1);route([[27.5,49.6],[30.52,50.45],[32.06,49.44],[35.05,48.46],[36.5,48.6]],t,s.t0+.2,2.6,{col:C.amber});chip('LONGER ROUTES · MORE PRESSURE',0,330,t,s.t0+.3,C.amber);});
 // ---------------- JET SHAHEDS ----------------
-S('And Russia has a new',[35.05,48.46,6.2,6.5],(t,l,s)=>{drones([39.5,47.5],Q3.dnipro,t,s.t0+.2,3,{dur:1.3,L:80,noHit:true,col:C.red});kin('THE JET DRONES',W/2,H/2-30,t,s.t0+.3,s.t1+.3,120,C.white,{ls:8});APX('Illustrative');},{sx:[[0,'whoosh_long',-20]]});
+B('And Russia has a new','sky',0,(t,l,s)=>{dim(.35);kin('THE JET DRONES',W/2,H/2-30,t,s.t0+.3,s.t1+.3,120,C.white,{ls:8});},{sx:[[0,'whoosh_long',-20]]});
 S('In Dnipro on Wednesday, a',[35.05,48.46,10.6,11.0],(t,l,s)=>{site([35.08,48.47],'INDUSTRIALNYI DISTRICT','Jet-powered drone · 3 Dec',t,s.t0+.2,{col:C.red});});
 S('About two hundred windows shattered,',[35.08,48.47,11.2,11.4],(t,l,s)=>{site([35.08,48.47],'INDUSTRIALNYI DISTRICT','~200 windows · 9 hurt',t,s.t0-1,{col:C.red});ping([35.08,48.47],t,s.t0+.3,C.amber,80);});
-S('These are Russia\'s new jet',[31.5,49,5.6,5.8],(t,l,s)=>{bg(.9);pimg('flagw_shahedf',W/2,H/2-20,620,A(t,s.t0+.2,.4));txt('SHAHED-TYPE DRONE',W/2,H/2+190,{size:52,align:'center',a:A(t,s.t0+.5),color:C.red,ls:6});APX('Illustrative drone graphic');});
-S('They look like the old',[31.5,49,5.6,5.8],(t,l,s)=>{bg(.9);kin('SAME SHAPE',W/2,H/2-70,t,s.t0+.15,s.t1+.3,96,C.white,{ls:6});kin('MUCH FASTER',W/2,H/2+60,t,s.t0+.7,s.t1+.3,96,C.red,{ls:6});});
-S('Ukraine used to shoot down',[31.5,49,5.6,5.8],(t,l,s)=>{bg(.9);barH('SLOWER SHAHEDS',95,100,W/2-450,H/2-60,900,t,s.t0+.2,C.cyan,'~95%');});
+B('These are Russia\'s new jet','icpt2',19,(t,l,s)=>{dim(.15);chip('SHAHED-TYPE DRONE · THERMAL VIEW',0,330,t,s.t0+.2,C.red);});
+B('They look like the old','sky',4,(t,l,s)=>{dim(.45);kin('SAME SHAPE',W/2,H/2-70,t,s.t0+.15,s.t1+.3,96,C.white,{ls:6});kin('MUCH FASTER',W/2,H/2+60,t,s.t0+.7,s.t1+.3,96,C.red,{ls:6});});
+B('Ukraine used to shoot down','icpt2',7,(t,l,s)=>{dim(.35);barH('SLOWER SHAHEDS',95,100,W/2-450,H/2-60,900,t,s.t0+.2,C.cyan,'~95% SHOT DOWN');});
 S('Against the jet-powered Geran-4,',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_geran',null,null,'','',t,s,C.red,{src:'THE KYIV INDEPENDENT'}));
 S('A newer version, the Geran-5,',[31.5,49,5.6,5.8],(t,l,s)=>{bg(.9);barH('SLOWER SHAHEDS',95,100,W/2-450,H/2-120,900,t,s.t0-5,C.cyan,'~95%');barH('JET GERAN-4',60,100,W/2-450,H/2,900,t,s.t0,C.amber,'~60%');barH('GERAN-5',0,100,W/2-450,H/2+120,900,t,s.t0+.4,C.red,'NOT DISCLOSED');});
 B('Ukraine is testing cheaper interceptor','icpt',0,(t,l,s)=>{dim(.2);});
@@ -102,7 +105,7 @@ S('On Wednesday alone, Ukraine\'s General',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_
 S('The day before, it counted',[31.5,49,5.6,5.8],(t,l,s)=>{bg(.9);counter(177,W/2,H/2-20,t,s.t0+.2,s.t0+1.4,{size:220,color:C.red});txt('GUIDED BOMBS · 30 NOV',W/2,H/2+90,{size:40,align:'center',a:A(t,s.t0+.6),color:C.white,ls:6});});
 S('That is a pace of',[31.5,49,5.6,5.8],(t,l,s)=>{bg(.9);txt('170 A DAY  ≈  5,000 A MONTH',W/2,H/2,{size:84,align:'center',a:A(t,s.t0+.2),color:C.amber,ls:4});txt('Northbound estimate from General Staff daily figures',W/2,H/2+80,{size:24,font:'Inter',weight:600,align:'center',a:A(t,s.t0+.6),color:'rgba(220,228,240,.8)'});});
 S('Glide bombs are dropped from',[37.0,48.6,6.6,6.8],(t,l,s)=>{hl('804',t,s.t0-1,C.amber,'',{fa:.12});strike([39.4,48.2],[37.6,48.85],t,s.t0+.3,2.4,{png:'bm',L:60,col:C.red,bend:.05});pin([39.4,48.2],t,s.t0+.2,C.red,50);chip('RELEASED FAR BEHIND THE LINE',0,330,t,s.t0+.3,C.red);APX('Illustrative');});
-S('Front-line cities like Zaporizhzhia, Kharkiv,',[36.4,48.9,6.7,6.9],(t,l,s)=>{[[Q3.zap,'ZAPORIZHZHIA',[0,-.25]],[Q3.khar,'KHARKIV',[0,.25]],[Q3.slov,'SLOVIANSK',[1.1,.28]],[Q3.kram,'KRAMATORSK',[1.2,-.22]]].forEach(([p,n,o],i)=>{ping(p,t,s.t0+.2+i*.35,C.red,60);cname([p[0]+o[0],p[1]+o[1]],n,t,s.t0+.3+i*.35,{size:26});});});
+S('Front-line cities like Zaporizhzhia, Kharkiv,',[36.4,48.9,6.7,6.9],(t,l,s)=>{chip('CITIES WITHIN GLIDE-BOMB REACH',0,330,t,s.t0+.2,C.red);[[Q3.zap,'ZAPORIZHZHIA',[0,-.25]],[Q3.khar,'KHARKIV',[0,.25]],[Q3.slov,'SLOVIANSK',[1.1,.28]],[Q3.kram,'KRAMATORSK',[1.2,-.22]]].forEach(([p,n,o],i)=>{ping(p,t,s.t0+.2+i*.35,C.red,60);cname([p[0]+o[0],p[1]+o[1]],n,t,s.t0+.3+i*.35,{size:26});});});
 B('On Wednesday, one guided bomb','zap4',15,(t,l,s)=>{dim(.2);});
 S('Explosive like the kind made',[43.40,56.245,11.4,11.7],(t,l,s)=>{night(.4);fireG(...pr(Q3.dz),70,t,.8);site(Q3.dz,'DZERZHINSK','',t,s.t0+.2,{col:C.red});});
 // ---------------- THE PLANT ----------------
@@ -126,19 +129,19 @@ S('But the target is not',[43.40,56.245,11.0,11.2],(t,l,s)=>{night(.3);site(Q3.d
 S('In October 2024, Ukraine\'s General',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_2024',null,null,'','',t,s,C.amber,{src:'AL JAZEERA · 20 OCT 2024'}));
 S('Coming back to the same',[43.40,56.245,11.6,11.8],(t,l,s)=>{night(.3);chip('2024 · 2025 · 2026: SAME TARGET',0,330,t,s.t0+.2,C.amber);});
 S('And Dzerzhinsk was not alone.',[39.0,51.5,4.5,4.7],(t,l,s)=>{hl('643',t,s.t0-1,C.red,'',{fa:.1});[Q3.dz,Q3.temr,Q3.belbek,Q3.moroz].forEach((p,i)=>ping(p,t,s.t0+.2+i*.3,C.amber,60));});
-S('On the same night, eyewitness',[37.38,45.28,9.4,9.7],(t,l,s)=>{site(Q3.temr,'TEMRYUK PORT','Sea of Azov · ship reportedly damaged',t,s.t0+.2,{col:C.amber});});
+S('On the same night, eyewitness',[36.9,45.3,8.2,8.4],(t,l,s)=>{site(Q3.temr,'TEMRYUK PORT','Sea of Azov · ship reportedly damaged',t,s.t0+.2,{col:C.amber});cname([36.55,45.33],'KERCH STRAIT',t,s.t0+.6,{size:22,col:'rgba(140,200,255,.9)'});route([Q3.temr,[36.7,45.3],[36.1,45.1],[35.4,45.0]],t,s.t0+.9,1.8,{col:C.red});cname([35.4,44.85],'TO OCCUPIED CRIMEA',t,s.t0+1.6,{size:22});});
 S('Explosions were also reported near',[33.56,44.72,9.2,9.4],(t,l,s)=>{site(Q3.belbek,'BELBEK','Air base · explosions reported',t,s.t0+.2,{col:C.amber,dx:-240,dy:-60});site(Q3.kacha,'KACHA','Air base · explosions reported',t,s.t0+.6,{col:C.amber,dx:200,dy:-120});});
 S('Russia\'s governor in Sevastopol said',[33.52,44.6,9.6,9.8],(t,l,s)=>{pin(Q3.sev,t,s.t0+.2,C.red,60);chip('SEVASTOPOL GOVERNOR: “REPELLED”',0,330,t,s.t0+.3,C.red);});
-S('A few days earlier, Ukraine\'s',[31.04,59.97,8.0,8.3],(t,l,s)=>{site(Q3.moroz,'MOROZOV PLANT','Leningrad region · Iskander-M parts (SSO claim)',t,s.t0+.2,{col:C.amber});});
+S('A few days earlier, Ukraine\'s',[30.9,59.96,8.0,8.3],(t,l,s)=>{pin([30.32,59.94],t,s.t0+.5,C.white,40);cname([30.32,60.05],'ST PETERSBURG',t,s.t0+.5,{size:22});site(Q3.moroz,'MOROZOV PLANT','Leningrad region · Iskander-M parts (SSO claim)',t,s.t0+.2,{col:C.amber});});
 // ---------------- TWO WARS ----------------
-S('This is where the two',[38,51,4.3,4.5],(t,l,s)=>{hl('804',t,s.t0-.5,C.amber,'',{fa:.18});hl('643',t,s.t0-.5,C.red,'',{fa:.12});kin('TWO WARS THIS WINTER',W/2,H/2-30,t,s.t0+.2,s.t1+.3,110,C.white,{ls:6});},{sx:[[0,'whoosh_long',-20]]});
+S('This is where the two',[38,51,4.3,4.5],(t,l,s)=>{hl('804',t,s.t0-.5,C.amber,'',{fa:.18});hl('643',t,s.t0-.5,C.red,'',{fa:.12});strike([40.5,52.5],[33.5,49.4],t,s.t0+.6,1.6,{col:C.red,noHit:true,bend:.1});strike([33.8,50.3],[42.8,55.9],t,s.t0+1.2,1.6,{col:C.cyan,noHit:true,bend:.1,dash:[12,8]});kin('TWO WARS THIS WINTER',W/2,H/2-30,t,s.t0+.2,s.t1+.3,110,C.white,{ls:6});},{sx:[[0,'whoosh_long',-20]]});
 B('Russia is trying to make','tent2',22,(t,l,s)=>{dim(.2);});
-S('Cut the power, hit the',[32.0,49.0,5.6,5.8],(t,l,s)=>{grid3(t,s.t0,.3);dnipro(t,s.t0+.3);['CUT THE POWER','HIT THE BRIDGES','SLOW THE TRAINS'].forEach((x,i)=>{if(t>s.t0+.2+i*.7&&t<s.t0+.9+i*.7)chip(x,0,330,t,s.t0+.2+i*.7,C.red);});});
+S('Cut the power, hit the',[32.0,49.0,5.6,5.8],(t,l,s)=>{grid3(t,s.t0,.3);dnipro(t,s.t0+.3);alerts(t,s.t0+.6,C.red,.7);['CUT THE POWER','HIT THE BRIDGES','SLOW THE TRAINS'].forEach((x,i)=>{if(t>s.t0+.2+i*.7&&t<s.t0+.9+i*.7)chip(x,0,330,t,s.t0+.2+i*.7,C.red);});});
 B('Ukraine cannot match that missile','kbr1',0,(t,l,s)=>{dim(.15);chip('UKRAINE’S DEEP STRIKES',0,330,t,s.t0+.2,C.cyan);});
-S('So it is going after',[40,53,4.6,4.8],(t,l,s)=>{hookRoute(t,s.t0);[Q3.dz,Q3.yug,Q3.moroz,Q3.temr].forEach((p,i)=>ping(p,t,s.t0+.8+i*.4,C.amber,60));chip('PLANTS · ARSENALS · MISSILE PARTS',0,330,t,s.t0+.3,C.amber);APX('Illustrative routes');});
+B('So it is going after','kbr2',0,(t,l,s)=>{dim(.15);chip('PLANTS · ARSENALS · MISSILE PARTS',0,330,t,s.t0+.3,C.amber);});
 S('The logic is simple.',[31.5,49,5.6,5.8],(t,l,s)=>{bg(.92);kin('THE LOGIC',W/2,H/2-20,t,s.t0+.1,s.t1+.3,110,C.white,{ls:8});});
 S('A glide bomb that is',[31.5,49,5.6,5.8],(t,l,s)=>{bg(.92);q2('NEVER BUILT = NEVER DROPPED',' ',t,s,C.amber,84);});
-S('A warhead that burns in',[43.40,56.245,11.8,12.0],(t,l,s)=>{night(.35);fireG(...pr(Q3.dz),80,t,1);APX('Illustration');});
+B('A warhead that burns in','kbr3',13.6,(t,l,s)=>{dim(.2);});
 B('But there is a limit.','rumod',5,(t,l,s)=>{dim(.2);});
 S('One strike, even a good',[40,54,4.4,4.6],(t,l,s)=>{hl('643',t,s.t0-1,C.red,'',{fa:.1});chip('ONE STRIKE ≠ NO WAR ECONOMY',0,330,t,s.t0+.2,C.red);});
 S('Russia has many plants, and',[43.40,56.245,11.2,11.4],(t,l,s)=>{night(.3);site(Q3.dz,'SVERDLOV PLANT','Hit in 2024 & 2025 · still working',t,s.t0+.2,{col:C.amber});});
@@ -152,7 +155,7 @@ B('Ukraine needs every interceptor it','icpt',6,(t,l,s)=>{dim(.2);});
 B('And its F-16s are now','shahed',8,(t,l,s)=>{dim(.2);});
 B('Every jet sent after a','mfg',4.5,(t,l,s)=>{dim(.2);});
 S('For Russia, the question is',[37.62,55.75,5.8,6.0],(t,l,s)=>{hl('643',t,s.t0-1,C.red,'',{fa:.1});chip('CHEAP DRONES · CHEAP BOMBS · HUGE NUMBERS',0,330,t,s.t0+.2,C.red);});
-S('If Ukraine can make that',[40,53,4.6,4.8],(t,l,s)=>{hookRoute(t,s.t0);chip('UKRAINE’S BET',0,330,t,s.t0+.3,C.amber);APX('Illustrative routes');});
+B('If Ukraine can make that','kbr2',5,(t,l,s)=>{dim(.15);chip('UKRAINE’S BET',0,330,t,s.t0+.3,C.amber);});
 // ---------------- WATCH LIST ----------------
 B('Here is what will tell','sting',5,(t,l,s)=>{dim(.2);},{sx:[[0,'whoosh_long',-20]]});
 S('First, Dzerzhinsk.',[43.40,56.245,11.0,11.3],(t,l,s)=>{tag('1 · DZERZHINSK',t,s.t0,C.amber);night(.3);site(Q3.dz,'SVERDLOV PLANT','',t,s.t0+.2,{col:C.red});site(Q3.yug,'YUGANETS','',t,s.t0+.5,{col:C.amber,dx:-160,dy:-90});});
