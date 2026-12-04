@@ -447,7 +447,8 @@ S('First, Dzerzhinsk.',[43.40,56.245,11.0,11.3],(t,l,s)=>{tag('1 · DZERZHINSK',
 S('If they show little, Moscow',[40,54,4.4,4.6],(t,l,s)=>{hl('643',t,s.t0-1,C.red,'',{fa:.1});chip('MOSCOW: “THE DRONES FAILED”?',0,330,t,s.t0+.2,C.red);});
 S('Second, Ukraine\'s power schedule.',[31.8,48.9,5.6,5.8],(t,l,s)=>{tag('2 · THE POWER SCHEDULE',t,s.t0,C.amber);alerts(t,s.t0+.1,C.amber);});
 S('If the cuts shrink as',[31.8,48.9,5.6,5.8],(t,l,s)=>{alerts(t,s.t0-1,C.amber,1-A(t,s.t0+.5,1.5)*.7);chip('FEWER CUTS = UKRAINE WINNING THE RACE',0,330,t,s.t0+.2,C.cyan);});
-B('And third, the skies over','sting',9,(t,l,s)=>{dim(.2);tag('3 · THE SKIES',t,s.t0,C.amber);});
+B('And third, the skies over','sting',7.5,(t,l,s)=>{dim(.2);tag('3 · THE SKIES',t,s.t0,C.amber);});
+S('and whether Zelensky\'s order to',[33.5,49.2,5.8,6.1],(t,l,s)=>{hl('804',t,s.t0-1,C.amber,'',{fa:.12});drones([39.5,48.0],Q3.dnipro,t,s.t0+.2,4,{dur:1.6,L:70,noHit:true,col:C.red,intercept:.7});chip('HOW MANY JET DRONES GET THROUGH?',0,330,t,s.t0+.2,C.red);APX('Illustrative');});
 S('And watch Moscow\'s answer.',[37.62,55.75,6.2,6.4],(t,l,s)=>{hl('643',t,s.t0-1,C.red,'',{fa:.1});pin(Q3.mos,t,s.t0+.2,C.red,70);});
 B('When Ukraine hit the Crimean','kbr1',10,(t,l,s)=>{dim(.15);chip('PUTIN VOWED TO RETALIATE',0,330,t,s.t0+.3,C.red);});
 S('For now, the lights are',[31.8,48.9,5.6,5.8],(t,l,s)=>{hl('804',t,s.t0-1,C.amber,'',{fa:.12});alerts(t,s.t0+.1,C.amber,.8);});
