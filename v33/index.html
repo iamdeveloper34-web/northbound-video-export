@@ -156,7 +156,7 @@ window.ready=(async()=>{
   await Promise.all(list.map(k=>new Promise(res=>{const im=new Image();im.onload=()=>{TILE[k]=im;res();};im.onerror=()=>res();im.src=`tiles_b/${k}.jpg`;})));
   const bl=await fetch('bm.json').then(r=>r.json()).catch(()=>[]);
   await Promise.all(bl.map(k=>new Promise(res=>{const im=new Image();im.onload=()=>{BMT[k]=im;res();};im.onerror=()=>res();im.src=`bm/${k}.png`;})));
-  const al=['flag_ua','flag_ru','flag_nb','flag_un','flagx_logo','flagw_shahed','flagw_shahedf','flagw_bm','flagw_khside','flagw_radar','ph_shmyhal','ph_zel','img_ss_mod332','img_ss_shmyhal40','img_ss_shmyhal_crews','img_ss_ukrenergo','img_ss_zelensky_f16','img_ss_geran','img_ss_gs170','img_ss_cherkasy','img_ss_kyivbridges','img_ss_sverdlov','img_ss_arsenal','img_ss_2024','img_ss_temryuk'];
+  const al=['flag_ua','flag_ru','flag_nb','flag_un','flagx_logo','flagw_shahed','flagw_shahedf','flagw_bm','flagw_khside','flagw_radar','ph_shmyhal','ph_zel','img_ss_mod332','img_ss_shmyhal40','img_ss_shmyhal_crews','img_ss_ukrenergo','img_ss_zelensky_f16','img_ss_geran','img_ss_gs170','img_ss_cherkasy','img_ss_kyivbridges','img_ss_sverdlov','img_ss_arsenal','img_ss_2024','img_ss_temryuk','img_ss_15m','img_q_ukrenergo','img_q_zelconf','ph_putin'];
   await Promise.all(al.map(k=>new Promise(res=>{const im=new Image();im.onload=()=>{IMG[k]=im;res();};im.onerror=()=>res();im.src=`assets/${k}.${k.startsWith('flag')?'png':'jpg'}`;})));
   return Object.keys(TILE).length;})();
 </script>
