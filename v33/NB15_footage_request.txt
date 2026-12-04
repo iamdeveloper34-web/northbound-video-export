@@ -1,0 +1,105 @@
+NB15 — FOOTAGE + STATEMENT SCREENSHOTS (all in one file)
+Title: "Russia Hits Ukraine's Grid 40 Times In 3 Days. Now Ukraine's Drones Hit Its Explosives Plant"
+VO: 12:50 (kept as recorded)
+
+RULES (same as before)
+- Official sources only: Ukrainian government, ministries, Air Force, General Staff, SBU, DSNS (State Emergency Service), regional administrations, Ukrenergo / DTEK, Zelensky's official channels. Russian Ministry of Defence official video is OK only for Russian aircraft (it will be labelled "Russian MoD footage").
+- NO news channels or agencies (Reuters, AP, AFP, BBC, CNN, Sky, DW, Al Jazeera video, RT, TASS, Astra/Telegram news channels). NO logos, NO subtitles burned in (I will crop small bugs).
+- NO gore, no injured people close-up.
+- NEW clips only — nothing we used in NB12–NB14 (F-16 / NATO / Poland clips are already used).
+- Photos of public figures come from you.
+
+
+PART A — STATEMENT SCREENSHOTS (documentary style: screenshot + exact line highlighted + speaker's round photo)
+How: open the link on a desktop browser, take a full-page screenshot (like last time), save as PNG with the name below, zip all and send. I find the line, crop and highlight it.
+
+1. ss_mod332.png — Russian Defence Ministry, 332 drones (hook proof)
+   https://www.yahoo.com/news/world/articles/reports-ukraine-attacks-volga-region-084838006.html
+   Highlight: "332 Ukrainian drones" + "Nizhny Novgorod"
+
+2. ss_shmyhal40.png — Denys Shmyhal, 40+ strikes in 3 days (proof right after the hook)
+   https://en.lb.ua/news/2026/12/03/52698_russia_struck_ukraines_energy.html
+   Highlight: "more than 40 strikes on energy facilities in the first three days of winter"
+
+3. ss_shmyhal_crews.png — repair crews hit again + UN finding + 15 million
+   https://euromaidanpress.com/2026/12/04/fix-it-get-hit-again-ukraines-energy-minister-says-russia-strikes-grid-repair-crews/
+   Highlight: the repair crews line, "15 million", "crimes against humanity"
+
+4. ss_ukrenergo.png — power cuts in most regions, 4 December
+   https://unn.ua/en/news/ukrenergo-once-again-announced-hourly-power-outages-on-december-4-across-ukraine
+   (if blocked: https://unn.ua/en/news/9-regions-partially-without-power-due-to-russian-attacks-emergency-outages-in-two-ministry-of-energy )
+   Highlight: the outage line
+
+5. ss_zelensky_f16.png — Zelensky: F-16s "must operate at 100%" + Dnipro bridges + 200 windows
+   https://www.kyivpost.com/post/91968
+   Highlight: "this capability of ours must operate at 100%"
+
+6. ss_geran.png — jet-powered Geran-4, nearly 60% intercepted
+   https://kyivindependent.com/ukraine-intercepting-more-russian-geran-4-jet-powered-drones-general-staff-says/
+   Highlight: "nearly 60%"
+
+7. ss_gs170.png — General Staff: 58 air strikes, 170 guided bombs in one day
+   https://en.lb.ua/news/2026/12/03/52720_general_staff_110_clashes.html
+   Highlight: "170 guided aerial bombs"
+
+8. ss_cherkasy.png — Cherkasy dam bridge hit (Zelensky quote)
+   https://meduza.io/en/feature/2026/12/01/russian-strikes-kill-5-injure-more-than-60-in-kyiv-and-damage-a-dnipro-bridge-in-cherkasy
+   Highlight: the Cherkasy bridge paragraph
+
+9. ss_kyivbridges.png — five of Kyiv's six bridges damaged
+   https://kyivindependent.com/bridges-become-new-battlefield-between-russia-and-ukraine-as-front-line-gains-freeze/
+   Highlight: the "five of its six" line
+
+10. ss_sverdlov.png — what the Sverdlov plant makes (RDX, HMX)
+    https://www.ukrinform.net/rubric-ato/4191568-drones-attack-plant-run-by-one-of-russias-largest-explosives-manufacturers.html
+    Highlight: "one of the key producers of explosives" + "RDX and HMX"
+
+11. ss_arsenal.png — Yuganets arsenal, FAB-1500 / FAB-3000 (Ukrainian claim)
+    https://en.h.ua/2026/12/04/drones-strike-sverdlov-plant-and-russian-arsenal
+    Highlight: "FAB-1500 and FAB-3000"
+
+12. ss_2024.png — Ukraine hit the same plant in October 2024
+    https://www.aljazeera.com/news/2024/10/20/ukraine-strikes-key-russian-explosives-manufacturer-general-staff-says
+    Highlight: "chemical components for artillery ammunition and aerial bombs"
+
+13. ss_temryuk.png — Temryuk port, ship damaged + Sevastopol "repelled"
+    https://meduza.io/en/news/2026/12/04/ukrainian-drones-hit-a-military-plant-in-the-nizhny-novgorod-region-and-a-port-in-the-krasnodar-region
+    Highlight: the Temryuk line
+
+(If any link is blocked or paywalled, skip it — I'll use a plain source card for that one.)
+
+
+PART B — PORTRAITS (official, clear face, for the round photo)
+- Denys Shmyhal (Energy Minister)
+- Volodymyr Zelensky
+- Optional: Vladimir Putin (only if you want him in the "retaliation" line)
+
+
+PART C — FOOTAGE (MUST HAVE: first 30 seconds need real footage)
+C1. Ukrainian energy workers repairing power lines / substations, in winter (Ministry of Energy, Ukrenergo, DTEK official). 4–6 clips.
+C2. Ukrainian city in blackout at night: dark streets, lights off, generators, people with torches (Kyiv City / regional administration official). 3–4 clips.
+C3. Damaged substation or power plant after a strike — no casualties shown (DSNS / Ukrenergo official). 2–3 clips.
+C4. Bridges over the Dnipro: Kyiv bridges, the Cherkasy dam bridge, Zaporizhzhia bridge damage (Zelensky / regional administration / DSNS official). 3–4 clips or photos.
+C5. Dnipro city, Industrialnyi district: jet-drone damage, broken windows, 3 December (Dnipropetrovsk regional administration / DSNS). 2 clips.
+C6. Ukrainian Air Force: F-16s at night or on air defence duty, plus mobile fire groups / interceptor drones shooting at Shaheds (Ukrainian Air Force, General Staff official). NEW clips only. 4–6 clips.
+C7. Glide bomb aftermath in Zaporizhzhia or Kharkiv — buildings only, no gore (DSNS official). 2–3 clips.
+
+OPTIONAL
+C8. Russian Su-34 jets / glide bombs being loaded or dropped (Russian MoD official channel only; will be labelled). 2 clips.
+C9. Any official Ukrainian video (SBU, General Staff, Unmanned Systems Forces) of long-range drones launching at night. 2–3 clips.
+C10. Thumbnail image (AI ok). Rule #14: the plant damage is NOT confirmed, so no giant "destroyed" explosion as fact.
+     Idea: left half dark Ukrainian city in blackout (one lit window), right half a Russian industrial plant at night with a fire glow and drones in the sky; Putin and Zelensky small on the sides.
+     AI image of real people → YouTube "Altered or synthetic content" = YES.
+
+I WILL MAKE / FIND MYSELF
+- Maps: Ukraine's grid hit zones (Zaporizhzhia, Dnipropetrovsk, Kyiv), Dnipro river + bridges (Kyiv, Cherkasy, Zaporizhzhia), Dzerzhinsk and Yuganets (~730 km from Ukraine, ~400 km east of Moscow), Temryuk, Crimea air bases, Morozov plant (Leningrad region).
+- Satellite view of the Sverdlov plant and Yuganets area from free map tiles (EOX Sentinel-2, CC BY 4.0) — location only, not damage.
+- Drone-route animation from Ukraine to Dzerzhinsk for the hook (labelled illustration).
+- Counters: 40 strikes / 3 days, 332 drones, 170 glide bombs, 15 million customers.
+
+EDITING LESSONS APPLIED (from the NB13 analytics)
+1. Hook keeps the open question; no "minor / not confirmed" line in the first 30 seconds.
+2. Proof right after the hook: ss_mod332 + ss_shmyhal40 screenshots by ~0:40.
+3. No mid-video summary, no mid-video subscribe line (small on-screen overlay only).
+4. Maps never more than ~15 s without footage; one text at a time; no frozen frames.
+5. Full still sheets sent to you BEFORE the cloud render; per-second QA after.
