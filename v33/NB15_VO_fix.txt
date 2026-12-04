@@ -1,0 +1,11 @@
+NB15 — VO FIX (3 short re-records)  ·  reason: at 12:58 today Zelensky officially confirmed the strike, and the General Staff also hit the same plant in Oct 2025.
+Record ONLY these 3 parts (same voice/settings). I will cut them into the existing VO.
+
+FIX 1 — replaces the paragraph that starts "Ukraine has not officially claimed the strike..." (around 7:55)
+On Thursday, Zelensky confirmed the strike. He said Ukraine hit one of Russia's largest explosives manufacturers, a plant producing aerial bombs and artillery shells, a military intelligence centre, and a seaport that supplies occupied Crimea. Russian officials in the region said nothing about the damage. Local channels reported a fire and several waves of explosions. Flights were restricted at the Nizhny Novgorod airport. And we have not yet seen satellite images showing what was destroyed. So the strike is confirmed by Kyiv. The damage is not, yet.
+
+FIX 2 — replaces the paragraph that starts "But the target is not new..." (around 8:15)
+But the target is not new. In October 2024, Ukraine's General Staff said it had struck the same Sverdlov plant, saying the factory made chemical components for artillery ammunition and aerial bombs. It said it hit the plant again in October 2025. Coming back to the same plant, again and again, tells you Kyiv thinks it still matters.
+
+FIX 3 — replaces one sentence (around 9:55)
+The Sverdlov plant itself was hit in 2024 and again in 2025, and it is still working.
