@@ -1,0 +1,126 @@
+NB16 — FOOTAGE FILE (line by line)
+Title: "Satellites Show Russia Building Bases On NATO's Border. But Its Army Is Stuck In Ukraine"
+
+NEW MIX (your rule): real footage ~60–65% · statement cards for quotes · map/animation only 20–25% (only where a place/distance needs explaining).
+
+RULES
+- Official sources only: armed forces, ministries, border guards, NATO, government channels (YouTube / Telegram / X / Facebook / Flickr / official websites).
+- Russian MoD official channels OK for Russian troops — will be labelled "Russian MoD footage".
+- NO news channels or agencies (Reuters, AP, AFP, BBC, CNN, Yle TV, DW, Al Jazeera video, RT, TASS, Zvezda). NO logos, NO burned-in subtitles (or tell me the clean seconds), NO gore.
+- Nothing reused from NB12–NB15.
+- File names: use the code below (e.g. h1_01.mp4). Send the post link for each clip in a small txt (needed for credits).
+
+────────────────────────────────────────
+SECTION 1 — HOOK (0:00–0:50)   *most important: real visuals from second 1*
+────────────────────────────────────────
+"Satellites show Russia building bases on NATO's border. But its army is stuck in Ukraine."
+  h1  Satellite BEFORE/AFTER of the Novaya Vilga site (Karelia), Oct 2025 vs Oct 2026.
+      How: Copernicus Browser — https://browser.dataspace.copernicus.eu → search "Novaya Vilga" (near Petrozavodsk) → Sentinel-2, True Color, pick a clear day in Oct 2025 and one in Oct 2026 → Download image (PNG, high res). Copernicus data is free to use with credit.
+      (also the same for: Kamenka (Karelian Isthmus), Petrozavodsk depot, Korzunovo airfield (Murmansk) — files h1_kamenka_2025.png / _2026.png etc.)
+"A pine forest in Russian Karelia..."
+  h2  Russian army in a snowy northern forest / Karelia (Russian MoD official — Leningrad Military District exercises). 3–4 clips.
+"New barracks. New ammunition stores. New firing ranges."
+  h3  Russian troops at a firing range, northern Russia (Russian MoD official). 2–3 clips.
+"But look closely, and something is missing. The soldiers."
+  h4  Empty Russian base / empty barracks — if Russian MoD has a construction or barracks video, best. Otherwise I use the satellite image.
+"...fifteen hundred kilometres south... Ukraine says it has pushed Russia's army back..."
+  h5  Ukrainian Air Assault Forces (DShV) official Operation Whale video — paratroopers advancing, flag raised in a liberated village. 3–4 clips.
+
+────────────────────────────────────────
+SECTION 2 — WHAT THE SATELLITES CAUGHT (0:50–2:50)
+────────────────────────────────────────
+"...near a village called Novaya Vilga... 44th army corps..."
+  s1  Russian MoD official: new units / army corps formation, soldiers in formation, northern region. 2 clips.
+"...Petrozavodsk... largest military equipment depot..."
+  s2  Russian military vehicles in storage / long lines of armour (Russian MoD official). 2 clips.
+"...railway brigade..."
+  s3  Russian railway troops exercise (Russian MoD official — "railway troops"). 1–2 clips.
+"...Kamenka... 69th Motor Rifle Division..."
+  s4  Russian motor rifle troops, tanks/BMPs in a winter exercise, Leningrad region (Russian MoD official). 2–3 clips.
+"...Korzunovo, just sixteen kilometres from Norway..."
+  s5  Norway–Russia border, Finnmark / Kirkenes, border posts (Norwegian Armed Forces "Forsvaret" or Norwegian Police/Border official). 2 clips.
+"In June, Russia's own Defence Ministry said a deputy defence minister had visited..."
+  s6  If Russian MoD posted the June 2026 visit (Pavel Fradkov) — that clip. Otherwise skip.
+
+────────────────────────────────────────
+SECTION 3 — WHY NOW (2:50–4:00)
+────────────────────────────────────────
+"In April 2023, Finland joined NATO..."
+  w1  NATO official: Finland flag raised at NATO HQ, 4 April 2023 (nato.int multimedia). 2 clips.
+"...about thirteen hundred kilometres of forest and lakes."
+  w2  Finland–Russia border from the air: forest, lakes, border zone (Finnish Border Guard "Rajavartiolaitos" official). 3 clips.
+"...the Leningrad Military District..."
+  w3  Russian MoD official: Leningrad Military District HQ / ceremony / commander. 1–2 clips.
+"...near Estonia... roads... old airfield..."
+  w4  Estonia–Russia border at Narva (river, castle, bridge) — Estonian Police and Border Guard or Estonian Defence Forces official. 2–3 clips.
+
+────────────────────────────────────────
+SECTION 4 — WHERE THE SOLDIERS ARE (4:00–5:00)
+────────────────────────────────────────
+"...fighting in Ukraine, in the Sumy and Kharkiv regions."
+  r1  Ukrainian forces in Sumy / Kharkiv region, drone footage of Russian equipment hit (Ukrainian brigade / General Staff official). 3 clips.
+"...no clear signs of a new mobilisation..."
+  r2  Russian recruitment / conscripts (Russian MoD official). 1–2 clips.
+
+────────────────────────────────────────
+SECTION 5 — OPERATION WHALE (5:00–7:20)   *lots of footage here*
+────────────────────────────────────────
+"...Oleh Apostol, revealed the results..."
+  o1  Apostol's official video address (Air Assault Forces channel). 1 clip (I crop to him speaking, no subtitles).
+"...thirty-seven settlements... three regions..."
+  o2  Liberated villages, flags raised, paratroopers in villages (DShV official). 4–5 clips.
+"...drones flew more than seven hundred thousand missions..."
+  o3  Ukrainian drone operators launching / FPV view (DShV or brigade official). 3 clips.
+"Ground robots... food, water and ammunition... pulling out the wounded."
+  o4  Ukrainian ground robots (UGV) carrying supplies / evacuating (DShV, Ministry of Defence, Brave1 official). 3–4 clips.
+"...submerged bridge..."
+  o5  River crossing footage from the operation (DShV official). 1–2 clips.
+"...Elsewhere, Russia is still advancing, including inside the city of Kostiantynivka."
+  o6  Kostiantynivka city damage, from Ukrainian official source (General Staff / brigade / Donetsk regional admin). 1–2 clips. No gore.
+
+────────────────────────────────────────
+SECTION 6 — THE TWIST: THE DAY AFTER THE WAR (7:20–9:20)
+────────────────────────────────────────
+"...Tens of thousands of soldiers... drones, artillery and glide bombs..."
+  t1  Russian troops returning / columns of Russian vehicles on a road (Russian MoD official). 2 clips.
+"Finland has seen this coming. It closed its border..."
+  t2  Closed Finnish border crossing (Vaalimaa / Nuijamaa) — Finnish Border Guard official. 2 clips.
+"...a two-hundred-kilometre fence."
+  t3  Finnish border fence construction (Finnish Border Guard official). 2–3 clips.
+"...grow its wartime reserve to about one million..."
+  t4  Finnish reservists / conscripts training in snow (Finnish Defence Forces "Puolustusvoimat" official). 3 clips.
+"...Europe and Ukraine are pressing Moscow to agree on a date for peace talks..."
+  t5  Official photo/video of the 4–5 Dec Europe–Ukraine–US meeting (government sites). 1–2 clips/photos.
+
+────────────────────────────────────────
+SECTION 7 — WATCH LIST + END (9:20–end)
+────────────────────────────────────────
+  e1  Finnish soldiers on border patrol at dusk (Finnish Border Guard / Defence Forces official). 2 clips.
+  e2  Ukrainian paratroopers on the move (DShV official). 1–2 clips.
+
+
+STATEMENT SCREENSHOTS (card: screenshot + exact line highlighted + round photo)
+Full-page screenshot, PNG, same as last time:
+ ss_yle6000.png       https://www.yahoo.com/news/world/articles/aerial-photos-show-russia-rapidly-172209068.html   → "116 soccer pitches" / "up to 6,000"
+ ss_goodhind.png      https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/   → "speed and scale of the construction" + Kastehelmi lines
+ ss_meduza.png        https://meduza.io/en/feature/2026/12/04/open-source-analysts-have-found-that-russia-is-building-roads-and-clearing-forests-and-old-airfields-near-its-borders-with-estonia-and-finland-here-s-what-satellite-images-can-and-can-t-tell-us   → "Sumy and Kharkiv" + "without the kind of visible buildup"
+ ss_apostol.png       https://www.kyivpost.com/post/92058   → "We not only stopped the Russians but also pushed them back"
+ ss_deepstate.png     https://militarnyi.com/en/news/operation-whale-ukraine-liberated-16-settlements-oleksandrivka/   → "Air Assault Forces and the DeepState project"
+ ss_isw.png           https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-4-2026   → "disrupted Russian efforts..."
+ ss_rubio.png         https://www.kyivpost.com/post/92126   → "Putin was not serious"
+(If a page is blocked/paywalled, skip it — I make a source card.)
+
+PORTRAITS (official, clear face)
+ - Oleh Apostol (commander, Ukrainian Air Assault Forces)
+ - Marco Rubio (optional)
+ - (Analysts Goodhind / Kastehelmi: no photo needed — card only)
+
+THUMBNAIL (AI ok — rule #14: nothing is attacked; just buildup)
+ Idea: satellite-style view of a cleared Russian base in a snowy forest with empty barracks, Finnish flag/border line on one side; Putin small on one side, Ukrainian paratrooper on the other.
+ Real people in AI image → YouTube "Altered or synthetic content" = YES.
+
+I MAKE MYSELF (maps 20–25% only)
+ - Map: the 5 sites with distances to Finland/Norway (Novaya Vilga, Petrozavodsk, Kamenka ~60 km, Korzunovo 16 km).
+ - Map: NATO–Russia border before/after Finland (border length doubles).
+ - Map: Oleksandrivka direction, 37 settlements area, ~1,500 km line from Karelia to the front.
+ - Statement cards from your screenshots.
