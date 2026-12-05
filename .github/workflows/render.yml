@@ -15,6 +15,7 @@ jobs:
       out: ${{ steps.p.outputs.out }}
       parts: ${{ steps.p.outputs.parts }}
       ranges: ${{ steps.p.outputs.ranges }}
+      sparse: ${{ steps.p.outputs.sparse }}
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: "jobs\n*/tl.json", sparse-checkout-cone-mode: false }
@@ -28,6 +29,9 @@ jobs:
           r=[[round(F*i/n)/30,round(F*(i+1)/n)/30] for i in range(n)];r[-1][1]=E
           print('ep='+ep);print('out='+j['out']);print('parts='+str(n))
           print('ranges='+json.dumps([{'i':i+1,'a':a,'b':b} for i,(a,b) in enumerate(r)]))
+          T=json.load(open(f'{ep}/tl.json'));dirs=sorted({c[1].rsplit('/',1)[0] for c in T.get('CL',[])})
+          pats=['/*.js','/*.json',f'/{ep}/','/v2/','/v12/tiles_b/','/sfx/']+['/'+d+'/' for d in dirs]
+          print('sparse='+json.dumps('\n'.join(pats)))
           PY
   part:
     needs: plan
@@ -41,6 +45,7 @@ jobs:
       NB_ROOT: ${{ github.workspace }}
     steps:
       - uses: actions/checkout@v4
+        with: { sparse-checkout: "${{ fromJson(needs.plan.outputs.sparse) }}", sparse-checkout-cone-mode: false, filter: "blob:none" }
       - uses: actions/cache@v4
         with: { path: ~/.cache/ms-playwright, key: pw-1.49.1 }
       - name: setup
@@ -59,34 +64,45 @@ jobs:
           node render24.js video $m $b $EP/p${i}b.mp4 > b.log 2>&1 &
           wait; tail -n 3 a.log b.log || true
           printf "file 'p${i}a.mp4'\nfile 'p${i}b.mp4'\n" > $EP/l.txt
-          ffmpeg -v error -y -f concat -safe 0 -i $EP/l.txt -c copy part$(printf %02d $i).mp4
+          ffmpeg -v error -y -f concat -safe 0 -i $EP/l.txt -an -c:v libx264 -preset fast -b:v 3600k -maxrate 6500k -bufsize 9000k -g 60 -pix_fmt yuv420p part$(printf %02d $i).mp4
       - uses: actions/upload-artifact@v4
         with: { name: "part${{ matrix.r.i }}", path: "part*.mp4", retention-days: 1 }
-  final:
-    needs: [plan, part]
+  audio:
+    needs: plan
     runs-on: ubuntu-latest
     env:
       EP: ${{ needs.plan.outputs.ep }}
-      OUT: ${{ needs.plan.outputs.out }}
       NB_ROOT: ${{ github.workspace }}
-      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with: { path: parts, merge-multiple: true }
-      - name: audio + encode
+        with: { sparse-checkout: "/${{ needs.plan.outputs.ep }}/\n/sfx/", sparse-checkout-cone-mode: false, filter: "blob:none" }
+      - name: audio
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           pip install -q numpy scipy
-          ls parts/part*.mp4 | sort | sed "s#^#file '$PWD/#; s#\$#'#" > partlist.txt
-          cat partlist.txt
-          ffmpeg -v error -y -f concat -safe 0 -i partlist.txt -c copy base.mp4
           ffmpeg -v error -y -i $EP/voice.mp3 -ac 1 -ar 16000 -f f32le $EP/voice.f32
           python3 $EP/audio21.py && python3 $EP/bgm.py
           ffmpeg -v error -y -i $EP/audio_sfx.m4a -i $EP/bgm.m4a -filter_complex "[0:a][1:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]" -map "[a]" -c:a aac -b:a 192k audio_final.m4a
-          ffmpeg -v error -y -i base.mp4 -i audio_final.m4a -map 0:v -map 1:a -c:v libx264 -preset fast -b:v 3600k -maxrate 6500k -bufsize 9000k -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -shortest $OUT.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: "audio", path: "audio_final.m4a", retention-days: 1 }
+  final:
+    needs: [plan, part, audio]
+    runs-on: ubuntu-latest
+    env:
+      OUT: ${{ needs.plan.outputs.out }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "/jobs/", sparse-checkout-cone-mode: false, filter: "blob:none" }
+      - uses: actions/download-artifact@v4
+        with: { path: parts, merge-multiple: true }
+      - name: mux
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          ls parts/part*.mp4 | sort | sed "s#^#file '$PWD/#; s#\$#'#" > partlist.txt
+          ffmpeg -v error -y -f concat -safe 0 -i partlist.txt -i parts/audio_final.m4a -map 0:v -map 1:a -c copy -movflags +faststart -shortest $OUT.mp4
           ls -la $OUT.mp4
       - name: release
         run: |
           TAG="$OUT-$(date -u +%Y%m%d-%H%M)"
-          gh release create "$TAG" "$OUT.mp4" --title "$TAG" --notes "Cloud render (${{ needs.plan.outputs.parts }} parts)"
+          gh release create "$TAG" "$OUT.mp4" -R ${{ github.repository }} --title "$TAG" --notes "Cloud render (${{ needs.plan.outputs.parts }} parts)"
