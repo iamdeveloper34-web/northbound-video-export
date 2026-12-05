@@ -302,7 +302,7 @@ Object.assign(V,{
  flag1:['foot/nb16/flag1.mp4','Finland’s flag raised at NATO HQ, 4 Apr 2023 · NATO'],flag2:['foot/nb16/flag2.mp4','Finland joins NATO, 4 Apr 2023 · NATO'],flag3:['foot/nb16/flag3.mp4','NATO headquarters, Brussels (archive) · NATO'],
  sign1:['foot/nb16/sign1.mp4','Finland’s accession to NATO, 4 Apr 2023 · NATO'],
  fbg1:['foot/nb16/fbg1.mp4','Finnish Border Guard (archive) · '+FI],air2:['foot/nb16/air2.mp4','Finnish Border Guard air patrol (archive) · '+FI],
- vaa1:['foot/nb16/vaa1.mp4','Vaalimaa border crossing (archive) · '+FI],
+ vaa2:['foot/nb16/vaa2.mp4','Finnish border crossing point (archive) · '+FI],vaa1:['foot/nb16/vaa1.mp4','Vaalimaa border crossing (archive) · '+FI],
  fen2:['foot/nb16/fen2.mp4','Finland’s eastern border fence · '+FI],
  fin1:['foot/nb16/fin1.mp4','Northern Griffin 24 exercise, Lapland · '+FDF],fin2:['foot/nb16/fin2.mp4','Northern Griffin 24 exercise, Lapland · '+FDF],
  fin3:['foot/nb16/fin3.mp4','Finnish troops, winter exercise (archive) · '+FDF],fin4:['foot/nb16/fin4.mp4','Finnish troops, winter exercise (archive) · '+FDF],fin5:['foot/nb16/fin5.mp4','Finnish troops, Arctic training (archive) · '+FDF],
@@ -335,6 +335,19 @@ function sat(n,t,s,o={}){const A0=IMG['img_sat_'+n+'_2025'],B0=IMG['img_sat_'+n+
  txt('Copernicus Sentinel-2 (10 m) · contains modified Copernicus Sentinel data 2025–2026',W-60,H-44,{size:16,font:'Inter',weight:600,align:'right',a:.8});}
 function sites5(t,t0){[[K4.nv,'NOVAYA VILGA','New garrison'],[K4.ptz,'PETROZAVODSK','Depot + railway brigade site'],[K4.kam,'KAMENKA','~60 km from Finland'],[K4.kor,'KORZUNOVO','16 km from Norway']].forEach(([p,n,sub],i)=>site(p,n,sub,t,t0+.3+i*.45,{col:C.red,dx:i===2?-260:200,dy:i===3?-60:-90}));}
 function firu(t,t0){bline(FIRU,t,t0,C.amber,{w:6,dur:1.6});}
+// highlight on footage: animated corner brackets / arrow, keyframed [dt,x,y,w,h]
+function mk(t,s,kf,lab,o={}){const t0=s.t0+(o.from??.3),t1=s.t0+(o.to??99);if(t<t0||t>t1)return;const dt=t-s.t0;
+ let a=kf[0],c=kf[kf.length-1];for(let i=0;i<kf.length-1;i++){if(dt>=kf[i][0]&&dt<=kf[i+1][0]){const u=(dt-kf[i][0])/(kf[i+1][0]-kf[i][0]);a=kf[i].map((v,j)=>v+(kf[i+1][j]-v)*u);c=a;break;}}
+ const k=dt<kf[0][0]?kf[0]:(dt>kf[kf.length-1][0]?kf[kf.length-1]:a);const [_,x,y,w,h]=k;const col=o.col||C.amber;
+ const al=Math.min(A(t,t0,.25),t1-t<.3?(t1-t)/.3:1),g=eo(A(t,t0,.45)),L=Math.min(w,h)*.28*g,pad=(1-g)*40;
+ ctx.save();ctx.globalAlpha=al;ctx.strokeStyle=col;ctx.lineWidth=6;ctx.shadowColor='rgba(0,0,0,.85)';ctx.shadowBlur=12;ctx.lineCap='square';
+ const X0=x-pad,Y0=y-pad,X1=x+w+pad,Y1=y+h+pad;
+ if(o.arrow){const ax=x+w/2,ay=y,bx=ax+(o.ax??140),by=ay-(o.ay??170);ctx.beginPath();ctx.moveTo(bx,by);ctx.lineTo(bx+(ax-bx)*g,by+(ay-by)*g);ctx.stroke();
+   const an=Math.atan2(ay-by,ax-bx);if(g>.95){ctx.beginPath();ctx.moveTo(ax,ay);ctx.lineTo(ax-28*Math.cos(an-.5),ay-28*Math.sin(an-.5));ctx.moveTo(ax,ay);ctx.lineTo(ax-28*Math.cos(an+.5),ay-28*Math.sin(an+.5));ctx.stroke();}
+   ctx.restore();txt(lab,bx,by-18,{size:40,align:'center',a:al*A(t,t0+.3,.3),color:'#fff',ls:3});return;}
+ [[X0,Y0,1,1],[X1,Y0,-1,1],[X0,Y1,1,-1],[X1,Y1,-1,-1]].forEach(([px,py,sx,sy])=>{ctx.beginPath();ctx.moveTo(px+sx*L,py);ctx.lineTo(px,py);ctx.lineTo(px,py+sy*L);ctx.stroke();});
+ if(o.pulse){ctx.globalAlpha=al*(.35+.35*Math.sin(t*6));ctx.lineWidth=3;ctx.strokeRect(X0+12,Y0+12,X1-X0-24,Y1-Y0-24);}
+ ctx.restore();if(lab)txt(lab,X0,Y0-22,{size:36,a:al*A(t,t0+.35,.3),color:'#fff',ls:3});}
 // ---------------- HOOK ----------------
 S('Satellites show Russia building bases',[34.2,61.8,9,9],(t,l,s)=>{sat('novaya_vilga',t,s,{lab:'Novaya Vilga, Russian Karelia',wipe:1.0});});
 B('But its army is stuck','wh1',0,(t,l,s)=>{dim(.1);chip('…STUCK IN UKRAINE',0,330,t,s.t0+.2,C.amber);});
@@ -343,8 +356,8 @@ S('In October last year, satellite',[34.2,61.8,9,9],(t,l,s)=>{sat('novaya_vilga'
 S('This October, the same spot',[34.2,61.8,9,9],(t,l,s)=>{sat('novaya_vilga',t,s,{lab:'Novaya Vilga, Russian Karelia',wipe:.3});chip('FOREST CLEARED FOR A GARRISON',0,330,t,s.t0+1.6,C.amber);});
 S('An area the size of',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_yle',null,null,'','',t,s,C.amber,{src:'NEWSWEEK VIA YAHOO NEWS · CITING YLE'}));
 S('It is one of five',[31.0,64.8,4.75,4.9],(t,l,s)=>{hl('246',t,s.t0-1,C.cyan,'',{fa:.16});hl('578',t,s.t0-1,C.cyan,'',{fa:.12});hl('643',t,s.t0-1,C.red,'',{fa:.08});firu(t,s.t0);sites5(t,s.t0);});
-B('New barracks.','con1',8,(t,l,s)=>{dim(.1);chip('NEW BARRACKS',0,330,t,s.t0+.1,C.amber);});
-B('New ammunition stores.','sto1',0,(t,l,s)=>{dim(.1);chip('NEW STORES',0,330,t,s.t0+.1,C.amber);});
+B('New barracks.','con1',7.2,(t,l,s)=>{dim(.1);mk(t,s,[[0,620,110,980,860]],'UNDER CONSTRUCTION',{from:.15});});
+B('New ammunition stores.','sto1',.6,(t,l,s)=>{dim(.1);mk(t,s,[[0,420,120,1080,620]],'STORED MILITARY VEHICLES',{from:.15});});
 B('New firing ranges.','rng1',0,(t,l,s)=>{dim(.1);chip('NEW FIRING RANGES',0,330,t,s.t0+.1,C.amber);});
 S('But look closely, and something',[34.2,61.8,9,9],(t,l,s)=>{sat('novaya_vilga',t,s,{lab:'Novaya Vilga, Russian Karelia',only26:true,dim:.45});chip('THE SOLDIERS?',0,330,t,at('The soldiers.'),C.red);});
 S('To find them, you have',[33.5,56,3.35,3.5],(t,l,s)=>{hl('804',t,s.t0-1,C.amber,'',{fa:.14});hl('246',t,s.t0-1,C.cyan,'',{fa:.12});ruler(K4.nv,K4.olek,'~1,500 KM SOUTH',t,s.t0+.2,C.amber);pin(K4.olek,t,s.t0+1.4,C.amber,60);});
@@ -394,12 +407,12 @@ B('On Thursday, the commander of','apo',4,(t,l,s)=>{dim(.05);});
 B('Its code name: Operation Whale.','wh3',0,(t,l,s)=>{dim(.2);kin('OPERATION WHALE',W/2,H/2-20,t,s.t0+.2,s.t1+.3,120,C.white,{ls:8});});
 S('In ten months, he said,',[36.3,48.15,7.2,7.4],(t,l,s)=>{['Dnipropetrovsk','Zaporizhzhia'].forEach((n,i)=>oblast(n,t,s.t0+i*.3,C.cyan,.18));ringKm(K4.olek,30,t,s.t0+.6,C.cyan);site(K4.olek,'OLEKSANDRIVKA DIRECTION','37 settlements · 875 km² (Ukraine says)',t,s.t0+.8,{col:C.cyan,dx:220,dy:-120});});
 S('We not only stopped the',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_apostol','ph_apostol','flag_ua','OLEH APOSTOL','COMMANDER, AIR ASSAULT FORCES',t,s,C.cyan,{src:'KYIV POST'}));
-B('He claims the operation wrecked','dr1',0,(t,l,s)=>{dim(.1);chip('16,000 RUSSIAN TROOPS · UKRAINIAN CLAIM',0,330,t,s.t0+.6,C.amber);});
+B('He claims the operation wrecked','dr1',0,(t,l,s)=>{dim(.1);mk(t,s,[[0,545,600,180,180]],'',{col:C.red,pulse:true,from:.4,to:6});chip('16,000 RUSSIAN TROOPS · UKRAINIAN CLAIM',0,330,t,s.t0+.6,C.amber);});
 B('How do you push back','wh5',0,(t,l,s)=>{dim(.15);});
 S('According to Apostol, drones flew',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_whale',null,null,'','',t,s,C.cyan,{src:'KYIV POST',w:1150}));
-B('Ground robots carried out more','ugv3',0,(t,l,s)=>{dim(.1);chip('5,000+ ROBOT SUPPLY RUNS',0,330,t,s.t0+.3,C.cyan);});
+B('Ground robots carried out more','ugv3',0,(t,l,s)=>{dim(.1);mk(t,s,[[0,560,420,880,620],[4,560,420,880,620],[7.5,480,300,780,700]],'',{col:C.cyan});chip('5,000+ ROBOT SUPPLY RUNS',0,330,t,s.t0+.3,C.cyan);});
 B('and even pulling out the','ugv1',0,(t,l,s)=>{dim(.1);});
-B('And to cross rivers under','sub1',0,(t,l,s)=>{dim(.1);});
+B('And to cross rivers under','sub1',0,(t,l,s)=>{dim(.1);mk(t,s,[[0,960,560,1,1],[1.6,960,560,1,1]],'UNDER FIRE · ACROSS THE RIVER',{arrow:true,col:C.cyan,to:1.8,ax:260,ay:260});});
 B('a crossing hidden just below','sub2',0,(t,l,s)=>{dim(.1);chip('“SUBMERGED BRIDGE”',0,330,t,s.t0+.2,C.cyan);});
 B('Now, the caveats.','dr2',0,(t,l,s)=>{dim(.25);chip('ALL FIGURES: UKRAINE’S MILITARY',0,330,t,s.t0+.2,C.amber);});
 S('But the Ukrainian mapping project',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_deepstate',null,null,'','',t,s,C.cyan,{src:'MILITARNYI',w:1000}));
@@ -420,8 +433,8 @@ S('And somewhere, it turns out,',[34.2,61.8,9,9],(t,l,s)=>{sat('novaya_vilga',t,
 S('On the Finnish border. Near',[30,64,4.0,4.2],(t,l,s)=>{hl('246',t,s.t0-1,C.cyan,'',{fa:.14});hl('233',t,s.t0-1,C.cyan,'',{fa:.14});hl('578',t,s.t0-1,C.cyan,'',{fa:.12});firu(t,s.t0-1);[[K4.kam,'FINNISH BORDER'],[K4.narva,'NEAR ESTONIA'],[K4.kor,'16 KM FROM NORWAY']].forEach(([p,n],i)=>{ping(p,t,at(['On the Finnish border.','Near Estonia.','Sixteen kilometres from Norway.'][i]),C.red,70);site(p,n,'',t,at(['On the Finnish border.','Near Estonia.','Sixteen kilometres from Norway.'][i]),{col:C.red,dx:[200,-240,200][i],dy:[-40,60,-60][i]});});});
 S('That is the real message',[34.4,61.8,9,9],(t,l,s)=>{sat('petrozavodsk',t,s,{lab:'Petrozavodsk area, Karelia',wipe:.5});});
 B('It is preparing for the','bmp1',9,(t,l,s)=>{dim(.15);chip('BUILT FOR THE DAY AFTER THE WAR',0,330,t,s.t0+.2,C.red);});
-B('Finland has seen this coming.','vaa1',0,(t,l,s)=>{dim(.1);chip('BORDER CLOSED SINCE DEC 2023',0,330,t,at('It closed its border with'),C.cyan);});
-B('It is building a two-hundred-kilometre','fen2',0,(t,l,s)=>{dim(.1);chip('200 KM BORDER FENCE',0,330,t,s.t0+.2,C.cyan);});
+B('Finland has seen this coming.','vaa2',0,(t,l,s)=>{dim(.1);mk(t,s,[[0,380,180,1320,360]],'BORDER CROSSING',{col:C.cyan,to:2.8});chip('BORDER CLOSED SINCE DEC 2023',0,330,t,at('It closed its border with'),C.cyan);});
+B('It is building a two-hundred-kilometre','fen2',0,(t,l,s)=>{dim(.1);mk(t,s,[[0,700,330,1,1]],'',{arrow:true,col:C.cyan,ax:330,ay:-260});chip('200 KM BORDER FENCE',0,330,t,s.t0+.2,C.cyan);});
 B('It pulled out of the','fbg1',0,(t,l,s)=>{dim(.1);chip('OUT OF THE LANDMINE TREATY',0,330,t,s.t0+.2,C.cyan);});
 B('And it plans to grow','fin4',0,(t,l,s)=>{dim(.1);chip('~1,000,000 RESERVISTS BY 2031',0,330,t,s.t0+.3,C.cyan);});
 B('In a country of five','fin5',0,(t,l,s)=>{dim(.1);chip('5.5 MILLION PEOPLE',0,330,t,s.t0+.2,C.white);});
