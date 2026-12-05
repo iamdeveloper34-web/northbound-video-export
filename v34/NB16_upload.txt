@@ -6,7 +6,7 @@ Satellites Show Russia Building Bases On NATO's Border. But Its Army Is Stuck In
 
 UPLOAD TIME: about 7 PM PKT (9 AM New York, 2 PM London). Change the title only after 24–48 hours, and only once.
 
-THUMBNAIL: thumbnb16/A_HD.jpg ("RUSSIA'S NEW BASES WAIT FOR AN ARMY"). Backup: thumbnb16/B_HD.jpg ("NEW BASES ON NATO'S BORDER. NO SOLDIERS — YET"). Locked white-banner + BREAKING + compass style. Owner's AI image of a base in a snowy forest (not a real satellite photo).
+THUMBNAIL: thumbnb16/C_HD.jpg ("RUSSIA IS BUILDING BASES ON NATO'S BORDER", owner image: Putin / forest construction site / Rutte). Backups: D_HD.jpg (same image, "NEW BASES ON NATO'S BORDER. NO SOLDIERS — YET"), E_HD.jpg (Arctic airfield image), A_HD.jpg, B_HD.jpg. Locked white-banner + BREAKING + compass style.
 
 
 DESCRIPTION
@@ -53,7 +53,7 @@ TAGS
 Russia NATO border, Russia Finland border, Russian military bases Finland, satellite images Russia, Novaya Vilga, Petrozavodsk depot, Kamenka 69th division, Korzunovo Norway, Leningrad Military District, 44th army corps, Finland NATO, Russia Estonia, Operation Whale, Ukraine Air Assault Forces, Oleh Apostol, Russia Ukraine war, Kastehelmi, Finland border fence, Finland reserve one million, peace talks Ukraine, Northbound, geopolitics
 
 YOUTUBE SETTINGS
-- Altered or synthetic content: YES. The thumbnail is an AI-made image of a military base; it is not a real satellite photo. The video uses real footage, Copernicus satellite images, news screenshots and labelled map illustrations.
+- Altered or synthetic content: YES. The thumbnail is an AI-made image showing real people (Vladimir Putin and NATO Secretary General Mark Rutte) and an AI-made construction site; it is not a real photo of a Russian base. The video uses real footage, Copernicus satellite images, news screenshots and labelled map illustrations.
 - Category: News & Politics. Language: English.
 
 PINNED COMMENT (suggestion)
