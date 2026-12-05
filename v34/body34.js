@@ -37,7 +37,7 @@ const NVP=[[998,445],[1035,440],[1090,515],[1095,550],[1145,565],[1150,620],[112
 const K4={nv:[34.18,61.84],ptz:[34.36,61.79],kam:[29.03,60.66],kor:[30.95,69.40],nor:[30.13,69.67],vaa:[27.83,60.57],narva:[28.19,59.38],
  olek:[36.4,48.05],kost:[37.71,48.53],khar:[36.23,49.99],sumy:[34.8,50.91],luga:[29.85,58.74],hel:[24.94,60.17]};
 const FIRU=[[27.8,60.55],[28.7,61.05],[29.6,61.4],[30.6,62.0],[31.3,62.9],[31.55,63.8],[30.0,64.8],[29.6,65.6],[30.1,66.5],[29.1,67.6],[28.7,68.6],[28.45,68.9],[28.9,69.05]];
-const _pc0=photoCard;photoCard=function(key,x,y,w,t,t0,src){return _pc0(key,x,y,w*(1+0.12*Math.max(0,Math.min(1,(t-t0)/12))),t,t0,src);};
+const _pc0=photoCard;photoCard=function(key,x,y,w,t,t0,src){return _pc0(key,x,y,w*(1+0.16*Math.max(0,Math.min(1,(t-t0)/16))),t,t0,src);};
 function stmt(key,ph,flag,name,role,t,s,col=C.cyan,o={}){bg(o.bg??.78);
  if(ph){photoCard(key,W/2+225,H/2+10,o.w||1350,t,s.t0+.15,o.src||'');PP(t,s,250,H/2-60,120,ph,flag,name,role,s.t0+.05,col);}else photoCard(key,W/2,H/2+10,o.w||1500,t,s.t0+.15,o.src||'');}
 // Copernicus before/after: Oct 2025 → wipe → Oct 2026, slow push-in
