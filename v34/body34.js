@@ -28,7 +28,7 @@ Object.assign(V,{
  wh4:['foot/nb16/wh4.mp4','Operation Whale · '+DSHV],wh5:['foot/nb16/wh5.mp4','Operation Whale · '+DSHV],wh6:['foot/nb16/wh6.mp4','Operation Whale · '+DSHV],wh7:['foot/nb16/wh7.mp4','Operation Whale · '+DSHV],
  apo:['foot/nb16/apo.mp4','Commander Oleh Apostol, 4 Dec 2026 · '+DSHV],
  dr1:['foot/nb16/dr1.mp4','Drone strikes, Oleksandrivka direction · '+DSHV],dr2:['foot/nb16/dr2.mp4','Drone strikes, Oleksandrivka direction · '+DSHV],
- fpv3:['foot/nb16/fpv3.mp4','FPV drone pilot · 425th Assault Regiment “Skelia”'],
+ fpv3:['foot/nb16/fpv3.mp4','FPV drone pilot · 425th Assault Regiment “Skelia”'],fpv2:['foot/nb16/fpv2.mp4','Ukrainian drone operator · 425th Assault Regiment “Skelia”'],
  sub3:['foot/nb16/sub3.mp4','River crossing, Operation Whale · '+DSHV],dusk:['foot/nb16/dusk.mp4','Finnish border troops, Lapland (archive) · '+FI],
  ugv1:['foot/nb16/ugv1.mp4','Ground robot evacuation vehicle · 80th Air Assault Brigade'],ugv3:['foot/nb16/ugv3.mp4','Ground robot carrying supplies · 214th Assault Battalion'],ugv4:['foot/nb16/ugv4.mp4','Ground robot · 214th Assault Battalion'],
  sub1:['foot/nb16/sub1.mp4','“Submerged bridge” crossing · '+DSHV],sub2:['foot/nb16/sub2.mp4','River crossing, Operation Whale · '+DSHV],
@@ -96,7 +96,7 @@ S('And in the far north,',[30.5,69.45,7.4,7.6],(t,l,s)=>{hl('578',t,s.t0-1,C.cya
 S('crews have cleared ground for',[31,69.4,9,9],(t,l,s)=>{sat('korzunovo',t,s,{lab:'Korzunovo, Murmansk region',wipe:.6});});
 B('What stands out to the','arc1',0,(t,l,s)=>{dim(.1);});
 S('In Goodhind\'s words, what is',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_goodhind',null,null,'','',t,s,C.amber,{src:'DEFENSE NEWS · WILLIAM GOODHIND, CONTESTED GROUND',w:1760}));
-B('And this is not just','con1',0,(t,l,s)=>{dim(.1);chip('RUSSIAN MoD: SITE INSPECTED',0,330,t,at('In June, Russia\'s own Defence'),C.red);});
+B('And this is not just','con1',1.6,(t,l,s)=>{dim(.1);chip('RUSSIAN MoD: SITE INSPECTED',0,330,t,at('In June, Russia\'s own Defence'),C.red);});
 // ---------------- WHY NOW ----------------
 B('Why now?','flag1',0,(t,l,s)=>{dim(.2);},{sx:[[0,'whoosh_long',-20]]});
 S('Because the map changed.',[27,64,4.2,4.4],(t,l,s)=>{hl('246',t,s.t0,C.cyan,'',{fa:.28});hl('643',t,s.t0-1,C.red,'',{fa:.08});cname([26,63.5],'FINLAND · NATO 2023',t,s.t0+.4,{size:30});});
@@ -116,16 +116,16 @@ B('That sign is missing.','par2',0,(t,l,s)=>{dim(.2);});
 B('Most of the units belonging','lmd2',0,(t,l,s)=>{dim(.1);});
 S('According to the independent Russian',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_meduza',null,null,'','',t,s,C.amber,{src:'MEDUZA'}));
 S('Finnish analyst Emil Kastehelmi says',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_kast',null,null,'','',t,s,C.amber,{src:'DEFENSE NEWS · EMIL KASTEHELMI, BLACK BIRD GROUP'}));
-B('And there are no clear','cons1',0,(t,l,s)=>{dim(.15);chip('NO SIGN OF NEW MOBILISATION',0,330,t,s.t0+.3,C.amber);});
+B('And there are no clear','cons1',1.1,(t,l,s)=>{dim(.15);chip('NO SIGN OF NEW MOBILISATION',0,330,t,s.t0+.3,C.amber);});
 S('In other words, Russia is',[34.2,61.8,9,9],(t,l,s)=>{sat('novaya_vilga',t,s,{lab:'Novaya Vilga, Russian Karelia',only26:true,dim:.35});chip('HOMES FOR AN ARMY STILL AT WAR',0,330,t,s.t0+.3,C.red);});
 // ---------------- OPERATION WHALE ----------------
 B('And that war is not','ud1',0,(t,l,s)=>{dim(.1);},{sx:[[0,'whoosh_long',-20]]});
-B('On Thursday, the commander of','apo',4,(t,l,s)=>{dim(.05);});
+B('On Thursday, the commander of','apo',0,(t,l,s)=>{dim(.05);});
 B('Its code name: Operation Whale.','wh3',0,(t,l,s)=>{dim(.2);kin('OPERATION WHALE',W/2,H/2-20,t,s.t0+.2,s.t1+.3,120,C.white,{ls:8});});
 S('In ten months, he said,',[36.3,48.15,7.2,7.4],(t,l,s)=>{['Dnipropetrovsk','Zaporizhzhia'].forEach((n,i)=>oblast(n,t,s.t0+i*.3,C.cyan,.18));ringKm(K4.olek,30,t,s.t0+.6,C.cyan);site(K4.olek,'OLEKSANDRIVKA DIRECTION','37 settlements · 875 km² (Ukraine says)',t,s.t0+.8,{col:C.cyan,dx:220,dy:-120});});
 S('We not only stopped the',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_apostol','ph_apostol','flag_ua','OLEH APOSTOL','COMMANDER, AIR ASSAULT FORCES',t,s,C.cyan,{src:'KYIV POST'}));
 B('He claims the operation wrecked','dr1',0,(t,l,s)=>{dim(.1);mk(t,s,[[0,545,600,180,180]],'',{col:C.red,pulse:true,from:.4,to:6});chip('16,000 RUSSIAN TROOPS · UKRAINIAN CLAIM',0,330,t,s.t0+.6,C.amber);});
-B('How do you push back','wh5',0,(t,l,s)=>{dim(.15);});
+B('How do you push back','fpv2',0,(t,l,s)=>{dim(.15);});
 S('According to Apostol, drones flew',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_whale',null,null,'','',t,s,C.cyan,{src:'KYIV POST',w:1150}));
 B('Ground robots carried out more','ugv3',0,(t,l,s)=>{dim(.1);mk(t,s,[[0,560,420,880,620],[4,560,420,880,620],[7.5,480,300,780,700]],'',{col:C.cyan});chip('5,000+ ROBOT SUPPLY RUNS',0,330,t,s.t0+.3,C.cyan);});
 B('and even pulling out the','ugv1',0,(t,l,s)=>{dim(.1);});
