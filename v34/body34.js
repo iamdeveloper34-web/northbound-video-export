@@ -1,0 +1,160 @@
+// ======================= NB16: Satellites show Russia building bases on NATO's border — but its army is stuck in Ukraine =======================
+Object.assign(HLR,HL34);
+const RU='Russian MoD footage (archive)',FI='Finnish Border Guard',FDF='Finnish Defence Forces',DSHV='Ukraine’s Air Assault Forces';
+Object.assign(V,{
+ snow1:['foot/nb16/snow1.mp4','Russian troops, Arctic winter exercise · '+RU],snow2:['foot/nb16/snow2.mp4','Russian troops, Arctic winter exercise · '+RU],
+ arc1:['foot/nb16/arc1.mp4','Russian Arctic troops training · '+RU],arc2:['foot/nb16/arc2.mp4','Russian Arctic troops training · '+RU],
+ bmp1:['foot/nb16/bmp1.mp4','Russian motor rifle unit, winter exercise · '+RU],btr1:['foot/nb16/btr1.mp4','Russian troops, winter exercise · '+RU],btr2:['foot/nb16/btr2.mp4','Russian troops, winter exercise · '+RU],
+ rng1:['foot/nb16/rng1.mp4','Russian firing range, winter · '+RU],rng2:['foot/nb16/rng2.mp4','Russian firing range, winter · '+RU],rng3:['foot/nb16/rng3.mp4','Russian firing range, winter · '+RU],
+ mlrs:['foot/nb16/mlrs.mp4','Russian rocket artillery drill, Kola Peninsula · '+RU],
+ con1:['foot/nb16/con1.mp4','Military construction, Murmansk region · Russian MoD footage'],
+ par1:['foot/nb16/par1.mp4','Russian troops on parade, Murmansk · '+RU],par2:['foot/nb16/par2.mp4','Russian troops on parade, Murmansk · '+RU],
+ sto1:['foot/nb16/sto1.mp4','Russian military vehicles in storage · Russian MoD footage'],
+ trn1:['foot/nb16/trn1.mp4','Russian armour moved by rail · '+RU],trn2:['foot/nb16/trn2.mp4','Russian armour moved by rail · '+RU],
+ rail1:['foot/nb16/rail1.mp4','Russian railway troops exercise · '+RU],
+ lmd1:['foot/nb16/lmd1.mp4','Leningrad Military District units, exercise · Russian MoD footage'],
+ cons1:['foot/nb16/cons1.mp4','Russian conscripts, Moscow, 2026 · Russian MoD footage'],cons2:['foot/nb16/cons2.mp4','Russian conscripts, 2026 · Russian MoD footage'],cons3:['foot/nb16/cons3.mp4','Russian conscripts, 2026 · Russian MoD footage'],
+ nor1:['foot/nb16/nor1.mp4','Norway–Russia border, Finnmark (2021) · Norwegian Armed Forces'],nor3:['foot/nb16/nor3.mp4','Norwegian border patrol, Finnmark (archive) · Norwegian Armed Forces'],
+ flag1:['foot/nb16/flag1.mp4','Finland’s flag raised at NATO HQ, 4 Apr 2023 · NATO'],flag2:['foot/nb16/flag2.mp4','Finland joins NATO, 4 Apr 2023 · NATO'],flag3:['foot/nb16/flag3.mp4','NATO headquarters, Brussels (archive) · NATO'],
+ sign1:['foot/nb16/sign1.mp4','Finland’s accession to NATO, 4 Apr 2023 · NATO'],
+ fbg1:['foot/nb16/fbg1.mp4','Finnish Border Guard (archive) · '+FI],air2:['foot/nb16/air2.mp4','Finnish Border Guard air patrol (archive) · '+FI],
+ vaa1:['foot/nb16/vaa1.mp4','Vaalimaa border crossing (archive) · '+FI],
+ fen2:['foot/nb16/fen2.mp4','Finland’s eastern border fence · '+FI],
+ fin1:['foot/nb16/fin1.mp4','Northern Griffin 24 exercise, Lapland · '+FDF],fin2:['foot/nb16/fin2.mp4','Northern Griffin 24 exercise, Lapland · '+FDF],
+ fin3:['foot/nb16/fin3.mp4','Finnish troops, winter exercise (archive) · '+FDF],fin4:['foot/nb16/fin4.mp4','Finnish troops, winter exercise (archive) · '+FDF],fin5:['foot/nb16/fin5.mp4','Finnish troops, Arctic training (archive) · '+FDF],
+ pat1:['foot/nb16/pat1.mp4','Finnish border troops exercise, Kainuu · '+FI],pat2:['foot/nb16/pat2.mp4','Finnish border troops exercise, Kainuu · '+FI],
+ zel:['foot/nb16/zel.mp4','President Zelensky, 4 Dec 2026 · Office of the President of Ukraine'],
+ wh1:['foot/nb16/wh1.mp4','Oleksandrivka direction, 2026 · '+DSHV],wh2:['foot/nb16/wh2.mp4','Oleksandrivka direction, 2026 · '+DSHV],wh3:['foot/nb16/wh3.mp4','Oleksandrivka direction, 2026 · '+DSHV],
+ wh4:['foot/nb16/wh4.mp4','Operation Whale · '+DSHV],wh5:['foot/nb16/wh5.mp4','Operation Whale · '+DSHV],wh6:['foot/nb16/wh6.mp4','Operation Whale · '+DSHV],wh7:['foot/nb16/wh7.mp4','Operation Whale · '+DSHV],
+ apo:['foot/nb16/apo.mp4','Commander Oleh Apostol, 4 Dec 2026 · '+DSHV],
+ dr1:['foot/nb16/dr1.mp4','Drone strikes, Oleksandrivka direction · '+DSHV],dr2:['foot/nb16/dr2.mp4','Drone strikes, Oleksandrivka direction · '+DSHV],
+ fpv3:['foot/nb16/fpv3.mp4','FPV drone pilot · 425th Assault Regiment “Skelia”'],
+ sub3:['foot/nb16/sub3.mp4','River crossing, Operation Whale · '+DSHV],dusk:['foot/nb16/dusk.mp4','Finnish border troops, Lapland (archive) · '+FI],
+ ugv1:['foot/nb16/ugv1.mp4','Ground robot evacuation vehicle · 80th Air Assault Brigade'],ugv3:['foot/nb16/ugv3.mp4','Ground robot carrying supplies · 214th Assault Battalion'],ugv4:['foot/nb16/ugv4.mp4','Ground robot · 214th Assault Battalion'],
+ sub1:['foot/nb16/sub1.mp4','“Submerged bridge” crossing · '+DSHV],sub2:['foot/nb16/sub2.mp4','River crossing, Operation Whale · '+DSHV],
+ ud1:['foot/nb16/ud1.mp4','Ukrainian drone footage, front line'],ud2:['foot/nb16/ud2.mp4','Ukrainian drone footage, front line'],ud3:['foot/nb16/ud3.mp4','Ukrainian drone footage · State Border Guard Service of Ukraine']});
+const K4={nv:[34.18,61.84],ptz:[34.36,61.79],kam:[29.03,60.66],kor:[30.95,69.40],nor:[30.13,69.67],vaa:[27.83,60.57],narva:[28.19,59.38],
+ olek:[36.4,48.05],kost:[37.71,48.53],khar:[36.23,49.99],sumy:[34.8,50.91],luga:[29.85,58.74],hel:[24.94,60.17]};
+const FIRU=[[27.8,60.55],[28.7,61.05],[29.6,61.4],[30.6,62.0],[31.3,62.9],[31.55,63.8],[30.0,64.8],[29.6,65.6],[30.1,66.5],[29.1,67.6],[28.7,68.6],[28.45,68.9],[28.9,69.05]];
+const _pc0=photoCard;photoCard=function(key,x,y,w,t,t0,src){return _pc0(key,x,y,w*(1+0.12*Math.max(0,Math.min(1,(t-t0)/12))),t,t0,src);};
+function stmt(key,ph,flag,name,role,t,s,col=C.cyan,o={}){bg(o.bg??.78);
+ if(ph){photoCard(key,W/2+225,H/2+10,o.w||1350,t,s.t0+.15,o.src||'');PP(t,s,250,H/2-60,120,ph,flag,name,role,s.t0+.05,col);}else photoCard(key,W/2,H/2+10,o.w||1500,t,s.t0+.15,o.src||'');}
+// Copernicus before/after: Oct 2025 → wipe → Oct 2026, slow push-in
+function sat(n,t,s,o={}){const A0=IMG['img_sat_'+n+'_2025'],B0=IMG['img_sat_'+n+'_2026'];if(!A0||!B0)return;
+ const z=1.04+0.10*Math.min(1,(t-s.t0)/10),iw=A0.width,ih=A0.height,sc=Math.max(W/iw,H/ih)*z,dw=iw*sc,dh=ih*sc,dx=(W-dw)/2,dy=(H-dh)/2;
+ const wt=o.only26?-1:(o.only25?1e9:s.t0+(o.wipe??1.4)),u=o.only26?1:eo(Math.max(0,Math.min(1,(t-wt)/1.2)));
+ ctx.save();ctx.fillStyle='#000';ctx.fillRect(0,0,W,H);ctx.drawImage(A0,dx,dy,dw,dh);
+ if(u>0){ctx.save();ctx.beginPath();ctx.rect(0,0,W*u,H);ctx.clip();ctx.drawImage(B0,dx,dy,dw,dh);ctx.restore();if(u<1){ctx.fillStyle='#ffd23f';ctx.fillRect(W*u-3,0,6,H);}}
+ ctx.restore();dim(o.dim??.12);
+ txt(u>.5?'OCT 2026':'OCT 2025',90,130,{size:54,a:A(t,s.t0,.2),color:u>.5?C.amber:C.white,ls:4});
+ txt(o.lab||'',90,186,{size:30,font:'Inter',weight:700,a:A(t,s.t0+.2,.3),color:'rgba(235,240,248,.92)'});
+ txt('Copernicus Sentinel-2 (10 m) · contains modified Copernicus Sentinel data 2025–2026',W-60,H-44,{size:16,font:'Inter',weight:600,align:'right',a:.8});}
+function sites5(t,t0){[[K4.nv,'NOVAYA VILGA','New garrison'],[K4.ptz,'PETROZAVODSK','Depot + railway brigade site'],[K4.kam,'KAMENKA','~60 km from Finland'],[K4.kor,'KORZUNOVO','16 km from Norway']].forEach(([p,n,sub],i)=>site(p,n,sub,t,t0+.3+i*.45,{col:C.red,dx:i===2?-260:200,dy:i===3?-60:-90}));}
+function firu(t,t0){bline(FIRU,t,t0,C.amber,{w:6,dur:1.6});}
+// ---------------- HOOK ----------------
+S('Satellites show Russia building bases',[34.2,61.8,9,9],(t,l,s)=>{sat('novaya_vilga',t,s,{lab:'Novaya Vilga, Russian Karelia',wipe:1.0});});
+B('But its army is stuck','wh1',0,(t,l,s)=>{dim(.1);chip('…STUCK IN UKRAINE',0,330,t,s.t0+.2,C.amber);});
+B('A pine forest in Russian','snow1',0,(t,l,s)=>{dim(.1);});
+S('In October last year, satellite',[34.2,61.8,9,9],(t,l,s)=>{sat('novaya_vilga',t,s,{lab:'Novaya Vilga, Russian Karelia',only25:true});});
+S('This October, the same spot',[34.2,61.8,9,9],(t,l,s)=>{sat('novaya_vilga',t,s,{lab:'Novaya Vilga, Russian Karelia',wipe:.3});chip('FOREST CLEARED FOR A GARRISON',0,330,t,s.t0+1.6,C.amber);});
+S('An area the size of',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_yle',null,null,'','',t,s,C.amber,{src:'NEWSWEEK VIA YAHOO NEWS · CITING YLE'}));
+S('It is one of five',[31.0,64.8,4.75,4.9],(t,l,s)=>{hl('246',t,s.t0-1,C.cyan,'',{fa:.16});hl('578',t,s.t0-1,C.cyan,'',{fa:.12});hl('643',t,s.t0-1,C.red,'',{fa:.08});firu(t,s.t0);sites5(t,s.t0);});
+B('New barracks.','con1',8,(t,l,s)=>{dim(.1);chip('NEW BARRACKS',0,330,t,s.t0+.1,C.amber);});
+B('New ammunition stores.','sto1',0,(t,l,s)=>{dim(.1);chip('NEW STORES',0,330,t,s.t0+.1,C.amber);});
+B('New firing ranges.','rng1',0,(t,l,s)=>{dim(.1);chip('NEW FIRING RANGES',0,330,t,s.t0+.1,C.amber);});
+S('But look closely, and something',[34.2,61.8,9,9],(t,l,s)=>{sat('novaya_vilga',t,s,{lab:'Novaya Vilga, Russian Karelia',only26:true,dim:.45});chip('THE SOLDIERS?',0,330,t,at('The soldiers.'),C.red);});
+S('To find them, you have',[33.5,56,3.35,3.5],(t,l,s)=>{hl('804',t,s.t0-1,C.amber,'',{fa:.14});hl('246',t,s.t0-1,C.cyan,'',{fa:.12});ruler(K4.nv,K4.olek,'~1,500 KM SOUTH',t,s.t0+.2,C.amber);pin(K4.olek,t,s.t0+1.4,C.amber,60);});
+B('To a part of Ukraine','wh4',0,(t,l,s)=>{dim(.1);chip('37 VILLAGES · UKRAINE SAYS',0,330,t,s.t0+.6,C.cyan);});
+B('Those two stories are the','wh2',0,(t,l,s)=>{dim(.15);});
+B('And together, they tell you','snow2',0,(t,l,s)=>{dim(.15);});
+B('It is not this winter.','fin3',0,(t,l,s)=>{dim(.25);chip('THE DAY THE WAR ENDS',0,330,t,at('It is the day the'),C.amber);});
+// ---------------- WHAT THE SATELLITES CAUGHT ----------------
+S('Start with what the satellites',[29,60.7,9,9],(t,l,s)=>{sat('kamenka',t,s,{lab:'Kamenka, Karelian Isthmus',wipe:1.2});},{sx:[[0,'whoosh_long',-20]]});
+S('The images were compared by',[34.4,61.8,9,9],(t,l,s)=>{sat('petrozavodsk',t,s,{lab:'Petrozavodsk area, Karelia',wipe:1.2});chip('ONE YEAR APART',0,330,t,s.t0+.3,C.amber);});
+S('The biggest change is that',[34.2,61.8,9,9],(t,l,s)=>{sat('novaya_vilga',t,s,{lab:'Novaya Vilga, Russian Karelia',only26:true});});
+B('The land has been cleared','par1',0,(t,l,s)=>{dim(.1);chip('44TH ARMY CORPS (NEW)',0,330,t,at('Analysts say parts of a'),C.red);});
+S('A short drive away, near',[34.3,61.8,7.4,7.6],(t,l,s)=>{site(K4.ptz,'PETROZAVODSK','Largest equipment depot near Finland',t,s.t0+.2,{col:C.red});site(K4.nv,'NOVAYA VILGA','',t,s.t0+.6,{col:C.amber,dx:-220,dy:-60});});
+B('It just gained three new','trn1',0,(t,l,s)=>{dim(.1);chip('3 NEW BUILDINGS · POSSIBLE BUNKERS',0,330,t,s.t0+.2,C.amber);});
+B('Next to it, another patch','rail1',0,(t,l,s)=>{dim(.1);chip('NEW RAILWAY BRIGADE SITE',0,330,t,s.t0+.4,C.amber);});
+S('Then there is Kamenka.',[28.6,60.75,7.0,7.2],(t,l,s)=>{hl('246',t,s.t0-1,C.cyan,'',{fa:.16});firu(t,s.t0-1);ruler(K4.kam,K4.vaa,'~60 KM',t,s.t0+.3,C.amber);site(K4.kam,'KAMENKA','69th Motor Rifle Division',t,s.t0+.6,{col:C.red,dx:180,dy:-100});cname([25.6,61.0],'FINLAND',t,s.t0+.4,{size:30});});
+B('It is home to Russia\'s','bmp1',0,(t,l,s)=>{dim(.1);});
+B('Two years ago, that unit','btr2',0,(t,l,s)=>{dim(.1);chip('BRIGADE → DIVISION',0,330,t,s.t0+.3,C.amber);});
+S('And in the far north,',[30.5,69.45,7.4,7.6],(t,l,s)=>{hl('578',t,s.t0-1,C.cyan,'',{fa:.18});hl('246',t,s.t0-1,C.cyan,'',{fa:.12});ruler(K4.kor,K4.nor,'16 KM',t,s.t0+.3,C.amber);site(K4.kor,'KORZUNOVO','Abandoned airfield',t,s.t0+.6,{col:C.red,dx:200,dy:-60});cname([28.6,70.1],'NORWAY',t,s.t0+.4,{size:30});});
+S('crews have cleared ground for',[31,69.4,9,9],(t,l,s)=>{sat('korzunovo',t,s,{lab:'Korzunovo, Murmansk region',wipe:.6});});
+B('What stands out to the','arc1',0,(t,l,s)=>{dim(.1);});
+S('In Goodhind\'s words, what is',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_goodhind',null,null,'','',t,s,C.amber,{src:'DEFENSE NEWS · WILLIAM GOODHIND, CONTESTED GROUND',w:1760}));
+B('And this is not just','con1',0,(t,l,s)=>{dim(.1);chip('RUSSIAN MoD: SITE INSPECTED',0,330,t,at('In June, Russia\'s own Defence'),C.red);});
+// ---------------- WHY NOW ----------------
+B('Why now?','flag1',0,(t,l,s)=>{dim(.2);},{sx:[[0,'whoosh_long',-20]]});
+S('Because the map changed.',[27,64,4.2,4.4],(t,l,s)=>{hl('246',t,s.t0,C.cyan,'',{fa:.28});hl('643',t,s.t0-1,C.red,'',{fa:.08});cname([26,63.5],'FINLAND · NATO 2023',t,s.t0+.4,{size:30});});
+S('Overnight, the alliance\'s border with',[27,64,4.2,4.4],(t,l,s)=>{hl('246',t,s.t0-1,C.cyan,'',{fa:.22});firu(t,s.t0);chip('~1,300 KM MORE NATO–RUSSIA BORDER',0,330,t,s.t0+.6,C.amber);});
+B('Moscow called it a dangerous','flag2',0,(t,l,s)=>{dim(.15);chip('MOSCOW: “A DANGEROUS HISTORIC MISTAKE”',0,330,t,s.t0+.3,C.red);});
+B('In February 2024, it brought','lmd1',0,(t,l,s)=>{dim(.1);chip('LENINGRAD MILITARY DISTRICT · 2024',0,330,t,s.t0+.3,C.red);});
+B('These five sites are what','rng3',0,(t,l,s)=>{dim(.1);});
+S('And it is not only',[29,59.6,6.0,6.2],(t,l,s)=>{hl('233',t,s.t0-1,C.cyan,'',{fa:.22});hl('246',t,s.t0-1,C.cyan,'',{fa:.1});site(K4.narva,'NARVA','Estonia–Russia border',t,s.t0+.3,{col:C.amber,dx:-200,dy:-80});pin(K4.luga,t,s.t0+.7,C.red,50);cname([29.85,58.55],'LUGA',t,s.t0+.7,{size:24});});
+B('An anonymous open-source analyst who','btr1',0,(t,l,s)=>{dim(.1);});
+S('That analyst says it shows',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_estonia',null,null,'','',t,s,C.amber,{src:'MEDUZA · CITING “SHELLS AND STEEL”'}));
+S('That is one analyst\'s reading,',[28.5,59.4,7.0,7.2],(t,l,s)=>{hl('233',t,s.t0-1,C.cyan,'',{fa:.2});site(K4.narva,'NARVA','',t,s.t0-1,{col:C.amber,dx:-160,dy:-80});chip('ONE ANALYST · NOT A CONFIRMED PLAN',0,330,t,s.t0+.2,C.amber);});
+// ---------------- IS RUSSIA ABOUT TO ATTACK? ----------------
+B('So, is Russia about to','arc2',0,(t,l,s)=>{dim(.15);},{sx:[[0,'whoosh_long',-20]]});
+S('Here is what the satellites',[29,60.7,9,9],(t,l,s)=>{sat('kamenka',t,s,{lab:'Kamenka, Karelian Isthmus',only26:true,dim:.3});chip('BUILDINGS · ROADS · CLEARED FOREST',0,330,t,s.t0+.3,C.white);});
+B('They do not show intent.','trn2',0,(t,l,s)=>{dim(.15);chip('NO SIGN OF TROOPS MASSING',0,330,t,at('And they do not show'),C.amber);});
+B('That sign is missing.','par2',0,(t,l,s)=>{dim(.2);});
+S('Most of the units belonging',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_meduza',null,null,'','',t,s,C.amber,{src:'MEDUZA'}));
+S('Finnish analyst Emil Kastehelmi says',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_kast',null,null,'','',t,s,C.amber,{src:'DEFENSE NEWS · EMIL KASTEHELMI, BLACK BIRD GROUP'}));
+B('And there are no clear','cons1',0,(t,l,s)=>{dim(.15);chip('NO SIGN OF NEW MOBILISATION',0,330,t,s.t0+.3,C.amber);});
+S('In other words, Russia is',[34.2,61.8,9,9],(t,l,s)=>{sat('novaya_vilga',t,s,{lab:'Novaya Vilga, Russian Karelia',only26:true,dim:.35});chip('HOMES FOR AN ARMY STILL AT WAR',0,330,t,s.t0+.3,C.red);});
+// ---------------- OPERATION WHALE ----------------
+B('And that war is not','ud1',0,(t,l,s)=>{dim(.1);},{sx:[[0,'whoosh_long',-20]]});
+B('On Thursday, the commander of','apo',4,(t,l,s)=>{dim(.05);});
+B('Its code name: Operation Whale.','wh3',0,(t,l,s)=>{dim(.2);kin('OPERATION WHALE',W/2,H/2-20,t,s.t0+.2,s.t1+.3,120,C.white,{ls:8});});
+S('In ten months, he said,',[36.3,48.15,7.2,7.4],(t,l,s)=>{['Dnipropetrovsk','Zaporizhzhia'].forEach((n,i)=>oblast(n,t,s.t0+i*.3,C.cyan,.18));ringKm(K4.olek,30,t,s.t0+.6,C.cyan);site(K4.olek,'OLEKSANDRIVKA DIRECTION','37 settlements · 875 km² (Ukraine says)',t,s.t0+.8,{col:C.cyan,dx:220,dy:-120});});
+S('We not only stopped the',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_apostol','ph_apostol','flag_ua','OLEH APOSTOL','COMMANDER, AIR ASSAULT FORCES',t,s,C.cyan,{src:'KYIV POST'}));
+B('He claims the operation wrecked','dr1',0,(t,l,s)=>{dim(.1);chip('16,000 RUSSIAN TROOPS · UKRAINIAN CLAIM',0,330,t,s.t0+.6,C.amber);});
+B('How do you push back','wh5',0,(t,l,s)=>{dim(.15);});
+S('According to Apostol, drones flew',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_whale',null,null,'','',t,s,C.cyan,{src:'KYIV POST',w:1150}));
+B('Ground robots carried out more','ugv3',0,(t,l,s)=>{dim(.1);chip('5,000+ ROBOT SUPPLY RUNS',0,330,t,s.t0+.3,C.cyan);});
+B('and even pulling out the','ugv1',0,(t,l,s)=>{dim(.1);});
+B('And to cross rivers under','sub1',0,(t,l,s)=>{dim(.1);});
+B('a crossing hidden just below','sub2',0,(t,l,s)=>{dim(.1);chip('“SUBMERGED BRIDGE”',0,330,t,s.t0+.2,C.cyan);});
+B('Now, the caveats.','dr2',0,(t,l,s)=>{dim(.25);chip('ALL FIGURES: UKRAINE’S MILITARY',0,330,t,s.t0+.2,C.amber);});
+S('But the Ukrainian mapping project',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_deepstate',null,null,'','',t,s,C.cyan,{src:'MILITARNYI',w:1000}));
+S('And the Institute for the',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_isw',null,null,'','',t,s,C.cyan,{src:'INSTITUTE FOR THE STUDY OF WAR · 4 DEC 2026'}));
+B('It is not a turning','ud2',0,(t,l,s)=>{dim(.1);});
+S('Elsewhere, Russia is still advancing,',[37.2,48.4,7.0,7.2],(t,l,s)=>{site(K4.kost,'KOSTIANTYNIVKA','Russian forces advancing',t,s.t0+.2,{col:C.red,dx:200,dy:-90});site(K4.olek,'OLEKSANDRIVKA DIR.','Ukrainian gains',t,s.t0+.5,{col:C.cyan,dx:-260,dy:60});});
+B('But it shows something important.','sub3',0,(t,l,s)=>{dim(.1);});
+B('Russia\'s army is stretched.','ud3',0,(t,l,s)=>{dim(.1);chip('STRETCHED',0,330,t,s.t0+.2,C.red);});
+B('So the army meant for','mlrs',0,(t,l,s)=>{dim(.15);});
+// ---------------- THE TWIST ----------------
+B('And this is where the','fin1',0,(t,l,s)=>{dim(.25);kin('THE DAY AFTER THE WAR',W/2,H/2-20,t,s.t0+.2,s.t1+.3,110,C.white,{ls:6});},{sx:[[0,'whoosh_long',-20]]});
+B('For NATO, a Russian army','fin2',0,(t,l,s)=>{dim(.1);});
+S('Every brigade fighting near Kharkiv',[32.5,55,3.55,3.7],(t,l,s)=>{hl('804',t,s.t0-1,C.amber,'',{fa:.12});site(K4.khar,'KHARKIV','',t,s.t0+.2,{col:C.red,dx:180,dy:-40});site(K4.kam,'KAMENKA','barracks waiting',t,s.t0+.6,{col:C.amber,dx:-220,dy:-60});strike(K4.khar,K4.kam,t,s.t0+1.0,1.8,{col:C.red,dash:[14,10],noHit:true,bend:.12});APX('Illustrative');});
+B('But wars end.','cons3',0,(t,l,s)=>{dim(.15);});
+B('And when the guns stop','par1',5,(t,l,s)=>{dim(.15);});
+B('Tens of thousands of soldiers,','rng2',0,(t,l,s)=>{dim(.1);chip('DRONES · ARTILLERY · GLIDE BOMBS',0,330,t,s.t0+.6,C.red);});
+S('And somewhere, it turns out,',[34.2,61.8,9,9],(t,l,s)=>{sat('novaya_vilga',t,s,{lab:'Novaya Vilga, Russian Karelia',wipe:.4});});
+S('On the Finnish border. Near',[30,64,4.0,4.2],(t,l,s)=>{hl('246',t,s.t0-1,C.cyan,'',{fa:.14});hl('233',t,s.t0-1,C.cyan,'',{fa:.14});hl('578',t,s.t0-1,C.cyan,'',{fa:.12});firu(t,s.t0-1);[[K4.kam,'FINNISH BORDER'],[K4.narva,'NEAR ESTONIA'],[K4.kor,'16 KM FROM NORWAY']].forEach(([p,n],i)=>{ping(p,t,at(['On the Finnish border.','Near Estonia.','Sixteen kilometres from Norway.'][i]),C.red,70);site(p,n,'',t,at(['On the Finnish border.','Near Estonia.','Sixteen kilometres from Norway.'][i]),{col:C.red,dx:[200,-240,200][i],dy:[-40,60,-60][i]});});});
+S('That is the real message',[34.4,61.8,9,9],(t,l,s)=>{sat('petrozavodsk',t,s,{lab:'Petrozavodsk area, Karelia',wipe:.5});});
+B('It is preparing for the','bmp1',9,(t,l,s)=>{dim(.15);chip('BUILT FOR THE DAY AFTER THE WAR',0,330,t,s.t0+.2,C.red);});
+B('Finland has seen this coming.','vaa1',0,(t,l,s)=>{dim(.1);chip('BORDER CLOSED SINCE DEC 2023',0,330,t,at('It closed its border with'),C.cyan);});
+B('It is building a two-hundred-kilometre','fen2',0,(t,l,s)=>{dim(.1);chip('200 KM BORDER FENCE',0,330,t,s.t0+.2,C.cyan);});
+B('It pulled out of the','fbg1',0,(t,l,s)=>{dim(.1);chip('OUT OF THE LANDMINE TREATY',0,330,t,s.t0+.2,C.cyan);});
+B('And it plans to grow','fin4',0,(t,l,s)=>{dim(.1);chip('~1,000,000 RESERVISTS BY 2031',0,330,t,s.t0+.3,C.cyan);});
+B('In a country of five','fin5',0,(t,l,s)=>{dim(.1);chip('5.5 MILLION PEOPLE',0,330,t,s.t0+.2,C.white);});
+B('Even so, analysts warn that','dusk',0,(t,l,s)=>{dim(.15);chip('FINLAND ALREADY OUTNUMBERED',0,330,t,s.t0+.5,C.red);});
+S('And Kastehelmi expects more of',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_kast2',null,null,'','',t,s,C.amber,{src:'DEFENSE NEWS · EMIL KASTEHELMI',w:1760}));
+B('Which leaves NATO with an','flag3',0,(t,l,s)=>{dim(.15);});
+B('Right now, Europe and Ukraine','zel',0,(t,l,s)=>{dim(.05);});
+S('America\'s top diplomat has reportedly',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_rubio','ph_rubio','flag_us','MARCO RUBIO','U.S. SECRETARY OF STATE',t,s,C.cyan,{src:'KYIV POST'}));
+B('But if a deal does','cons2',0,(t,l,s)=>{dim(.15);});
+// ---------------- WATCH LIST ----------------
+B('Here is what will tell','pat1',0,(t,l,s)=>{dim(.15);},{sx:[[0,'whoosh_long',-20]]});
+B('First, the troops.','trn1',7,(t,l,s)=>{dim(.15);tag('1 · THE TROOPS',t,s.t0,C.amber);});
+S('The day satellite images show',[29,60.7,9,9],(t,l,s)=>{sat('kamenka',t,s,{lab:'Kamenka, Karelian Isthmus',only26:true,dim:.3});chip('CONSTRUCTION → DEPLOYMENT?',0,330,t,s.t0+.5,C.red);});
+B('Second, Operation Whale.','wh7',0,(t,l,s)=>{dim(.15);tag('2 · OPERATION WHALE',t,s.t0,C.amber);});
+B('If Russia pushes back hard,','fpv3',0,(t,l,s)=>{dim(.1);});
+B('And third, the talks.','sign1',0,(t,l,s)=>{dim(.15);tag('3 · THE TALKS',t,s.t0,C.amber);});
+B('Watch whether Europe asks for','nor1',0,(t,l,s)=>{dim(.1);});
+B('Because once those troops move','nor3',0,(t,l,s)=>{dim(.1);});
+B('For now, the barracks are','pat2',0,(t,l,s)=>{dim(.15);});
+S('This is Northbound.',[30,62,4.2,4.3],(t,l,s)=>{endcard(t,s.t0+.2);},{endcard:true});
