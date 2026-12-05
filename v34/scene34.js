@@ -296,7 +296,7 @@ Object.assign(V,{
  sto1:['foot/nb16/sto1.mp4','Russian military vehicles in storage · Russian MoD footage'],
  trn1:['foot/nb16/trn1.mp4','Russian armour moved by rail · '+RU],trn2:['foot/nb16/trn2.mp4','Russian armour moved by rail · '+RU],
  rail1:['foot/nb16/rail1.mp4','Russian railway troops exercise · '+RU],
- lmd1:['foot/nb16/lmd1.mp4','Leningrad Military District units, exercise · Russian MoD footage'],
+ lmd1:['foot/nb16/lmd1.mp4','Leningrad Military District units, exercise · Russian MoD footage'],lmd2:['foot/nb16/lmd2.mp4','Leningrad Military District units, exercise · Russian MoD footage'],
  cons1:['foot/nb16/cons1.mp4','Russian conscripts, Moscow, 2026 · Russian MoD footage'],cons2:['foot/nb16/cons2.mp4','Russian conscripts, 2026 · Russian MoD footage'],cons3:['foot/nb16/cons3.mp4','Russian conscripts, 2026 · Russian MoD footage'],
  nor1:['foot/nb16/nor1.mp4','Norway–Russia border, Finnmark (2021) · Norwegian Armed Forces'],nor3:['foot/nb16/nor3.mp4','Norwegian border patrol, Finnmark (archive) · Norwegian Armed Forces'],
  flag1:['foot/nb16/flag1.mp4','Finland’s flag raised at NATO HQ, 4 Apr 2023 · NATO'],flag2:['foot/nb16/flag2.mp4','Finland joins NATO, 4 Apr 2023 · NATO'],flag3:['foot/nb16/flag3.mp4','NATO headquarters, Brussels (archive) · NATO'],
@@ -370,7 +370,7 @@ S('Start with what the satellites',[29,60.7,9,9],(t,l,s)=>{sat('kamenka',t,s,{la
 S('The images were compared by',[34.4,61.8,9,9],(t,l,s)=>{sat('petrozavodsk',t,s,{lab:'Petrozavodsk area, Karelia',wipe:1.2});chip('ONE YEAR APART',0,330,t,s.t0+.3,C.amber);});
 S('The biggest change is that',[34.2,61.8,9,9],(t,l,s)=>{sat('novaya_vilga',t,s,{lab:'Novaya Vilga, Russian Karelia',only26:true});});
 B('The land has been cleared','par1',0,(t,l,s)=>{dim(.1);chip('44TH ARMY CORPS (NEW)',0,330,t,at('Analysts say parts of a'),C.red);});
-S('A short drive away, near',[34.3,61.8,7.4,7.6],(t,l,s)=>{site(K4.ptz,'PETROZAVODSK','Largest equipment depot near Finland',t,s.t0+.2,{col:C.red});site(K4.nv,'NOVAYA VILGA','',t,s.t0+.6,{col:C.amber,dx:-220,dy:-60});});
+S('A short drive away, near',[34.25,61.82,6.9,8.0],(t,l,s)=>{site(K4.ptz,'PETROZAVODSK','Largest equipment depot near Finland',t,s.t0+.2,{col:C.red});site(K4.nv,'NOVAYA VILGA','',t,s.t0+.6,{col:C.amber,dx:-220,dy:-60});});
 B('It just gained three new','trn1',0,(t,l,s)=>{dim(.1);chip('3 NEW BUILDINGS · POSSIBLE BUNKERS',0,330,t,s.t0+.2,C.amber);});
 B('Next to it, another patch','rail1',0,(t,l,s)=>{dim(.1);chip('NEW RAILWAY BRIGADE SITE',0,330,t,s.t0+.4,C.amber);});
 S('Then there is Kamenka.',[28.6,60.75,7.0,7.2],(t,l,s)=>{hl('246',t,s.t0-1,C.cyan,'',{fa:.16});firu(t,s.t0-1);ruler(K4.kam,K4.vaa,'~60 KM',t,s.t0+.3,C.amber);site(K4.kam,'KAMENKA','69th Motor Rifle Division',t,s.t0+.6,{col:C.red,dx:180,dy:-100});cname([25.6,61.0],'FINLAND',t,s.t0+.4,{size:30});});
@@ -397,7 +397,8 @@ B('So, is Russia about to','arc2',0,(t,l,s)=>{dim(.15);},{sx:[[0,'whoosh_long',-
 S('Here is what the satellites',[29,60.7,9,9],(t,l,s)=>{sat('kamenka',t,s,{lab:'Kamenka, Karelian Isthmus',only26:true,dim:.3});chip('BUILDINGS · ROADS · CLEARED FOREST',0,330,t,s.t0+.3,C.white);});
 B('They do not show intent.','trn2',0,(t,l,s)=>{dim(.15);chip('NO SIGN OF TROOPS MASSING',0,330,t,at('And they do not show'),C.amber);});
 B('That sign is missing.','par2',0,(t,l,s)=>{dim(.2);});
-S('Most of the units belonging',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_meduza',null,null,'','',t,s,C.amber,{src:'MEDUZA'}));
+B('Most of the units belonging','lmd2',0,(t,l,s)=>{dim(.1);});
+S('According to the independent Russian',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_meduza',null,null,'','',t,s,C.amber,{src:'MEDUZA'}));
 S('Finnish analyst Emil Kastehelmi says',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_kast',null,null,'','',t,s,C.amber,{src:'DEFENSE NEWS · EMIL KASTEHELMI, BLACK BIRD GROUP'}));
 B('And there are no clear','cons1',0,(t,l,s)=>{dim(.15);chip('NO SIGN OF NEW MOBILISATION',0,330,t,s.t0+.3,C.amber);});
 S('In other words, Russia is',[34.2,61.8,9,9],(t,l,s)=>{sat('novaya_vilga',t,s,{lab:'Novaya Vilga, Russian Karelia',only26:true,dim:.35});chip('HOMES FOR AN ARMY STILL AT WAR',0,330,t,s.t0+.3,C.red);});
