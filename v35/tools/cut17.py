@@ -26,6 +26,13 @@ L=[
 ('art1','e2',110,8,'fill',None),('art2','e2',200,8,'fill',None),('art3','e2',516,7,'fill',None),
 ('kh1','r3',11.5,8.5,'fill',None),
 ('mfg2','b202',320,8,'fill',TW),
+('ru7','p201',0,10,'fill',None),('ru8','p201',14,10,'fill',None),('ru9','p201',48,10,'fill',None),('ru10','p201',100,10,'fill',None),('ru11','p201',122,10,'fill',None),
+('ru12','p202',0,10,'fill',None),('ru13','p202',72,10,'fill',None),('ru14','p202',98,10,'fill',None),
+('z6','p7',12,10,'fill',None),('z7','p7',24,10,'fill',None),('z8','p7',36,10,'fill',None),
+('tu5','b1',62,10,'fill',None),('tu6','b1',82,10,'fill',None),
+('us8','n52',28,10,'fill',None),('us9','n52',140,10,'fill',None),('us10','n52',178,10,'fill',None),('us11','n52',205,10,'fill',None),
+('art4','e2',250,10,'fill',None),('art5','e2',300,10,'fill',None),
+('pl6','n41',8,10,'fill',None),('pl7','n41',30,10,'fill',None),
 ]
 def go(r):
   k,s,ss,d,m,c=r

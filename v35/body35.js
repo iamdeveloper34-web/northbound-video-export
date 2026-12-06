@@ -62,6 +62,15 @@ Object.assign(V,{
  lt1:['foot/nb17/lt1.mp4','Lithuanian troops on border duty (2021, Belarus border) · Lithuanian Land Forces'],lt3:['foot/nb17/lt3.mp4','Lithuanian troops on border duty (2021, Belarus border) · Lithuanian Land Forces'],lt4:['foot/nb17/lt4.mp4','Lithuanian border (2021) · Lithuanian Land Forces'],
  mfg2:['foot/nb17/mfg2.mp4','Ukrainian mobile air-defence group, 2026 · '+UAF],art1:['foot/nb17/art1.mp4','U.S. Army artillery, Grafenwoehr, Germany, Nov 2026 · DVIDS'],art2:['foot/nb17/art2.mp4','U.S. Army artillery, Grafenwoehr, Germany, Nov 2026 · DVIDS'],art3:['foot/nb17/art3.mp4','U.S. Army artillery, Grafenwoehr, Germany, Nov 2026 · DVIDS'],
 });
+Object.assign(V,{
+ ru7:['foot/nb17/ru7.mp4','Russian troops, training (2019) · '+RU],ru8:['foot/nb17/ru8.mp4','Russian troops, training (2019) · '+RU],ru9:['foot/nb17/ru9.mp4','Russian troops, training (2019) · '+RU],ru10:['foot/nb17/ru10.mp4','Russian troops, training (2019) · '+RU],ru11:['foot/nb17/ru11.mp4','Russian troops, training (2019) · '+RU],
+ ru12:['foot/nb17/ru12.mp4','Russian motor-rifle exercise (2020) · '+RU],ru13:['foot/nb17/ru13.mp4','Russian motor-rifle exercise (2020) · '+RU],ru14:['foot/nb17/ru14.mp4','Russian motor-rifle exercise (2020) · '+RU],
+ z6:['foot/nb17/z6.mp4','Zapad-2021 exercise (2021) · '+RU],z7:['foot/nb17/z7.mp4','Zapad-2021 exercise (2021) · '+RU],z8:['foot/nb17/z8.mp4','Zapad-2021 exercise (2021) · '+RU],
+ tu5:['foot/nb17/tu5.mp4','Tu-95MS bombers (2017) · '+RU],tu6:['foot/nb17/tu6.mp4','Tu-95MS refuelling (2017) · '+RU],
+ us8:['foot/nb17/us8.mp4','NATO battlegroup Poland (2025) · DVIDS'],us9:['foot/nb17/us9.mp4','U.S. Abrams tanks in Poland (2025) · DVIDS'],us11:['foot/nb17/us11.mp4','NATO live-fire, Poland (2025) · DVIDS'],
+ art4:['foot/nb17/art4.mp4','U.S. Army artillery, Grafenwoehr, Germany, Nov 2026 · DVIDS'],art5:['foot/nb17/art5.mp4','U.S. Army artillery, Grafenwoehr, Germany, Nov 2026 · DVIDS'],
+ pl6:['foot/nb17/pl6.mp4','Polish and U.S. troops, Defender-Europe 20 (2020) · Polish Armed Forces'],pl7:['foot/nb17/pl7.mp4','Polish and U.S. troops, Defender-Europe 20 (2020) · Polish Armed Forces'],
+});
 // full-bleed still photo with slow push (archive photos)
 function still(key,t,s,cap){const im=IMG[key];if(!im)return;const z=1.04+0.10*Math.min(1,(t-s.t0)/10),sc=Math.max(W/im.width,H/im.height)*z;ctx.drawImage(im,(W-im.width*sc)/2,(H-im.height*sc)/2,im.width*sc,im.height*sc);dim(.12);
  txt(cap,W-60,H-44,{size:18,font:'Inter',weight:700,align:'right',a:.9});}
@@ -73,40 +82,40 @@ B('and the CIA director admitted','put1',0,(t,l,s)=>{dim(.08);});
 S('Hours later, more than 10',[36.9,56.2,6.4,6.9],(t,l,s)=>{hl('643',t,s.t0-1,C.red,'',{fa:.22});site(P5.mos,'MOSCOW','',t,s.t0+.2,{col:C.white,dx:150,dy:60});site(P5.red,'CHEMICAL PLANT','explosions reported',t,s.t0+.7,{col:C.red,dx:-260,dy:-110});const [x,y]=pr(P5.red);fireG(x,y,34,t,A(t,s.t0+1,.4));},{sx:[[0,'whoosh_long',-20]]});
 B('And behind closed doors in','natow',0,(t,l,s)=>{dim(.08);});
 S('major European powers blocked a',[12,50,4.6,4.8],(t,l,s)=>{hl('276',t,s.t0,C.red,'',{fa:.5});hl('380',t,s.t0+.3,C.red,'',{fa:.5});hl('616',t,s.t0+.8,C.cyan,'',{fa:.5});chip('BLOCKED',0,330,t,s.t0+1.2,C.red);});
-B('By the end of this video,','mi6b',0,(t,l,s)=>{dim(.08);});
-B('and why the CIA says','rat2',0,(t,l,s)=>{dim(.08);});
+B('By the end of this video,','ru9',0,(t,l,s)=>{dim(.08);});
+B('and why the CIA says','ru13',0,(t,l,s)=>{dim(.08);});
 B('You\'ll know how Ukraine shot','mis1',0,(t,l,s)=>{dim(.08);});
 B('yet still lost a dozen','sam',0,(t,l,s)=>{dim(.1);});
 S('and what burned north of',[36.6,56.4,7.2,7.5],(t,l,s)=>{site(P5.red,'REDKINO','',t,s.t0+.2,{col:C.red,dx:160,dy:-90});const [x,y]=pr(P5.red);fireG(x,y,40,t,A(t,s.t0+.4,.4));});
-B('And you\'ll know why Germany','rutte1',0,(t,l,s)=>{dim(.08);});
+B('And you\'ll know why Germany','pl6',0,(t,l,s)=>{dim(.08);});
 B('and the $8.6 billion backup','us4',0,(t,l,s)=>{dim(.1);});
 // ---------------- PART 1: THE SPY CHIEFS ----------------
 B('Let\'s start with the two','mi6w',0,(t,l,s)=>{dim(.15);tag('1 · THE SPY CHIEFS',t,s.t0,C.amber);},{sx:[[0,'whoosh_long',-20]]});
 S('At the Doha Forum, MI6',[48,28,5.2,5.4],(t,l,s)=>{hl('634',t,s.t0,C.cyan,'',{fa:.5});site(P5.doha,'DOHA FORUM','MI6 chief Blaise Metreweli · 5 Dec',t,s.t0+.4,{col:C.cyan,dx:-300,dy:-120});});
 S('According to MI6, more than',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_mi6','ph_metreweli','flag_gb','BLAISE METREWELI','CHIEF, MI6',t,s,C.cyan,{src:'DEFENCE INDUSTRY EUROPE'}));
 S('and they are still climbing',[60,58,3.0,3.15],(t,l,s)=>{hl('643',t,s.t0-1,C.red,'',{fa:.3});bg(.35);counter(50000,W/2,H/2+20,t,s.t0+.2,s.t0+1.8,{pre:'~',size:150,color:C.red});txt('DEAD OR WOUNDED · EVERY MONTH',W/2,H/2+100,{size:40,align:'center',ls:4,a:A(t,s.t0+1,.3)});});
-B('Metreweli warned that Moscow is','mi6c',0,(t,l,s)=>{dim(.08);});
-B('Now pause and think about','put3',0,(t,l,s)=>{dim(.08);});
+B('Metreweli warned that Moscow is','ru7',0,(t,l,s)=>{dim(.08);});
+B('Now pause and think about','ru14',0,(t,l,s)=>{dim(.08);});
 B('If Russia is losing 50,000','ru2',0,(t,l,s)=>{dim(.1);});
-B('especially now that the United','nac1',0,(t,l,s)=>{dim(.08);});
-B('NATO, and Ukraine have united','nac2',0,(t,l,s)=>{dim(.08);});
+B('especially now that the United','us8',0,(t,l,s)=>{dim(.08);});
+B('NATO, and Ukraine have united','us9',0,(t,l,s)=>{dim(.08);});
 S('That question takes us across',[-60,40,2.05,2.15,-110,36],(t,l,s)=>{site(P5.simi,'REAGAN NATIONAL DEFENSE FORUM','Simi Valley, California',t,s.t0+1.4,{col:C.cyan,dx:160,dy:-110});},{zin:0});
 B('Speaking at the Ronald Reagan','rat3',0,(t,l,s)=>{dim(.08);});
 S('According to US intelligence, Putin',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_ratcliffe','ph_ratcliffe','flag_us','JOHN RATCLIFFE','CIA DIRECTOR',t,s,C.cyan,{src:'AP VIA THE SPOKESMAN-REVIEW',w:1450}));
-B('Ratcliffe said US assessments disagree.','rat2',4,(t,l,s)=>{dim(.08);});
+B('Ratcliffe said US assessments disagree.','mpad',0,(t,l,s)=>{dim(.08);});
 B('Washington believes Ukraine will hold','tmp1',0,(t,l,s)=>{dim(.1);chip('US VIEW: UKRAINE HOLDS',0,330,t,s.t0+.3,C.cyan);});
-B('and that real pressure to','put5',0,(t,l,s)=>{dim(.08);});
-B('But here is the twist','put6',0,(t,l,s)=>{dim(.08);});
-B('Why is Putin so convinced','pm2',0,(t,l,s)=>{dim(.08);});
-B('Ratcliffe admitted he traveled to','rat1',4,(t,l,s)=>{dim(.08);});
+B('and that real pressure to','ru10',0,(t,l,s)=>{dim(.08);});
+B('But here is the twist','z6',1,(t,l,s)=>{dim(.08);});
+B('Why is Putin so convinced','tu5',0,(t,l,s)=>{dim(.08);});
+S('Ratcliffe admitted he traveled to',[-20,50,2.6,2.75],(t,l,s)=>{hl('840',t,s.t0-1,C.cyan,'',{fa:.3});hl('643',t,s.t0-1,C.red,'',{fa:.25});ruler([-77.04,38.9],P5.mos,'CIA DIRECTOR → MOSCOW',t,s.t0+.3,C.amber);site([-77.04,38.9],'WASHINGTON','',t,s.t0+.2,{col:C.cyan,dx:-200,dy:-80});site(P5.mos,'MOSCOW','',t,s.t0+1.1,{col:C.red,dx:150,dy:-80});});
 B('because the assessments reaching the','pm1',0,(t,l,s)=>{dim(.08);chip('“ROSIER ASSESSMENTS”',0,330,t,s.t0+.8,C.amber);});
 S('And on the very same',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_isw',null,null,'','',t,s,C.amber,{src:'KYIV POST · ISW, 5 DEC 2026',w:1700}));
 B('Russian military command just fired','z1',0,(t,l,s)=>{dim(.1);});
 B('not because he lost a','z2',0,(t,l,s)=>{dim(.1);});
 B('but because he published AI-generated','z3',0,(t,l,s)=>{dim(.1);chip('FIRED OVER AI-FAKED FOOTAGE',0,330,t,s.t0+.4,C.red);});
 B('So that\'s the first answer.','ru3',0,(t,l,s)=>{dim(.15);});
-B('while the CIA says Putin','put2',0,(t,l,s)=>{dim(.08);});
-B('partly because his own commanders','pm3',0,(t,l,s)=>{dim(.08);});
+B('while the CIA says Putin','z7',0,(t,l,s)=>{dim(.08);});
+B('partly because his own commanders','ru11',0,(t,l,s)=>{dim(.08);});
 // ---------------- PART 2: THE BARRAGE ----------------
 B('And if you want to','tu1',0,(t,l,s)=>{dim(.1);tag('2 · THE BARRAGE',t,s.t0,C.amber);},{sx:[[0,'whoosh_long',-20]]});
 B('look at what hit Ukrainian','tu2',0,(t,l,s)=>{dim(.1);});
@@ -147,14 +156,14 @@ B('So that\'s the second answer.','rad4',0,(t,l,s)=>{dim(.12);});
 B('Patriot shortages are letting Russia\'s','mtr',4,(t,l,s)=>{dim(.1);});
 B('Which is why Keev appears','tu2',3,(t,l,s)=>{dim(.1);});
 // ---------------- PART 4: NATO SPLIT ----------------
-B('And Ukraine isn\'t the only','nac1',5,(t,l,s)=>{dim(.1);tag('4 · THE NATO SPLIT',t,s.t0,C.amber);},{sx:[[0,'whoosh_long',-20]]});
+B('And Ukraine isn\'t the only','us11',0,(t,l,s)=>{dim(.1);tag('4 · THE NATO SPLIT',t,s.t0,C.amber);},{sx:[[0,'whoosh_long',-20]]});
 B('Because what happened inside NATO','rut2',0,(t,l,s)=>{dim(.08);});
 S('For weeks, Poland has been',[27,51,5.0,5.2],(t,l,s)=>{hl('616',t,s.t0-1,C.cyan,'',{fa:.5});hl('804',t,s.t0-1,C.amber,'',{fa:.3});
  strike([37,51],[24.5,51.6],t,s.t0+.6,2.6,{png:'khside',L:80,bend:.06,col:C.red,stop:.55,intercept:true});chip('INTERCEPT OVER UKRAINE?',0,330,t,s.t0+2.2,C.cyan);},{sx:[[0,'whoosh_long',-20]]});
 B('And here is the surprise.','rubio1',0,(t,l,s)=>{dim(.08);});
 S('According to reports, U.S. Secretary',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_split',null,null,'','',t,s,C.cyan,{src:'KYIV POST',w:1600}));
 B('Normally, when Washington and NATO\'s','pl1',0,(t,l,s)=>{dim(.1);});
-B('Reports say opposition from Germany','rubio2',0,(t,l,s)=>{dim(.08);});
+B('Reports say opposition from Germany','pl7',0,(t,l,s)=>{dim(.08);});
 S('Berlin and Rome refused to',[14,48,4.9,5.1],(t,l,s)=>{hl('276',t,s.t0,C.red,'',{fa:.55});hl('380',t,s.t0+.3,C.red,'',{fa:.55});hl('616',t,s.t0-1,C.cyan,'',{fa:.4});site(P5.ber,'BERLIN','',t,s.t0+.5,{col:C.red,dx:-180,dy:-80});site(P5.rom,'ROME','',t,s.t0+.8,{col:C.red,dx:160,dy:-60});chip('NO CONSENSUS',0,330,t,s.t0+1.4,C.red);});
 B('And the fallout is already','pl2',0,(t,l,s)=>{dim(.1);});
 S('Instead of waiting for unanimous',[22,49,5.0,5.2],(t,l,s)=>{hl('616',t,s.t0,C.cyan,'',{fa:.55});hl('642',t,s.t0+.4,C.cyan,'',{fa:.45});site(P5.war,'WARSAW','',t,s.t0+.6,{col:C.cyan,dx:-200,dy:-80});site(P5.buc,'BUCHAREST','',t,s.t0+1,{col:C.cyan,dx:160,dy:-70});});
@@ -163,17 +172,17 @@ S('A project valued at $8.6',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_base',null,
 S('Meanwhile, further north, another unexpected',[22.5,54.9,6.6,6.9],(t,l,s)=>{hl('440',t,s.t0,C.cyan,'',{fa:.5});hl('643',t,s.t0-1,C.red,'',{fa:.25});site(P5.kal,'KALININGRAD','Russia',t,s.t0+.4,{col:C.red,dx:-200,dy:90});site(P5.vil,'VILNIUS','',t,s.t0+.8,{col:C.cyan,dx:150,dy:-80});});
 B('Lithuania abruptly suspended its plan','lt1',0,(t,l,s)=>{dim(.1);chip('EXTRA BORDER TROOPS SUSPENDED',0,330,t,s.t0+.6,C.amber);});
 B('raising fresh questions about how','lt4',0,(t,l,s)=>{dim(.1);});
-B('So that\'s the third answer.','rut3',0,(t,l,s)=>{dim(.08);});
-B('Even with U.S., backing for','rubio2',0,(t,l,s)=>{dim(.08);});
+B('So that\'s the third answer.','pl4',0,(t,l,s)=>{dim(.08);});
+B('Even with U.S., backing for','us9',0,(t,l,s)=>{dim(.08);});
 B('pushing Warsaw to seek bilateral','us7',0,(t,l,s)=>{dim(.1);});
 // ---------------- CLOSE + NEXT ----------------
 B('So let\'s close the loops.','krem',0,(t,l,s)=>{dim(.12);},{sx:[[0,'whoosh_long',-20]]});
-B('MI6 estimates Russia has reached','mi6a',3,(t,l,s)=>{dim(.08);});
-B('while the CIA says Putin won\'t','pm2',3,(t,l,s)=>{dim(.08);});
+B('MI6 estimates Russia has reached','ru8',0,(t,l,s)=>{dim(.08);});
+B('while the CIA says Putin won\'t','z8',0,(t,l,s)=>{dim(.08);});
 B('In the air war, Ukraine','mfg2',0,(t,l,s)=>{dim(.1);});
 B('But Patriot shortages let faster','pat1',0,(t,l,s)=>{dim(.08);});
 B('right before local reports pointed','kh1',0,(t,l,s)=>{dim(.08);});
-B('And in Brussels, reports say','rubio1',3,(t,l,s)=>{dim(.08);});
+B('And in Brussels, reports say','art4',0,(t,l,s)=>{dim(.08);});
 B('driving Warsaw toward an $8.6','us3',0,(t,l,s)=>{dim(.1);});
 B('So what happens next?','aew',0,(t,l,s)=>{dim(.1);});
 B('These are possibilities, not predictions.','art1',0,(t,l,s)=>{dim(.1);});
@@ -185,14 +194,14 @@ B('The wild card.','ru5',0,(t,l,s)=>{dim(.1);});
 S('Or a single winter barrage',[31.5,49,5.4,5.6],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.3});barrage(t,s.t0+.2);chip('THE GRID BEFORE SPRING',0,330,t,s.t0+1.2,C.red);});
 B('Three signals to watch.','ant1',0,(t,l,s)=>{dim(.12);});
 B('One, a date from Moscow.','put4',0,(t,l,s)=>{dim(.1);tag('1 · A DATE FROM MOSCOW',t,s.t0,C.amber);});
-B('Watch whether the Kremlin responds','krem',4,(t,l,s)=>{dim(.1);});
+B('Watch whether the Kremlin responds','tu6',0,(t,l,s)=>{dim(.1);});
 S('Two, satellite images of Redkino.',[36.3,56.65,12,12],(t,l,s)=>{sat('redkino',t,s,{lab:'Redkino · waiting for clear skies',onlyA:true,la:'2 · REDKINO DAMAGE',dim:.3});});
 B('Three, Warsaw and Washington.','us5',0,(t,l,s)=>{dim(.1);tag('3 · WARSAW + WASHINGTON',t,s.t0,C.amber);});
 B('base gets a public nod','art2',0,(t,l,s)=>{dim(.1);});
 B('1.6 million casualties.','ru3',3,(t,l,s)=>{dim(.1);});
 B('A Russian commander fired over','z4',0,(t,l,s)=>{dim(.1);});
 B('Explosions at a missile fuel','tu3',2,(t,l,s)=>{dim(.1);});
-B('And a sudden rift inside','nac2',4,(t,l,s)=>{dim(.1);});
+B('And a sudden rift inside','keys',0,(t,l,s)=>{dim(.1);});
 B('Everyone is waiting to see','us1',0,(t,l,s)=>{dim(.12);});
 B('Moscow, Keev, or the alliance','art3',0,(t,l,s)=>{dim(.12);});
 S('This story is moving fast.',[30,52,4.2,4.3],(t,l,s)=>{endcard(t,s.t0+.2);},{endcard:true});
