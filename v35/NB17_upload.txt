@@ -1,13 +1,12 @@
 NORTHBOUND EP17 — UPLOAD PACK
 =============================
 
-TITLE options (pick one, under 100 characters)
-1. CIA And MI6 Chiefs Just Revealed What Putin's Generals Weren't Telling Him  (77)
-2. MI6 Says Russia Has 1.6 Million Casualties. The CIA Says Putin Still Won't Deal Before Spring  (94)
+TITLE (locked, 77 characters)
+CIA And MI6 Chiefs Just Revealed What Putin's Generals Weren't Telling Him
 
 UPLOAD TIME: about 7 PM PKT (9 AM New York, 2 PM London). Change the title only after 24–48 hours, and only once.
 
-THUMBNAIL: thumbnb17/C_HD.jpg ("1.6 MILLION RUSSIAN CASUALTIES, SAYS MI6", owner image: Putin / burning column / Ratcliffe); backup D_HD.jpg ("CIA: PUTIN GETS ROSIER REPORTS"). Earlier: thumbnb17/A_HD.jpg ("SPY CHIEFS REVEAL WHAT PUTIN WASN'T TOLD"). Backup: thumbnb17/B_HD.jpg ("1.6 MILLION RUSSIAN CASUALTIES, SAYS MI6"). Owner's AI image (Ratcliffe, Metreweli, Putin, plant fire). The words baked into the top of the image were removed; faces untouched.
+THUMBNAIL: thumbnb17/E_HD.jpg ("PUTIN WASN'T TOLD THE TRUTH"); backups F_HD.jpg ("WHAT PUTIN'S GENERALS HID"), G_HD.jpg ("THE CIA CHIEF WENT TO RUSSIA..."), C_HD.jpg ("1.6 MILLION RUSSIAN CASUALTIES, SAYS MI6"). Owner image: Putin / burning column / Ratcliffe.
 
 
 DESCRIPTION
