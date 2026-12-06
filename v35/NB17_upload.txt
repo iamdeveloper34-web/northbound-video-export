@@ -1,20 +1,24 @@
 NORTHBOUND EP17 — UPLOAD PACK
 =============================
 
-TITLE (locked, 77 characters)
-CIA And MI6 Chiefs Just Revealed What Putin's Generals Weren't Telling Him
+TITLE (live from 7 Dec, 93 characters)
+MI6 Says Russia Has 1.6 Million Casualties — Then The CIA Revealed What Putin Isn't Being Told
+First title: CIA And MI6 Chiefs Just Revealed What Putin's Generals Weren't Telling Him (changed after ~2 h, 30 views, CTR 8%, AVD ~6 min).
 
 UPLOAD TIME: about 7 PM PKT (9 AM New York, 2 PM London). Change the title only after 24–48 hours, and only once.
 
-THUMBNAIL: thumbnb17/E_HD.jpg ("PUTIN WASN'T TOLD THE TRUTH"); backups F_HD.jpg ("WHAT PUTIN'S GENERALS HID"), G_HD.jpg ("THE CIA CHIEF WENT TO RUSSIA..."), C_HD.jpg ("1.6 MILLION RUSSIAN CASUALTIES, SAYS MI6"). Owner image: Putin / burning column / Ratcliffe.
+THUMBNAIL (live): thumbnb17/G_HD.jpg ("THE CIA CHIEF WENT TO RUSSIA..."); backups E_HD.jpg ("PUTIN WASN'T TOLD THE TRUTH"), F_HD.jpg ("WHAT PUTIN'S GENERALS HID"), C_HD.jpg ("1.6 MILLION RUSSIAN CASUALTIES, SAYS MI6"). Owner image: Putin / burning column / Ratcliffe.
 
 
 DESCRIPTION
 -----------
-On the same weekend, the heads of Britain's MI6 and America's CIA both spoke about Russia's war. MI6 chief Blaise Metreweli put Russian casualties at more than 1.6 million, including over 600,000 killed. CIA Director John Ratcliffe said Putin is unlikely to consider a deal before spring, and that the Kremlin had been getting "rosier assessments" of the war than US intelligence. Hours later, local reports described explosions at the Redkino plant in Tver Oblast, which makes a fuel component for Russia's Kh-101 cruise missiles. And in Brussels, NATO split over Poland's plan to shoot down Russian missiles over Ukraine.
+Britain's MI6 says Russia has now suffered more than 1.6 million casualties in Ukraine, including over 600,000 killed, and is still losing around 50,000 soldiers a month. On the same weekend, CIA Director John Ratcliffe said he traveled to Russia because the Kremlin was getting "rosier assessments" of the war than US intelligence, and that Putin is unlikely to make a deal before spring because he believes Ukraine will break this winter.
+
+What does Putin think is happening, and what is really happening? Hours later, Ukraine shot down all 25 Kh-101 cruise missiles in a mass Russian attack, but ballistic missiles still got through. Then local reports described explosions at the Redkino plant north of Moscow, which makes fuel for those same missiles. And in Brussels, NATO split over Poland's plan to shoot Russian missiles down over Ukraine.
 
 In this video:
-• What MI6 and the CIA revealed, and why Putin is waiting for spring
+• MI6's 1.6 million figure, and what the CIA says Putin isn't being told
+• Why Putin is waiting for spring, and the Russian commander fired over AI-faked videos
 • The overnight barrage: 25 of 25 Kh-101s shot down, and why ballistic missiles still got through
 • Redkino: the plant behind Kh-101 fuel, and what is and isn't confirmed
 • The NATO split: Germany, Italy, Poland and the $8.6 billion US base question
@@ -56,7 +60,7 @@ Subscribe to Northbound: what changed, and what it means for you.
 
 
 TAGS
-MI6 Russia casualties, Blaise Metreweli, Doha Forum, CIA Ratcliffe Putin, Reagan National Defense Forum, Putin spring peace talks, Russia 1.6 million casualties, Kh-101, Redkino plant, Tver drone strike, Decilin-M, Ukraine air defence, Patriot shortage, Zircon Iskander, Zaporizhzhia Christmas tree, Zaporizhzhia nuclear plant IAEA, Sobyanin drones Moscow, NATO split Poland, Germany Italy NATO, Rubio NATO, Poland US base, Lithuania Kaliningrad, Russia Ukraine war, Northbound, geopolitics
+CIA director Russia, CIA Ratcliffe Russia trip, rosier assessments Putin, MI6 1.6 million, MI6 Russia casualties, Blaise Metreweli, Doha Forum, CIA Ratcliffe Putin, Reagan National Defense Forum, Putin spring peace talks, Russia 1.6 million casualties, Kh-101, Redkino plant, Tver drone strike, Decilin-M, Ukraine air defence, Patriot shortage, Zircon Iskander, Zaporizhzhia Christmas tree, Zaporizhzhia nuclear plant IAEA, Sobyanin drones Moscow, NATO split Poland, Germany Italy NATO, Rubio NATO, Poland US base, Lithuania Kaliningrad, Russia Ukraine war, Northbound, geopolitics
 
 YOUTUBE SETTINGS
 - Altered or synthetic content: YES. The thumbnail is an AI-made image showing real people (John Ratcliffe and Vladimir Putin) and an AI-made burning armoured column; it is not real footage of a specific battle.
