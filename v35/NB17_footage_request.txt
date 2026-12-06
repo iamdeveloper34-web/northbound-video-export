@@ -1,0 +1,123 @@
+NB17 — FOOTAGE FILE (line by line)
+Script: owner's script "CIA & MI6 chiefs / Kh-101 barrage / Redkino / NATO split" (with the 6 fact fixes)
+
+SAME STYLE AS NB16
+- Real footage about 60%, statement cards (screenshot + highlighted line + round photo) max 8–10, satellite/map only 20–25%, and only where a place or distance needs explaining.
+- Official sources only: governments, armed forces, ministries, NATO, IAEA, official event channels (Doha Forum, Reagan Foundation). Telegram only from official channels.
+- NO news/agency footage (Reuters, AP, AFP, BBC, CNN, Al Jazeera, RT, TASS, Zvezda). NO aggregator channels (Astra, Exilenova+, Baza, Shot, Rybar). NO logos, NO burned-in subtitles (or tell me the clean seconds), NO gore.
+- Nothing reused from NB12–NB16 (including NB14 Poland footage).
+- File names: use the code below (h1_01.mp4 …). Long videos are fine: I cut them myself. A small txt with file name → post link (for credits).
+- Photos of real people: you send them, I only crop.
+
+────────────────────────────────────────
+HOOK (0:00–1:00)   *real visuals from second 1*
+────────────────────────────────────────
+"…the heads of both the CIA and Britain's MI6 stepped in front of microphones…"
+  h1  MI6 chief Blaise Metreweli speaking at the Doha Forum, 5–6 Dec 2026 (Doha Forum official YouTube/X). 1 clip, wide + close.
+  h2  CIA Director John Ratcliffe at the Reagan National Defense Forum, 5 Dec 2026 (Reagan Foundation official YouTube). 1 clip.
+"…more than ten explosions were reported at a chemical plant just north of Moscow…"
+  h3  No video allowed (only Exilenova+ has it). I use a satellite map of Redkino + source card. If an OFFICIAL Tver/Russian govt post has video, send it.
+"…behind closed doors in Brussels, a crack inside NATO…"
+  h4  NATO Foreign Ministers meeting, Brussels, 2–3 Dec 2026 (nato.int multimedia / NATO YouTube): ministers arriving, round table. 2 clips.
+
+────────────────────────────────────────
+PART 1 — THE TWO SPY CHIEFS
+────────────────────────────────────────
+"At the Doha Forum, MI6 Chief Blaise Metreweli…"
+  p1  More of the Doha Forum speech (h1 source, other seconds). 1–2 clips.
+"…six hundred thousand… one point six million…"
+  p2  Russian troops / training / recruits (Russian MoD official, labelled). 2 clips.
+"…burning through its own economy…"
+  p3  Russian factory / fuel queue — official Russian govt video only; otherwise skip, I use a card.
+"…why hasn't Vladimir Putin picked a date for peace talks…"
+  p4  Putin at a Kremlin meeting with defence officials (kremlin.ru official video). 1–2 clips, no subtitles.
+"Speaking at the Ronald Reagan Defense Forum, CIA Director John Ratcliffe…"
+  p5  Reagan Forum stage / Ratcliffe speaking (h2 source, other seconds). 1–2 clips.
+"Washington believes Ukraine will hold its lines through the winter…"
+  p6  Ukrainian troops in winter positions (Ukrainian General Staff / brigade official). 2 clips.
+"…the Institute for the Study of War reported… AI-generated fake video…"
+  p7  Russian MoD-style "advance" footage (Russian MoD official, labelled archive). 1 clip. (No AI fake clip itself — we don't show fakes.)
+
+────────────────────────────────────────
+PART 2 — THE BARRAGE
+────────────────────────────────────────
+"…one hundred twenty-three drones, twenty-five Kh-101 cruise missiles…"
+  b1  Kh-101 launch from Tu-95 (Russian MoD official, archive). 1 clip.
+  b2  Ukrainian air defence at night: mobile fire groups, tracer, interceptor launch (Ukrainian Air Force official). 3 clips.
+"…shot down all twenty-five Kh-101…"
+  b3  Ukrainian Air Force post/video for 5 Dec (official). 1 clip or screenshot.
+"…at least eight people still die across Keev…"
+  b4  Kyiv aftermath 5 Dec: rescuers, damaged buildings, NO bodies (State Emergency Service of Ukraine / Kyiv City Military Administration official). 3 clips.
+"Fast ballistic missiles require Patriot interceptors…"
+  b5  Patriot system in Ukraine (Ukrainian Air Force official) or Patriot launch (DVIDS, US Army — public domain, labelled "illustrative"). 2 clips.
+"In Zaporizhzhia, a drone struck Artists' Square right next to a Christmas tree…"
+  b6  Zaporizhzhia, Christmas tree / square after the strike (Zaporizhzhia Regional Military Administration — Ivan Fedorov official Telegram, or Zelensky's official post). 1–2 clips. No injured children on screen.
+"…repair crews were allowed into the zone around the Zaporizhzhia Nuclear Power Plant…"
+  b7  IAEA official photos/video of ZNPP + repair crews (IAEA Flickr / iaea.org / IAEA X). 2 clips or photos.
+
+────────────────────────────────────────
+PART 3 — REDKINO
+────────────────────────────────────────
+"Overnight… waves of Ukrainian drones pushed toward Moscow…"
+  r1  Ukrainian long-range drone launch (SBU / Unmanned Systems Forces official). 2 clips.
+"…one hundred thirty kilometers north of Moscow, in Tver Oblast…"
+  r2  Satellite BEFORE/AFTER of Redkino plant (Copernicus Browser, Sentinel-2, a clear day before and after 6 Dec). Search "Redkino" → True Color → download PNG high-res. If clouds, just one clear image.
+"Why does that specific plant matter…"
+  r3  Kh-101 / Kh-55 carried by Tu-95MS or Tu-160 (Russian MoD official, archive). 1 clip.
+
+────────────────────────────────────────
+PART 4 — NATO SPLIT
+────────────────────────────────────────
+"For weeks, Poland has been pushing a bold proposal…"
+  n1  Polish Foreign Minister at NATO Brussels, Dec 2026 (Polish MFA official X/YouTube, or NATO multimedia doorstep). 1 clip.
+"…Marco Rubio…"
+  n2  Rubio at NATO HQ, Dec 2026 (US State Department official YouTube/Flickr or NATO multimedia). 1 clip.
+"…opposition from Germany and Italy…"
+  n3  Rutte press conference "no consensus" (NATO official). 1 clip.
+"…Poland is leaning on its own defense treaties…"
+  n4  Polish army exercises (Polish Armed Forces official, Wojsko Polskie). 2 clips.
+"…a permanent U.S. military base…"
+  n5  US troops in Poland (DVIDS — public domain): Camp Kościuszko / Poznań, exercises. 2–3 clips.
+"…Lithuania abruptly suspended its plan to deploy extra troops along its border with… Kaliningrad…"
+  n6  Lithuanian Armed Forces at the border / patrol (Lithuanian Armed Forces official). 1–2 clips.
+
+────────────────────────────────────────
+WATCH LIST + END
+────────────────────────────────────────
+  e1  Kremlin exterior / Putin (kremlin.ru official). 1 clip.
+  e2  Pentagon exterior or US Army Europe (DVIDS). 1 clip.
+  e3  Ukrainian air defence at dusk / soldiers (Ukrainian Air Force official). 1 clip.
+
+
+STATEMENT SCREENSHOTS (full-page PNG, same as before — I crop + highlight)
+ ss_mi6.png        https://defence-industry.eu/mi6-chief-warns-of-russian-sabotage-and-espionage-aimed-at-weakening-europes-support-for-ukraine/   → "1.6 million" / "600,000" / "50,000"
+ ss_ratcliffe.png  https://www.spokesman.com/stories/2026/dec/05/russia-unlikely-to-weigh-deal-to-end-ukraine-war-u/   → "rosier assessments" / "this is the winter"
+ ss_isw.png        https://www.kyivpost.com/post/92168   → AI-generated videos / commander dismissed
+ ss_airforce.png   https://censor.net/en/news/4037191/enemy-attacked-using-ballistic-missiles-kh-101-missiles-and-123-drones-air-defense-forces-shot-down   → "all 25 cruise missiles"
+ ss_tree.png       https://kyivindependent.com/vile-brutal-russian-drone-targets-people-gathered-around-christmas-tree-in-zaporizhzhia/   → Christmas tree line
+ ss_iaea.png       https://www.ans.org/news/2026-12-02/article-8627/latest-localized-ceasefire-in-the-works-at-zaporizhzhia/   → "ninth localized ceasefire" / Ferosplavna-1
+ ss_redkino.png    https://militarnyi.com/en/news/ukraine-strikes-russian-plant-producing-fuel-for-kh-55-and-kh-101-missiles/   → "Decilin-M"
+ ss_sobyanin.png   https://www.vedomosti.ru/politics/news/2026/12/06/1418367-sobyanin-na-podlete   → 91 drones (Russian page, fine)
+ ss_rubio.png      https://euobserver.com/253298/nato-split-over-polish-plan-to-shoot-down-russian-missiles-while-they-are-still-in-ukrainian-airspace/   → Rubio "right to shoot down"
+ ss_split.png      https://www.kyivpost.com/analysis/92179   → "opposition from Germany and Italy blocked consensus"
+ ss_base.png       https://kyivpost.com/post/92105   → "$8.6 billion"
+ ss_lithuania.png  https://kyivindependent.com/lithuania-suspends-additional-troop-deployments-along-kaliningrad-border/
+(If a page is blocked or paywalled, skip it — I make a source card.)
+
+PORTRAITS (official, clear face — you send)
+ - Blaise Metreweli (MI6 chief)
+ - John Ratcliffe (CIA Director)
+ - Marco Rubio (Secretary of State)
+ - Mark Rutte (NATO Secretary General)
+ - Sergey Sobyanin (optional)
+
+I MAKE MYSELF (maps 20–25% only)
+ - Map: Redkino, 130 km north of Moscow (Tver Oblast) + satellite before/after with animated outline.
+ - Map: 5 Dec barrage — launch areas (Bryansk/Kursk ballistic, Vologda Kh-101) → Kyiv, Zaporizhzhia.
+ - Map: Zaporizhzhia NPP + Ferosplavna-1 line (approx.).
+ - Map: Poland, Lithuania, Kaliningrad — NATO eastern flank.
+ - Statement cards from your screenshots.
+
+THUMBNAIL (AI ok — rule #14: nothing more dramatic than the facts)
+ Idea: Ratcliffe + Metreweli (or CIA/MI6 emblem-free) on one side, Putin on the other, a burning plant at night in the middle (label in video says "reported", not confirmed).
+ Real people in AI image → YouTube "Altered or synthetic content" = YES.
