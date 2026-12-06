@@ -156,7 +156,7 @@ window.ready=(async()=>{
   await Promise.all(list.map(k=>new Promise(res=>{const im=new Image();im.onload=()=>{TILE[k]=im;res();};im.onerror=()=>res();im.src=`tiles_b/${k}.jpg`;})));
   const bl=await fetch('bm.json').then(r=>r.json()).catch(()=>[]);
   await Promise.all(bl.map(k=>new Promise(res=>{const im=new Image();im.onload=()=>{BMT[k]=im;res();};im.onerror=()=>res();im.src=`bm/${k}.png`;})));
-  const al=['img_sat_redkino_a','img_sat_redkino_b','img_ss_mi6','img_ss_ratcliffe','img_ss_isw','img_ss_sobyanin','img_ss_redkino','img_ss_rubio','img_ss_split','img_ss_base','ph_metreweli','ph_ratcliffe','ph_rubio','ph_sobyanin','flag_ua','flag_ru','flag_us','flag_gb','flag_pl','flag_de','flag_it','flag_lt','flag_qa','flag_nato','flag_nb','flagx_logo','flagw_bm','flagw_khside','flagw_shahed'];
+  const al=['img_sat_redkino_a','img_sat_redkino_b','img_ss_mi6','img_ss_ratcliffe','img_ss_isw','img_ss_sobyanin','img_ss_redkino','img_ss_rubio','img_ss_split','img_ss_base','img_ss_tree','img_iaea1','img_iaea2','ph_metreweli','ph_ratcliffe','ph_rubio','ph_sobyanin','flag_ua','flag_ru','flag_us','flag_gb','flag_pl','flag_de','flag_it','flag_lt','flag_qa','flag_nato','flag_nb','flagx_logo','flagw_bm','flagw_khside','flagw_shahed'];
   await Promise.all(al.map(k=>new Promise(res=>{const im=new Image();im.onload=()=>{IMG[k]=im;res();};im.onerror=()=>res();im.src=`assets/${k}.${k.startsWith('flag')?'png':'jpg'}`;})));
   return Object.keys(TILE).length;})();
 </script>

@@ -46,102 +46,153 @@ function sat(n,t,s,o={}){const A0=IMG['img_sat_'+n+'_a'],B0=IMG['img_sat_'+n+'_b
 function barrage(t,t0,o={}){
  [[P5.bry,P5.kyiv,0],[P5.kur,P5.kyiv,.35],[P5.kur,P5.khar,.7]].forEach(([a,b,d])=>strike(a,b,t,t0+d,1.1,{png:'bm',L:70,bend:.35,col:C.red}));
  for(let i=0;i<5;i++)strike([P5.vol[0]-i*.6,P5.vol[1]-i*.3],[P5.kyiv[0]+(i-2)*.5,P5.kyiv[1]+(i-2)*.2],t,t0+.6+i*.25,2.6,{png:'khside',L:80,bend:.08,col:C.amber,stop:o.down?.82:1,intercept:o.down});}
+
+Object.assign(V,{
+ rat1:['foot/nb17/rat1.mp4','CIA Director John Ratcliffe, Reagan National Defense Forum, 5 Dec 2026 · Reagan Foundation'],rat2:['foot/nb17/rat2.mp4','CIA Director John Ratcliffe, Reagan National Defense Forum, 5 Dec 2026 · Reagan Foundation'],rat3:['foot/nb17/rat3.mp4','CIA Director John Ratcliffe, Reagan National Defense Forum, 5 Dec 2026 · Reagan Foundation'],
+ ru1:['foot/nb17/ru1.mp4','Russian troops, training (2019) · '+RU],ru2:['foot/nb17/ru2.mp4','Russian troops, training (2019) · '+RU],ru3:['foot/nb17/ru3.mp4','Russian troops, training (2019) · '+RU],ru4:['foot/nb17/ru4.mp4','Russian motor-rifle exercise (2020) · '+RU],ru5:['foot/nb17/ru5.mp4','Russian motor-rifle exercise (2020) · '+RU],
+ z1:['foot/nb17/z1.mp4','Zapad-2021 exercise (2021) · '+RU],z2:['foot/nb17/z2.mp4','Zapad-2021 exercise (2021) · '+RU],z3:['foot/nb17/z3.mp4','Zapad-2021 exercise (2021) · '+RU],z4:['foot/nb17/z4.mp4','Zapad-2021 exercise (2021) · '+RU],
+ pm1:['foot/nb17/pm1.mp4','Putin meeting on the submarine fleet, Severodvinsk, 27 Nov 2026 · Kremlin'],pm2:['foot/nb17/pm2.mp4','Vladimir Putin, Severodvinsk, 27 Nov 2026 · Kremlin'],pm3:['foot/nb17/pm3.mp4','Putin meeting, Severodvinsk, 27 Nov 2026 · Kremlin'],
+ tu1:['foot/nb17/tu1.mp4','Tu-95MS bomber (2017) · '+RU],tu2:['foot/nb17/tu2.mp4','Tu-95MS bomber (2017) · '+RU],tu3:['foot/nb17/tu3.mp4','Tu-95MS bomber (2017) · '+RU],tu4:['foot/nb17/tu4.mp4','Tu-95MS bomber (2017) · '+RU],kh1:['foot/nb17/kh1.mp4','Tu-95MS launching Kh-101 cruise missiles (2017) · '+RU],
+ mis1:['foot/nb17/mis1.mp4','Ukrainian air defence, 2026 · '+UAF],mpad:['foot/nb17/mpad.mp4','Ukrainian mobile fire group, 2026 · '+UAF],mtr:['foot/nb17/mtr.mp4','Missile trails over Ukraine (Dec 2025) · '+UAF],tmp1:['foot/nb17/tmp1.mp4','Ukrainian mobile air-defence vehicle (archive) · '+UAF],
+ pat1:['foot/nb17/pat1.mp4','Patriot launch, U.S. Army (2023, illustrative) · DVIDS'],pat2:['foot/nb17/pat2.mp4','Patriot launcher, U.S. Army (2023, illustrative) · DVIDS'],
+ rut2:['foot/nb17/rut2.mp4','Mark Rutte press conference, 2 Dec 2026 · NATO'],rut3:['foot/nb17/rut3.mp4','Mark Rutte press conference, 2 Dec 2026 · NATO'],rr1:['foot/nb17/rr1.mp4','Rubio and Rutte, NATO HQ, 2 Dec 2026 · U.S. Department of State'],
+ pl1:['foot/nb17/pl1.mp4','Polish and U.S. troops, Defender-Europe 20 (2020) · Polish Armed Forces'],pl2:['foot/nb17/pl2.mp4','Polish troops, Defender-Europe 20 (2020) · Polish Armed Forces'],pl3:['foot/nb17/pl3.mp4','Polish armour, Dragon-21 (2021) · Polish Armed Forces'],pl4:['foot/nb17/pl4.mp4','Polish helicopters, Dragon-21 (2021) · Polish Armed Forces'],
+ us1:['foot/nb17/us1.mp4','U.S. and Polish tanks, Bemowo Piskie, Poland (2025) · DVIDS'],us2:['foot/nb17/us2.mp4','U.S. Army in Poland (2025) · DVIDS'],us3:['foot/nb17/us3.mp4','NATO battlegroup Poland (2025) · DVIDS'],us4:['foot/nb17/us4.mp4','U.S. Abrams tanks in Poland (2025) · DVIDS'],us5:['foot/nb17/us5.mp4','NATO battlegroup Poland, Romanian Gepard (2025) · DVIDS'],
+ us6:['foot/nb17/us6.mp4','U.S. Army Garrison Poland, Camp Kosciuszko, Poznan (2025) · DVIDS'],us7:['foot/nb17/us7.mp4','U.S. Army Garrison Poland, Poznan (2025) · DVIDS'],
+ lt1:['foot/nb17/lt1.mp4','Lithuanian troops on border duty (2021, Belarus border) · Lithuanian Land Forces'],lt3:['foot/nb17/lt3.mp4','Lithuanian troops on border duty (2021, Belarus border) · Lithuanian Land Forces'],lt4:['foot/nb17/lt4.mp4','Lithuanian border (2021) · Lithuanian Land Forces'],
+ mfg2:['foot/nb17/mfg2.mp4','Ukrainian mobile air-defence group, 2026 · '+UAF],art1:['foot/nb17/art1.mp4','U.S. Army artillery, Grafenwoehr, Germany, Nov 2026 · DVIDS'],art2:['foot/nb17/art2.mp4','U.S. Army artillery, Grafenwoehr, Germany, Nov 2026 · DVIDS'],art3:['foot/nb17/art3.mp4','U.S. Army artillery, Grafenwoehr, Germany, Nov 2026 · DVIDS'],
+});
+// full-bleed still photo with slow push (archive photos)
+function still(key,t,s,cap){const im=IMG[key];if(!im)return;const z=1.04+0.10*Math.min(1,(t-s.t0)/10),sc=Math.max(W/im.width,H/im.height)*z;ctx.drawImage(im,(W-im.width*sc)/2,(H-im.height*sc)/2,im.width*sc,im.height*sc);dim(.12);
+ txt(cap,W-60,H-44,{size:18,font:'Inter',weight:700,align:'right',a:.9});}
 // ---------------- HOOK ----------------
 B('On the exact same weekend','mi6a',0,(t,l,s)=>{dim(.08);});
-F('and revealed two things Moscow','h2','CIA Director Ratcliffe, Reagan Forum');
-F('Britain\'s top spy dropped a','p2','Russian troops (MoD)');
+B('and revealed two things Moscow','rat1',0,(t,l,s)=>{dim(.08);});
+B('Britain\'s top spy dropped a','ru1',0,(t,l,s)=>{dim(.1);});
 B('and the CIA director admitted','put1',0,(t,l,s)=>{dim(.08);});
 S('Hours later, more than 10',[36.9,56.2,6.4,6.9],(t,l,s)=>{hl('643',t,s.t0-1,C.red,'',{fa:.22});site(P5.mos,'MOSCOW','',t,s.t0+.2,{col:C.white,dx:150,dy:60});site(P5.red,'CHEMICAL PLANT','explosions reported',t,s.t0+.7,{col:C.red,dx:-260,dy:-110});const [x,y]=pr(P5.red);fireG(x,y,34,t,A(t,s.t0+1,.4));},{sx:[[0,'whoosh_long',-20]]});
 B('And behind closed doors in','natow',0,(t,l,s)=>{dim(.08);});
 S('major European powers blocked a',[12,50,4.6,4.8],(t,l,s)=>{hl('276',t,s.t0,C.red,'',{fa:.5});hl('380',t,s.t0+.3,C.red,'',{fa:.5});hl('616',t,s.t0+.8,C.cyan,'',{fa:.5});chip('BLOCKED',0,330,t,s.t0+1.2,C.red);});
-F('By the end of this video,','p2b','Russian troops (MoD)');
-B('and why the CIA says','put2',0,(t,l,s)=>{dim(.08);});
-B('You\'ll know how Ukraine shot','sam',0,(t,l,s)=>{dim(.08);});
-F('yet still lost a dozen','b4','Kyiv aftermath (SES)');
+B('By the end of this video,','mi6b',0,(t,l,s)=>{dim(.08);});
+B('and why the CIA says','rat2',0,(t,l,s)=>{dim(.08);});
+B('You\'ll know how Ukraine shot','mis1',0,(t,l,s)=>{dim(.08);});
+B('yet still lost a dozen','sam',0,(t,l,s)=>{dim(.1);});
 S('and what burned north of',[36.6,56.4,7.2,7.5],(t,l,s)=>{site(P5.red,'REDKINO','',t,s.t0+.2,{col:C.red,dx:160,dy:-90});const [x,y]=pr(P5.red);fireG(x,y,40,t,A(t,s.t0+.4,.4));});
 B('And you\'ll know why Germany','rutte1',0,(t,l,s)=>{dim(.08);});
-F('and the $8.6 billion backup','n5','US troops in Poland (DVIDS)');
+B('and the $8.6 billion backup','us4',0,(t,l,s)=>{dim(.1);});
 // ---------------- PART 1: THE SPY CHIEFS ----------------
 B('Let\'s start with the two','mi6w',0,(t,l,s)=>{dim(.15);tag('1 · THE SPY CHIEFS',t,s.t0,C.amber);},{sx:[[0,'whoosh_long',-20]]});
 S('At the Doha Forum, MI6',[48,28,5.2,5.4],(t,l,s)=>{hl('634',t,s.t0,C.cyan,'',{fa:.5});site(P5.doha,'DOHA FORUM','MI6 chief Blaise Metreweli · 5 Dec',t,s.t0+.4,{col:C.cyan,dx:-300,dy:-120});});
 S('According to MI6, more than',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_mi6','ph_metreweli','flag_gb','BLAISE METREWELI','CHIEF, MI6',t,s,C.cyan,{src:'DEFENCE INDUSTRY EUROPE'}));
 S('and they are still climbing',[60,58,3.0,3.15],(t,l,s)=>{hl('643',t,s.t0-1,C.red,'',{fa:.3});bg(.35);counter(50000,W/2,H/2+20,t,s.t0+.2,s.t0+1.8,{pre:'~',size:150,color:C.red});txt('DEAD OR WOUNDED · EVERY MONTH',W/2,H/2+100,{size:40,align:'center',ls:4,a:A(t,s.t0+1,.3)});});
-B('Metreweli warned that Moscow is','mi6b',0,(t,l,s)=>{dim(.08);});
+B('Metreweli warned that Moscow is','mi6c',0,(t,l,s)=>{dim(.08);});
 B('Now pause and think about','put3',0,(t,l,s)=>{dim(.08);});
-F('If Russia is losing 50,000','p2c','Russian troops');
-B('especially now that the United','nac2',0,(t,l,s)=>{dim(.08);});
+B('If Russia is losing 50,000','ru2',0,(t,l,s)=>{dim(.1);});
+B('especially now that the United','nac1',0,(t,l,s)=>{dim(.08);});
+B('NATO, and Ukraine have united','nac2',0,(t,l,s)=>{dim(.08);});
 S('That question takes us across',[-60,40,2.05,2.15,-110,36],(t,l,s)=>{site(P5.simi,'REAGAN NATIONAL DEFENSE FORUM','Simi Valley, California',t,s.t0+1.4,{col:C.cyan,dx:160,dy:-110});},{zin:0});
-F('Speaking at the Ronald Reagan','h2b','Ratcliffe speaking');
-S('According to US intelligence, Putin',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_ratcliffe','ph_ratcliffe','flag_us','JOHN RATCLIFFE','CIA DIRECTOR',t,s,C.cyan,{src:'AP VIA THE SPOKESMAN-REVIEW'}));
-F('Ratcliffe said US assessments disagree.','p6','Ukrainian troops, winter');
-F('and that real pressure to','p5','Reagan Forum stage');
-B('But here is the twist','put5',0,(t,l,s)=>{dim(.08);});
-F('Ratcliffe admitted he traveled to','h2c','Ratcliffe');
-B('because the assessments reaching the','put6',0,(t,l,s)=>{dim(.08);});
-S('And on the very same',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_isw',null,null,'','',t,s,C.amber,{src:'INSTITUTE FOR THE STUDY OF WAR · 5 DEC 2026'}));
-F('Russian military command just fired','p7','Russian MoD "advance" footage (archive)',(t,l,s)=>chip('FIRED OVER AI-FAKED VIDEOS',0,330,t,s.t0+1.5,C.red));
-F('So that\'s the first answer.','p2d','Russian troops');
+B('Speaking at the Ronald Reagan','rat3',0,(t,l,s)=>{dim(.08);});
+S('According to US intelligence, Putin',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_ratcliffe','ph_ratcliffe','flag_us','JOHN RATCLIFFE','CIA DIRECTOR',t,s,C.cyan,{src:'AP VIA THE SPOKESMAN-REVIEW',w:1450}));
+B('Ratcliffe said US assessments disagree.','rat2',4,(t,l,s)=>{dim(.08);});
+B('Washington believes Ukraine will hold','tmp1',0,(t,l,s)=>{dim(.1);chip('US VIEW: UKRAINE HOLDS',0,330,t,s.t0+.3,C.cyan);});
+B('and that real pressure to','put5',0,(t,l,s)=>{dim(.08);});
+B('But here is the twist','put6',0,(t,l,s)=>{dim(.08);});
+B('Why is Putin so convinced','pm2',0,(t,l,s)=>{dim(.08);});
+B('Ratcliffe admitted he traveled to','rat1',4,(t,l,s)=>{dim(.08);});
+B('because the assessments reaching the','pm1',0,(t,l,s)=>{dim(.08);chip('“ROSIER ASSESSMENTS”',0,330,t,s.t0+.8,C.amber);});
+S('And on the very same',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_isw',null,null,'','',t,s,C.amber,{src:'KYIV POST · ISW, 5 DEC 2026',w:1700}));
+B('Russian military command just fired','z1',0,(t,l,s)=>{dim(.1);});
+B('not because he lost a','z2',0,(t,l,s)=>{dim(.1);});
+B('but because he published AI-generated','z3',0,(t,l,s)=>{dim(.1);chip('FIRED OVER AI-FAKED FOOTAGE',0,330,t,s.t0+.4,C.red);});
+B('So that\'s the first answer.','ru3',0,(t,l,s)=>{dim(.15);});
+B('while the CIA says Putin','put2',0,(t,l,s)=>{dim(.08);});
+B('partly because his own commanders','pm3',0,(t,l,s)=>{dim(.08);});
 // ---------------- PART 2: THE BARRAGE ----------------
-F('And if you want to','b1','Kh-101 launch (MoD)',(t,l,s)=>tag('2 · THE BARRAGE',t,s.t0,C.amber));
+B('And if you want to','tu1',0,(t,l,s)=>{dim(.1);tag('2 · THE BARRAGE',t,s.t0,C.amber);},{sx:[[0,'whoosh_long',-20]]});
+B('look at what hit Ukrainian','tu2',0,(t,l,s)=>{dim(.1);});
 S('In a massive overnight barrage,',[34.5,53.5,4.6,4.8],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.3});hl('643',t,s.t0-1,C.red,'',{fa:.22});barrage(t,s.t0+.3);
- vstack([['123 DRONES',C.red,0,s.t0+1],['25 KH-101 CRUISE MISSILES',C.amber,0,s.t0+2.2],['ISKANDER-M · S-400 · ZIRCON',C.red,0,s.t0+4]],t,H-330,80);},{sx:[[0,'whoosh_long',-20]]});
-B('On paper, Ukraine\'s air defenses','rad1',0,(t,l,s)=>{dim(.08);});
+ vstack([['123 DRONES',C.red,0,s.t0+1],['25 KH-101 CRUISE MISSILES',C.amber,0,s.t0+2.2]],t,H-250,80);},{sx:[[0,'whoosh_long',-20]]});
+B('and waves of ballistic and','mtr',0,(t,l,s)=>{dim(.1);chip('ISKANDER-M · S-400 · ZIRCON',0,330,t,s.t0+.5,C.red);});
+B('On paper, Ukraine\'s air defenses','rad2',0,(t,l,s)=>{dim(.08);});
 S('They shot down all 25',[32.5,52.5,4.9,5.0],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.3});barrage(t,s.t0-.2,{down:true});chip('25 OF 25 KH-101 SHOT DOWN',0,330,t,s.t0+1.2,C.cyan);});
-F('So how did at least','b4b','Kyiv aftermath');
+S('So how did at least',[32.0,49.8,5.6,5.8],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.25});[[P5.kyiv,'KYIV'],[[28.66,50.25],'ZHYTOMYR REGION'],[[36.0,49.75],'KHARKIV REGION'],[[33.4,49.07],'KREMENCHUK']].forEach(([p,n],i)=>{site(p,n,'',t,s.t0+.3+i*.4,{col:C.red,dx:i%2?150:-200,dy:i<2?-90:90});});chip('CIVILIANS KILLED',0,330,t,s.t0+1.8,C.red);});
 S('Because of the fast ballistic',[33.8,52.2,5.9,6.1],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.25});
  strike([31.5,55.2],P5.kyiv,t,s.t0+.3,3.4,{png:'khside',L:80,bend:.05,col:C.amber,lab:'CRUISE · SUBSONIC',ls:26});
  strike([38.5,50.2],P5.kyiv,t,s.t0+1.6,1.0,{png:'bm',L:70,bend:.5,col:C.red,lab:'BALLISTIC · FAST',ls:26});
  chip('INTERCEPT NEEDS PATRIOT',0,330,t,s.t0+3,C.red);});
-F('Stopping Iskander-M, S-400, and','b5','Patriot launcher',(t,l,s)=>{/* mk on launcher once footage is in */});
-F('and Ukraine is running dangerously','b5b','Patriot / air defence');
-F('Even outside the missile strikes,','b3','Drone over city / interception');
-F('In Zaporizhzhia, a drone struck','b6','Zaporizhzhia square, Christmas tree');
+B('Stopping Iskander-M, S-400, and','pat1',0,(t,l,s)=>{dim(.08);});
+B('and Ukraine is running dangerously','pat2',2.2,(t,l,s)=>{dim(.08);mk(t,s,[[0,770,40,840,500]],'PATRIOT LAUNCHER',{from:.2});});
+B('Even outside the missile strikes,','mpad',0,(t,l,s)=>{dim(.1);});
+S('In Zaporizhzhia, a drone struck',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_tree',null,null,'','',t,s,C.amber,{src:'THE KYIV INDEPENDENT',w:1150}));
 S('Yet on the very same',[34.9,47.6,7.6,7.9],(t,l,s)=>{site(P5.znpp,'ZAPORIZHZHIA NPP','on diesel since 25 Nov',t,s.t0+.3,{col:C.red,dx:-280,dy:-100});site(P5.zap,'ZAPORIZHZHIA','',t,s.t0+.8,{col:C.white,dx:160,dy:-80});});
-F('Under a local ceasefire brokered','b7','IAEA repair crews');
+S('Under a local ceasefire brokered',[34.6,47.5,8,8],(t,l,s)=>{still('img_iaea1',t,s,'IAEA team at Zaporizhzhia NPP (2024 archive) · IAEA');});
+S('repair crews entered the zone',[34.6,47.5,8,8],(t,l,s)=>{still('img_iaea2',t,s,'IAEA chief Grossi at Zaporizhzhia NPP (2024 archive) · IAEA');});
 S('They restored external power via',[34.5,47.55,9.2,9.5],(t,l,s)=>{site(P5.znpp,'ZNPP','',t,s.t0-1,{col:C.amber,dx:120,dy:90});bline([P5.znpp,[34.49,47.55],P5.nik],t,s.t0+.3,C.cyan,{w:6,dur:1.4});site(P5.nik,'FEROSPLAVNA-1','330 kV line (approx.)',t,s.t0+1.5,{col:C.cyan,dx:-260,dy:-110});chip('NINTH IAEA-BROKERED TRUCE',0,330,t,s.t0+2.4,C.cyan);});
-F('Two realities on the same','b6b','Zaporizhzhia / Kyiv after strike');
+B('Two realities on the same','rad5',0,(t,l,s)=>{dim(.1);});
+B('A fragile truce to prevent','mis1',3,(t,l,s)=>{dim(.1);});
 B('Which raises the next question.','dusk',0,(t,l,s)=>{dim(.1);});
+B('If Keev doesn\'t have enough','pat2',0,(t,l,s)=>{dim(.1);});
+B('how does it fight back?','ops3',0,(t,l,s)=>{dim(.1);});
 // ---------------- PART 3: REDKINO ----------------
-F('By going after the fuel','r1','Ukrainian long-range drone launch',(t,l,s)=>tag('3 · REDKINO',t,s.t0,C.amber));
-S('Overnight, from Saturday into Sunday,',[35,53.5,4.9,5.1],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.25});drones([33.5,51.2],P5.mos,t,s.t0+.3,6,{dur:3,intercept:true,stop:.85});site(P5.mos,'MOSCOW','',t,s.t0+.2,{col:C.white,dx:160,dy:-70});},{sx:[[0,'whoosh_long',-20]]});
-S('Mayor Sergei Sobyanin claimed air',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_sobyanin','ph_sobyanin','flag_ru','SERGEY SOBYANIN','MAYOR OF MOSCOW',t,s,C.red,{src:'VEDOMOSTI'}));
+B('By going after the fuel','tu4',0,(t,l,s)=>{dim(.1);tag('3 · REDKINO',t,s.t0,C.amber);},{sx:[[0,'whoosh_long',-20]]});
+S('Overnight, from Saturday into Sunday,',[35,53.5,4.9,5.1],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.25});drones([33.5,51.2],P5.mos,t,s.t0+.3,6,{dur:3,intercept:true,stop:.85});site(P5.mos,'MOSCOW','',t,s.t0+.2,{col:C.white,dx:160,dy:-70});});
+S('Mayor Sergei Sobyanin claimed air',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_sobyanin','ph_sobyanin','flag_ru','SERGEY SOBYANIN','MAYOR OF MOSCOW',t,s,C.red,{src:'VEDOMOSTI · LATER TOTAL: 91 DRONES',w:1350}));
 S('But the real story may',[37.0,56.25,7.0,7.3],(t,l,s)=>{ruler(P5.mos,P5.red,'~130 KM',t,s.t0+.3,C.amber);site(P5.mos,'MOSCOW','',t,s.t0-1,{col:C.white,dx:150,dy:70});site(P5.red,'REDKINO','Tver Oblast',t,s.t0+1.2,{col:C.red,dx:-230,dy:-100});});
-S('Local reports described more than',[36.3,56.65,12,12],(t,l,s)=>{sat('redkino',t,s,{lab:'Redkino, Tver Oblast',wipe:1.2});});
-F('Why does that specific plant','r3','Kh-101 under Tu-95 wing (MoD)',(t,l,s)=>{/* mk 'KH-101' on missile once footage is in */});
-S('Because Redkino produces Decilin-M, a',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_redkino',null,null,'','',t,s,C.amber,{src:'MILITARNYI'}));
-F('The exact type of missile','b1b','Kh-101 launch');
-S('To be clear, Ukrainian officials',[36.3,56.65,12,12],(t,l,s)=>{sat('redkino',t,s,{lab:'Redkino, Tver Oblast',onlyB:true,dim:.4});chip('NOT CONFIRMED BY KYIV',0,330,t,s.t0+.3,C.amber);});
-F('So that\'s the second answer.','b5c','Patriot / air defence');
+S('Local reports described more than',[36.3,56.65,12,12],(t,l,s)=>{sat('redkino',t,s,{lab:'Redkino, Tver Oblast · 28 Oct 2026',onlyA:true,la:'BEFORE',dim:.2});chip('NO CLEAR IMAGE SINCE · CLOUD COVER',0,330,t,s.t0+.6,C.amber);});
+B('Why does that specific plant','tu3',0,(t,l,s)=>{dim(.1);});
+S('Because Redkino produces Decilin-M, a',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_redkino',null,null,'','',t,s,C.amber,{src:'MILITARNYI',w:1100}));
+B('The exact type of missile','kh1',0,(t,l,s)=>{dim(.08);mk(t,s,[[0,820,470,240,130],[4,780,500,240,110],[6,780,500,240,110]],'KH-101 RELEASED',{from:.3,col:C.red});});
+S('To be clear, Ukrainian officials',[36.9,56.3,6.8,7.1],(t,l,s)=>{site(P5.red,'REDKINO PLANT','damage not verified',t,s.t0+.2,{col:C.amber,dx:-260,dy:-100});chip('NOT CONFIRMED BY KYIV',0,330,t,s.t0+.6,C.amber);});
+B('So that\'s the second answer.','rad4',0,(t,l,s)=>{dim(.12);});
+B('Patriot shortages are letting Russia\'s','mtr',4,(t,l,s)=>{dim(.1);});
+B('Which is why Keev appears','tu2',3,(t,l,s)=>{dim(.1);});
 // ---------------- PART 4: NATO SPLIT ----------------
-F('And Ukraine isn\'t the only','n0','NATO HQ Brussels',(t,l,s)=>tag('4 · THE NATO SPLIT',t,s.t0,C.amber));
-F('Because what happened inside NATO','h4c','Ministers at the table');
+B('And Ukraine isn\'t the only','nac1',5,(t,l,s)=>{dim(.1);tag('4 · THE NATO SPLIT',t,s.t0,C.amber);},{sx:[[0,'whoosh_long',-20]]});
+B('Because what happened inside NATO','rut2',0,(t,l,s)=>{dim(.08);});
 S('For weeks, Poland has been',[27,51,5.0,5.2],(t,l,s)=>{hl('616',t,s.t0-1,C.cyan,'',{fa:.5});hl('804',t,s.t0-1,C.amber,'',{fa:.3});
  strike([37,51],[24.5,51.6],t,s.t0+.6,2.6,{png:'khside',L:80,bend:.06,col:C.red,stop:.55,intercept:true});chip('INTERCEPT OVER UKRAINE?',0,330,t,s.t0+2.2,C.cyan);},{sx:[[0,'whoosh_long',-20]]});
 B('And here is the surprise.','rubio1',0,(t,l,s)=>{dim(.08);});
-S('According to reports, U.S. Secretary',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_rubio','ph_rubio','flag_us','MARCO RUBIO','U.S. SECRETARY OF STATE',t,s,C.cyan,{src:'EUOBSERVER'}));
-F('Normally, when Washington and NATO\'s','n4','Polish army');
-S('Reports say opposition from Germany',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_split',null,null,'','',t,s,C.amber,{src:'KYIV POST'}));
+S('According to reports, U.S. Secretary',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_split',null,null,'','',t,s,C.cyan,{src:'KYIV POST',w:1600}));
+B('Normally, when Washington and NATO\'s','pl1',0,(t,l,s)=>{dim(.1);});
+B('Reports say opposition from Germany','rubio2',0,(t,l,s)=>{dim(.08);});
 S('Berlin and Rome refused to',[14,48,4.9,5.1],(t,l,s)=>{hl('276',t,s.t0,C.red,'',{fa:.55});hl('380',t,s.t0+.3,C.red,'',{fa:.55});hl('616',t,s.t0-1,C.cyan,'',{fa:.4});site(P5.ber,'BERLIN','',t,s.t0+.5,{col:C.red,dx:-180,dy:-80});site(P5.rom,'ROME','',t,s.t0+.8,{col:C.red,dx:160,dy:-60});chip('NO CONSENSUS',0,330,t,s.t0+1.4,C.red);});
-F('And the fallout is already','n4b','Polish army');
+B('And the fallout is already','pl2',0,(t,l,s)=>{dim(.1);});
 S('Instead of waiting for unanimous',[22,49,5.0,5.2],(t,l,s)=>{hl('616',t,s.t0,C.cyan,'',{fa:.55});hl('642',t,s.t0+.4,C.cyan,'',{fa:.45});site(P5.war,'WARSAW','',t,s.t0+.6,{col:C.cyan,dx:-200,dy:-80});site(P5.buc,'BUCHAREST','',t,s.t0+1,{col:C.cyan,dx:160,dy:-70});});
-F('Even bigger, Warsaw is pushing','n5b','US troops in Poland (DVIDS)');
-S('A project valued at $8.6',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_base',null,null,'','',t,s,C.cyan,{src:'KYIV POST'}));
+B('Even bigger, Warsaw is pushing','us6',0,(t,l,s)=>{dim(.1);});
+S('A project valued at $8.6',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_base',null,null,'','',t,s,C.cyan,{src:'KYIV POST · CITING BLOOMBERG',w:1700}));
 S('Meanwhile, further north, another unexpected',[22.5,54.9,6.6,6.9],(t,l,s)=>{hl('440',t,s.t0,C.cyan,'',{fa:.5});hl('643',t,s.t0-1,C.red,'',{fa:.25});site(P5.kal,'KALININGRAD','Russia',t,s.t0+.4,{col:C.red,dx:-200,dy:90});site(P5.vil,'VILNIUS','',t,s.t0+.8,{col:C.cyan,dx:150,dy:-80});});
-F('Lithuania abruptly suspended its plan','n6','Lithuanian troops at border',(t,l,s)=>chip('EXTRA BORDER TROOPS SUSPENDED',0,330,t,s.t0+.6,C.amber));
-B('So that\'s the third answer.','rutte1',4,(t,l,s)=>{dim(.08);});
+B('Lithuania abruptly suspended its plan','lt1',0,(t,l,s)=>{dim(.1);chip('EXTRA BORDER TROOPS SUSPENDED',0,330,t,s.t0+.6,C.amber);});
+B('raising fresh questions about how','lt4',0,(t,l,s)=>{dim(.1);});
+B('So that\'s the third answer.','rut3',0,(t,l,s)=>{dim(.08);});
+B('Even with U.S., backing for','rubio2',0,(t,l,s)=>{dim(.08);});
+B('pushing Warsaw to seek bilateral','us7',0,(t,l,s)=>{dim(.1);});
 // ---------------- CLOSE + NEXT ----------------
 B('So let\'s close the loops.','krem',0,(t,l,s)=>{dim(.12);},{sx:[[0,'whoosh_long',-20]]});
-B('MI6 estimates Russia has reached','mi6c',0,(t,l,s)=>{dim(.08);});
-B('In the air war, Ukraine','ops3',0,(t,l,s)=>{dim(.08);});
-B('And in Brussels, reports say','rubio2',0,(t,l,s)=>{dim(.08);});
+B('MI6 estimates Russia has reached','mi6a',3,(t,l,s)=>{dim(.08);});
+B('while the CIA says Putin won\'t','pm2',3,(t,l,s)=>{dim(.08);});
+B('In the air war, Ukraine','mfg2',0,(t,l,s)=>{dim(.1);});
+B('But Patriot shortages let faster','pat1',0,(t,l,s)=>{dim(.08);});
+B('right before local reports pointed','kh1',0,(t,l,s)=>{dim(.08);});
+B('And in Brussels, reports say','rubio1',3,(t,l,s)=>{dim(.08);});
+B('driving Warsaw toward an $8.6','us3',0,(t,l,s)=>{dim(.1);});
 B('So what happens next?','aew',0,(t,l,s)=>{dim(.1);});
-F('Most likely, the winter endurance','b4c','Kyiv after strike');
+B('These are possibilities, not predictions.','art1',0,(t,l,s)=>{dim(.1);});
+B('Most likely, the winter endurance','rad1',0,(t,l,s)=>{dim(.1);});
+B('Russia keeps firing ballistic and','ru4',0,(t,l,s)=>{dim(.1);});
+B('while Keev keeps striking fuel','tu4',0,(t,l,s)=>{dim(.1);});
 S('Possible. NATO quietly splits into',[18,52,4.4,4.6],(t,l,s)=>{['616','642','440','428','233'].forEach((c,i)=>hl(c,t,s.t0+i*.2,C.cyan,'',{fa:.5}));['276','380','250'].forEach((c,i)=>hl(c,t,s.t0+1+i*.2,C.white,'',{fa:.25}));chip('TWO SPEEDS',0,330,t,s.t0+1.8,C.amber);});
-F('The wild card.','p2f','Russian troops');
+B('The wild card.','ru5',0,(t,l,s)=>{dim(.1);});
+S('Or a single winter barrage',[31.5,49,5.4,5.6],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.3});barrage(t,s.t0+.2);chip('THE GRID BEFORE SPRING',0,330,t,s.t0+1.2,C.red);});
 B('Three signals to watch.','ant1',0,(t,l,s)=>{dim(.12);});
 B('One, a date from Moscow.','put4',0,(t,l,s)=>{dim(.1);tag('1 · A DATE FROM MOSCOW',t,s.t0,C.amber);});
-S('Two, satellite images of Redkino.',[36.3,56.65,12,12],(t,l,s)=>{sat('redkino',t,s,{lab:'Redkino, Tver Oblast',onlyB:true,dim:.3});tag('2 · REDKINO DAMAGE',t,s.t0,C.amber);});
-F('Three, Warsaw and Washington.','n5c','US troops Poland',(t,l,s)=>tag('3 · WARSAW + WASHINGTON',t,s.t0,C.amber));
-F('1.6 million casualties.','p2g','Russian troops');
-B('Everyone is waiting to see','rad4',0,(t,l,s)=>{dim(.12);});
+B('Watch whether the Kremlin responds','krem',4,(t,l,s)=>{dim(.1);});
+S('Two, satellite images of Redkino.',[36.3,56.65,12,12],(t,l,s)=>{sat('redkino',t,s,{lab:'Redkino · waiting for clear skies',onlyA:true,la:'2 · REDKINO DAMAGE',dim:.3});});
+B('Three, Warsaw and Washington.','us5',0,(t,l,s)=>{dim(.1);tag('3 · WARSAW + WASHINGTON',t,s.t0,C.amber);});
+B('base gets a public nod','art2',0,(t,l,s)=>{dim(.1);});
+B('1.6 million casualties.','ru3',3,(t,l,s)=>{dim(.1);});
+B('A Russian commander fired over','z4',0,(t,l,s)=>{dim(.1);});
+B('Explosions at a missile fuel','tu3',2,(t,l,s)=>{dim(.1);});
+B('And a sudden rift inside','nac2',4,(t,l,s)=>{dim(.1);});
+B('Everyone is waiting to see','us1',0,(t,l,s)=>{dim(.12);});
+B('Moscow, Keev, or the alliance','art3',0,(t,l,s)=>{dim(.12);});
 S('This story is moving fast.',[30,52,4.2,4.3],(t,l,s)=>{endcard(t,s.t0+.2);},{endcard:true});
