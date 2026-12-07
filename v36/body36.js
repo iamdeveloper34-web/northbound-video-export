@@ -78,12 +78,19 @@ function planeTop(x,y,ang,L,t){ctx.save();ctx.translate(x,y);
  [[-2,-20],[-2,20]].forEach(([ex,ey])=>{ctx.fillRect(ex-3,ey-3.5,12,7);});
  ctx.fillStyle='#1f4e9c';ctx.fillRect(-30,-1.2,62,2.4);
  ctx.restore();}
+function deltaTop(x,y,ang,L,t){ctx.save();ctx.translate(x,y);ctx.rotate(ang);
+ ctx.globalCompositeOperation='lighter';const fl=L*(.55+.15*Math.sin(t*45+x));const g=ctx.createRadialGradient(-L*.5,0,0,-L*.5,0,fl);g.addColorStop(0,'rgba(255,230,160,.95)');g.addColorStop(.4,'rgba(255,120,40,.6)');g.addColorStop(1,'rgba(255,60,20,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(-L*.5,0,fl,0,7);ctx.fill();
+ ctx.globalCompositeOperation='source-over';ctx.shadowColor='rgba(0,0,0,.85)';ctx.shadowBlur=8;ctx.shadowOffsetX=3;ctx.shadowOffsetY=5;
+ const gb=ctx.createLinearGradient(0,-L*.5,0,L*.5);gb.addColorStop(0,'#8a9098');gb.addColorStop(.5,'#d4d8de');gb.addColorStop(1,'#6c727a');ctx.fillStyle=gb;
+ ctx.beginPath();ctx.moveTo(L*.55,0);ctx.lineTo(-L*.35,-L*.52);ctx.lineTo(-L*.45,-L*.48);ctx.lineTo(-L*.3,0);ctx.lineTo(-L*.45,L*.48);ctx.lineTo(-L*.35,L*.52);ctx.closePath();ctx.fill();
+ ctx.shadowColor='transparent';ctx.fillStyle='#4b5058';ctx.fillRect(-L*.48,-L*.07,L*.9,L*.14);ctx.fillStyle='rgba(255,80,60,.9)';ctx.fillRect(-L*.4,-L*.54,L*.1,L*.06);ctx.fillRect(-L*.4,L*.48,L*.1,L*.06);
+ ctx.restore();}
 function dronesJ(from,to,t,t0,n,o={}){for(let i=0;i<n;i++){const off=(i-(n-1)/2)*(o.sp||.35);strike([from[0]+off,from[1]-off*.4],[to[0]+off*.08,to[1]+off*.05],t,t0+i*(o.gap||.35),o.dur||2.2,{png:'geran3',L:o.L||130,bend:o.bend??.12,col:o.col||C.red,intercept:o.intercept,stop:o.stop});}}
 const RT=[P5.ric,P5.lon,P5.riga,P5.vnu];
 // ---------------- HOOK ----------------
-B('A US government Boeing 757','c32a',0,(t,l,s)=>{dim(.08);});
-S('stopped in London and Riga',[-20,52,2.6,2.75,25,55],(t,l,s)=>{hl('840',t,s.t0-1,C.cyan,'',{fa:.3});hl('643',t,s.t0-1,C.red,'',{fa:.22});route(RT,t,s.t0+.2,3.4);site(P5.vnu,'MOSCOW','',t,s.t0+3.3,{col:C.red,dx:150,dy:-80});},{zin:0,sx:[[0,'whoosh_long',-20]]});
-S('It stayed on the ground for',[37.29,55.60,9.6,9.9],(t,l,s)=>{site(P5.vnu,'VNUKOVO AIRPORT','Moscow',t,s.t0+.2,{col:C.red,dx:-240,dy:-110});chip('~1 HOUR ON THE GROUND',0,330,t,s.t0+1,C.amber);});
+B('A US government Boeing 757','c32a',0,(t,l,s)=>{dim(.08);},{zm:[540,440,1.45,.2,3.6],mkz:(t,l,s)=>mk(t,s,[[0,268,290,400,220],[1,348,282,400,220],[2,360,330,400,220],[3,380,362,400,220],[4,388,362,400,220],[5,392,362,400,220]],'BOEING 757 · C-32A',{from:.6,col:C.amber})});
+S('stopped in London and Riga',[-20,52,2.6,2.75,25,55],(t,l,s)=>{hl('840',t,s.t0-1,C.cyan,'',{fa:.3});hl('643',t,s.t0-1,C.red,'',{fa:.22});route(RT,t,s.t0+.2,3.4);site(P5.vnu,'MOSCOW','',t,s.t0+3.3,{col:C.red,dx:150,dy:-80});},{zin:0,sx:[[0,'whoosh_long',-20]],track:{stops:RT,d0:.2,dur:3.4,z0:3.5,z1:3.9,out:.9}});
+S('It stayed on the ground for',[37.29,55.60,9.6,9.9],(t,l,s)=>{{const q=pr(P5.vnu);ctx.save();ctx.globalAlpha=A(t,s.t0+.1,.4);planeTop(q[0],q[1],-.35,95,t);ctx.restore();}site(P5.vnu,'VNUKOVO AIRPORT','Moscow',t,s.t0+.2,{col:C.red,dx:-240,dy:-110});chip('~1 HOUR ON THE GROUND',0,330,t,s.t0+1,C.amber);});
 B('Neither Washington nor the Kremlin will','env1',0,(t,l,s)=>{dim(.08);});
 B('Hours later, a German investigation','bt1',0,(t,l,s)=>{dim(.08);});
 B('The same government, long cautious','bt2',0,(t,l,s)=>{dim(.08);});
@@ -97,13 +104,13 @@ B('And you\'ll know why Zelensky is','sub1',0,(t,l,s)=>{dim(.08);});
 B('Some of these moves come from','ops1',0,(t,l,s)=>{dim(.08);});
 // ---------------- PART 1: THE PLANE ----------------
 B('Let\'s start with the plane in','land',0,(t,l,s)=>{dim(.08);tag('1 · THE PLANE IN MOSCOW',t,s.t0,C.amber);});
-S('According to flight tracking data',[-77.32,37.51,6.4,6.8],(t,l,s)=>{site(P5.ric,'RICHMOND, VIRGINIA','5 Dec · N874TW',t,s.t0+.3,{col:C.cyan,dx:160,dy:-100});},{sx:[[0,'whoosh_long',-20]]});
-S('It stopped at London\'s Luton Airport,',[-10,54,3.6,3.75,12,55],(t,l,s)=>{route([P5.ric,P5.lon,P5.riga],t,s.t0-.2,3.2);site(P5.lon,'LONDON LUTON','',t,s.t0+1.4,{col:C.white,dx:-220,dy:-90});site(P5.riga,'RIGA, LATVIA','',t,s.t0+3,{col:C.white,dx:150,dy:-90});},{zin:0});
-S('On the evening of December 6th,',[31,56.2,5.6,5.9],(t,l,s)=>{hl('643',t,s.t0-1,C.red,'',{fa:.22});hl('428',t,s.t0-1,C.cyan,'',{fa:.4});route([P5.riga,P5.vnu],t,s.t0+.3,2.6);site(P5.riga,'RIGA','',t,s.t0-1,{col:C.white,dx:-160,dy:-80});site(P5.vnu,'VNUKOVO','government terminal',t,s.t0+2.6,{col:C.red,dx:150,dy:-90});});
+S('According to flight tracking data',[-77.32,37.51,5.3,5.8],(t,l,s)=>{if(t>s.t0+.6){ctx.save();ctx.globalAlpha=A(t,s.t0+.6,.4);const q=pr(P5.ric);planeTop(q[0],q[1],-.55,74,t);ctx.restore();}site(P5.ric,'RICHMOND, VIRGINIA','5 Dec · N874TW',t,s.t0+.3,{col:C.cyan,dx:160,dy:-100});},{sx:[[0,'whoosh_long',-20]]});
+S('It stopped at London\'s Luton Airport,',[-10,54,3.6,3.75,12,55],(t,l,s)=>{route([P5.ric,P5.lon,P5.riga],t,s.t0-.2,3.2);site(P5.lon,'LONDON LUTON','',t,s.t0+1.4,{col:C.white,dx:-220,dy:-90});site(P5.riga,'RIGA, LATVIA','',t,s.t0+3,{col:C.white,dx:150,dy:-90});},{zin:0,track:{stops:[P5.ric,P5.lon,P5.riga],d0:-.2,dur:3.2,z0:3.6,z1:4.6,out:.9}});
+S('On the evening of December 6th,',[31,56.2,5.6,5.9],(t,l,s)=>{hl('643',t,s.t0-1,C.red,'',{fa:.22});hl('428',t,s.t0-1,C.cyan,'',{fa:.4});route([P5.riga,P5.vnu],t,s.t0+.3,2.6);site(P5.riga,'RIGA','',t,s.t0-1,{col:C.white,dx:-160,dy:-80});site(P5.vnu,'VNUKOVO','government terminal',t,s.t0+2.6,{col:C.red,dx:150,dy:-90});},{track:{stops:[P5.riga,P5.vnu],d0:.3,dur:2.6,z0:5.3,z1:6.1,out:.25}});
 B('It didn\'t stay for a summit','taxi',0,(t,l,s)=>{dim(.08);});
-S('It sat on the tarmac for',[31,56.2,5.6,5.8],(t,l,s)=>{route([P5.riga,P5.vnu],t,s.t0-3,.1,C.amber,{hide:true});route([P5.vnu,P5.riga],t,s.t0+1.2,2.2,C.red,{dash:[14,10]});site(P5.vnu,'MOSCOW','',t,s.t0-1,{col:C.red,dx:150,dy:-90});chip('~1 HOUR · THEN BACK WEST',0,330,t,s.t0+.3,C.amber);});
+S('It sat on the tarmac for',[31,56.2,5.6,5.8],(t,l,s)=>{route([P5.riga,P5.vnu],t,s.t0-3,.1,C.amber,{hide:true});route([P5.vnu,P5.riga],t,s.t0+1.2,2.2,C.red,{dash:[14,10]});site(P5.vnu,'MOSCOW','',t,s.t0-1,{col:C.red,dx:150,dy:-90});chip('~1 HOUR · THEN BACK WEST',0,330,t,s.t0+.3,C.amber);},{track:{stops:[P5.vnu,P5.riga],d0:1.2,dur:2.2,z0:6.0,z1:5.5,out:.25}});
 B('No briefing followed.','env2',0,(t,l,s)=>{dim(.08);});
-B('Look closely at which plane this','c32w',0,(t,l,s)=>{dim(.08);});
+B('Look closely at which plane this','c32w',0,(t,l,s)=>{dim(.08);},{zm:[960,640,1.12,.2,6],mkz:(t,l,s)=>mk(t,s,[[0,120,470,1660,400]],'BOEING 757 · SAME AIRCRAFT TYPE',{from:.5,col:C.amber})});
 S('According to Russian outlets RBC and',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_maduro',null,null,'','',t,s,C.amber,{src:'CBNC · CITING AVIATION TRACKERS'}));
 B('Special forces captured them in January.','fbi2',0,(t,l,s)=>{dim(.08);});
 B('The timing stands out for two','env3',0,(t,l,s)=>{dim(.08);});
@@ -138,7 +145,9 @@ B('Starting January 1st, Germany\'s spy','esa3',0,(t,l,s)=>{dim(.08);});
 S('hunting military targets inside Russia',[30,52,4.4,4.6],(t,l,s)=>{hl('276',t,s.t0-1,C.amber,'',{fa:.5});hl('643',t,s.t0-1,C.red,'',{fa:.22});hl('804',t,s.t0-1,C.cyan,'',{fa:.3});[[44,54.5],[39.5,56.5],[46,51.5]].forEach((p,i)=>{bline([P5.ber,p],t,s.t0+.3+i*.3,C.amber,{w:4,dur:1.1,dash:[10,8]});ping(p,t,s.t0+1.3+i*.3,C.red);});});
 // ---------------- PART 3: LONDON ----------------
 B('If Germany\'s move shows Europe bracing','west1',0,(t,l,s)=>{dim(.08);tag('3 · LONDON',t,s.t0,C.amber);},{sx:[[0,'whoosh_long',-20]]});
-S('Visiting Britain for a parliamentary summit',[16,51,4.2,4.4],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.4});hl('826',t,s.t0+.6,C.cyan,'',{fa:.5});bline(gc(P5.kyiv,P5.lnd),t,s.t0+.3,C.cyan,{w:6,dur:2.2});site(P5.lnd,'LONDON','Crimea summit · Downing Street',t,s.t0+2.2,{col:C.cyan,dx:120,dy:-150});const sb=IMG['flagw_sub'];if(sb&&t>s.t0+3.2){const [x,y]=pr([-9.5,56.5]),w=230,h=w*sb.height/sb.width;ctx.save();ctx.globalAlpha=A(t,s.t0+3.2,.4);ctx.drawImage(sb,x-w/2,y-h/2,w,h);ctx.restore();chip('NUCLEAR UMBRELLA?',0,330,t,s.t0+3.4,C.amber);}},{sx:[[0,'whoosh_long',-20]]});
+S('Visiting Britain for a parliamentary summit',[16,51,4.2,5.0,-3,54.5],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.4});hl('826',t,s.t0+.6,C.cyan,'',{fa:.5});bline(gc(P5.kyiv,P5.lnd),t,s.t0+.3,C.cyan,{w:6,dur:2.2});site(P5.lnd,'LONDON','Crimea summit · Downing Street',t,s.t0+2.2,{col:C.cyan,dx:120,dy:-150});const sb=IMG['flagw_sub'];if(sb&&t>s.t0+3.2){const u=eio(A(t,s.t0+3.2,Math.max(4,s.t1-s.t0-3.4)));const ll=[-16+5.5*u,55.3+1*u];const [x,y]=pr(ll),w=200,h=w*sb.height/sb.width;ctx.save();ctx.globalAlpha=A(t,s.t0+3.2,.6);
+ for(let k=0;k<5;k++){const ph=((t*.6+k/5)%1);ctx.strokeStyle=`rgba(200,230,255,${.35*(1-ph)})`;ctx.lineWidth=2;ctx.beginPath();ctx.ellipse(x-w*.45-ph*90,y+h*.25,10+ph*40,4+ph*12,0,0,7);ctx.stroke();}
+ const bob=Math.sin(t*1.6)*3;ctx.shadowColor='rgba(0,0,0,.7)';ctx.shadowBlur=12;ctx.drawImage(sb,x-w/2,y-h/2+bob,w,h);ctx.restore();chip('NUCLEAR UMBRELLA?',0,330,t,s.t0+3.4,C.amber);}},{sx:[[0,'whoosh_long',-20]]});
 S('Nobody in Ukraine now trusts in',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_umbrella','ph_zelensky','flag_ua','VOLODYMYR ZELENSKY','PRESIDENT OF UKRAINE',t,s,C.cyan,{src:'HROMADSKE · CITING THE TELEGRAPH'}));
 B('Without concrete deterrence, he warned,','tri1',0,(t,l,s)=>{dim(.08);chip('UK TRIDENT TEST LAUNCH · 2012 ARCHIVE',0,330,t,s.t0+.3,C.amber);});
 B('Why is Zelensky leaning so hard','crim2',0,(t,l,s)=>{dim(.08);});
@@ -154,7 +163,7 @@ B('So that\'s the third answer.','west2',0,(t,l,s)=>{dim(.08);});
 B('Left off the Miami G20 list','crim1',9,(t,l,s)=>{dim(.08);});
 // ---------------- CLOSE + NEXT ----------------
 B('So let\'s close the loops.','c32b',0,(t,l,s)=>{dim(.1);},{sx:[[0,'whoosh_long',-20]]});
-S('Flight trackers caught a high-profile US',[-20,52,2.6,2.75,25,55],(t,l,s)=>{route(RT,t,s.t0+.1,3.0);},{zin:0});
+S('Flight trackers caught a high-profile US',[-20,52,2.6,2.75,25,55],(t,l,s)=>{route(RT,t,s.t0+.1,3.0);},{zin:0,track:{stops:RT,d0:.1,dur:3.0,z0:3.5,z1:3.9,out:.9}});
 B('According to WDR, Germany\'s new law','bt5',6,(t,l,s)=>{dim(.08);});
 B('lets the BND share target','esa4',0,(t,l,s)=>{dim(.08);});
 B('And Zelensky is pushing for Britain\'s','sub3',0,(t,l,s)=>{dim(.08);});

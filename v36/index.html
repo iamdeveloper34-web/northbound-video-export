@@ -14,7 +14,7 @@ const env=(t,a,b,fi=.4,fo=.4)=>Math.min(prog(t,a,a+fi),1-prog(t,b-fo,b));
 const rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
 // ---------------- camera ----------------
 let K=[];
-function cam(t){for(let i=0;i<K.length-1;i++){const a=K[i],b=K[i+1];if(t<=b[0]){const p=eio(prog(t,a[0],b[0]));return {lon:lerp(a[1],b[1],p),lat:lerp(a[2],b[2],p),z:lerp(a[3],b[3],p)};}}const z=K[K.length-1];return {lon:z[1],lat:z[2],z:z[3]};}
+function cam(t){for(let i=0;i<K.length-1;i++){const a=K[i],b=K[i+1];if(t<=b[0]){const p=b[4]?prog(t,a[0],b[0]):eio(prog(t,a[0],b[0]));return {lon:lerp(a[1],b[1],p),lat:lerp(a[2],b[2],p),z:lerp(a[3],b[3],p)};}}const z=K[K.length-1];return {lon:z[1],lat:z[2],z:z[3]};}
 let P,path,Z,CX,CY;
 function ll2px(lon,lat,z){const n=256*2**z;const s=Math.sin(lat*Math.PI/180);return [(lon+180)/360*n,(0.5-Math.log((1+s)/(1-s))/(4*Math.PI))*n];}
 function setCam(t,shx=0,shy=0){const c=cam(t);Z=c.z;[CX,CY]=ll2px(c.lon,c.lat,Z);
