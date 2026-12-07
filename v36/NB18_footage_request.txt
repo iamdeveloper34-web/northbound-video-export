@@ -1,0 +1,98 @@
+NB18 — FOOTAGE FILE (line by line)
+Script: "A U.S. government Boeing 757 … Moscow" / BND targets inside Russia / Zelensky nuclear umbrella   (VO 12:09)
+
+SAME STYLE AS NB17 (locked)
+- Real footage ~60–65%, statement cards ~8, maps 20–25% (only for routes/places).
+- Talking heads only on FIRST mention of each person — the rest is action B-roll. So send more ACTION clips than speeches.
+- Official sources only (governments, armed forces, ministries, NATO, EU, parliaments). Telegram only official channels.
+- NO news/agency footage (Reuters, AP, AFP, BBC, CNN, Sky, DW, Al Jazeera, RT, TASS, Zvezda). NO aggregators (Astra, Exilenova+, Baza, Shot, Rybar). NO logos, NO burned-in subtitles, NO gore.
+- Nothing reused from NB12–NB17. Long videos are fine (I cut). Small txt: file name → post link.
+- Photos/clips of real people: you send, I only crop.
+
+────────────────────────────────────────
+HOOK + PART 1 — THE PLANE IN MOSCOW (0:00–4:00)
+────────────────────────────────────────
+"A U.S. government Boeing 757 … land in Moscow"
+  p1  Boeing 757 government jet taking off / landing — US Air Force C-32A (a 757) from DVIDS (public domain), labelled "illustrative". 3 clips (takeoff, landing, taxi).
+  p2  Night airport / tarmac / jet on apron — DVIDS or any official source. 2 clips.
+  p3  Vnukovo airport — kremlin.ru or Russian MFA official video of a foreign delegation arriving at Vnukovo (e.g. Witkoff arrivals). 1–2 clips, no logos.
+  p4  Riga airport / Latvia — Latvian government or NATO official. 1 clip (optional).
+  (Flight route map Richmond → London → Riga → Moscow: I MAKE IT.)
+"…used by FBI Director Kash Patel… Maduro…"
+  p5  FBI / Justice Department official footage (FBI YouTube: agents, HQ exterior). 1–2 clips. No Maduro video needed (I use a card).
+"…quiet backchannel talks… Moscow…"
+  p6  Kremlin official: Putin meeting US envoys (Witkoff/Kushner) — kremlin.ru. 1–2 clips.
+"…Budanov… prisoner exchange of more than one thousand…"
+  p7  Prisoner exchange footage — Ukraine Coordination HQ for POWs or HUR official (soldiers returning, buses, flags). 2 clips. Budanov speaking: 1 clip (HUR official).
+
+────────────────────────────────────────
+PART 2 — GERMANY'S SPY AGENCY (4:00–6:50)
+────────────────────────────────────────
+"…Germany drew strict legal lines… German public broadcaster WDR…"
+  g1  BND headquarters Berlin exterior (BND official site/YouTube, or Bundesregierung). 2 clips.
+  g2  Bundestag plenary / committee (bundestag.de mediathek). 1–2 clips.
+  g3  BND chief Martin Jäger at Bundestag hearing (bundestag.de, Oct 2026). 1 clip.
+  g4  Bundeswehr Cyber and Information Space command (CIR) — Bundeswehr official YouTube: operators, screens. 2 clips.
+  g5  Satellite imagery / analysts at screens (Bundeswehr or ESA official). 1 clip.
+  g6  Ukrainian drone units launching long-range drones (Unmanned Systems Forces / SBU official). 2 clips.
+"…Russia fired 114 drones… 78 jet-powered Shaheds… Izium…"
+  g7  Ukrainian Air Force: mobile fire group / interceptor drones at night, 7 Dec if possible. 2 clips.
+  g8  Aftermath 6–7 Dec (State Emergency Service; Kharkiv regional admin for Izium; Kryvyi Rih admin). 2–3 clips. No injured children on screen.
+"…upgraded Ruta cruise missiles…"
+  g9  Ruta / Peklo / Palianytsia missile-drone launch (Ukroboronprom, Ministry of Strategic Industries, or Zelensky official). 1–2 clips.
+
+────────────────────────────────────────
+PART 3 — LONDON & THE US–EUROPE RIFT (6:50–9:30)
+────────────────────────────────────────
+"Visiting Britain… parliamentary summit on Crimea… Downing Street…"
+  l1  Zelensky in London, 7 Dec 2026 (Office of the President of Ukraine / UK Prime Minister's Office YouTube/Flickr). 2–3 clips.
+  l2  UK Parliament / Westminster exterior (UK Parliament official). 1 clip.
+"…Britain's nuclear umbrella…"
+  l3  Royal Navy Vanguard-class submarine / Trident (Royal Navy or UK MoD official — Crown copyright OGL). 2 clips.
+"…G20 summit in Miami… Lavrov…"
+  l4  Lavrov (Russian MFA official). 1 clip. G20 / Miami: White House official (optional).
+"…Politico… snapback… Kaja Kallas…"
+  l5  Kallas at EU (EU Audiovisual Service, audiovisual.ec.europa.eu — free). 1–2 clips.
+  l6  European leaders meeting / EU Council (EU Audiovisual Service). 1–2 clips.
+  l7  Kushner/Witkoff with Putin (kremlin.ru) — can be same source as p6. 1 clip.
+
+────────────────────────────────────────
+CLOSE + WHAT'S NEXT + SIGNALS (9:30–12:09)
+────────────────────────────────────────
+  e1  More ACTION B-roll for the recap (very important — no repeated talking heads):
+      - Ukrainian air defence / drone launches (UAF, USF official) 3 clips
+      - Bundeswehr exercises (Bundeswehr official) 2 clips
+      - Royal Navy / British Army (UK MoD) 2 clips
+      - US Air Force C-32 / C-17 flights (DVIDS) 2 clips
+      - Kremlin exterior (kremlin.ru) 1 clip
+
+STATEMENT SCREENSHOTS (full-page PNG — I crop + highlight)
+ ss_plane.png      https://www.themoscowtimes.com/2026/12/06/u-s-registered-government-plane-leaves-moscow-after-brief-stop-a812462   → "a little over an hour later"
+ ss_maduro.png     https://cbnc.com/doj-jet-n874tw-unannounced-one-hour-moscow-stop/   → Maduro transfer line
+ ss_budanov.png    https://kyivindependent.com/ukraine-hopes-to-hold-prisoner-exchange-involving-over-1-000-people-by-end-of-week-budanov-says/
+ ss_bnd.png        https://meduza.io/en/news/2026/12/07/german-intelligence-will-be-allowed-to-share-coordinates-of-targets-inside-russia-with-ukraine-starting-january-1   → "coordinates of targets inside Russia"
+ ss_jager.png      https://www.kyivpost.com/post/92261   → "our adversaries will feel it"
+ ss_drones.png     https://en.lb.ua/news/2026/12/07/53228_overnight_strikes_recorded_19.html   → 114 drones / 19 locations
+ ss_umbrella.png   https://hromadske.ua/en/war/275631-zelenskyy-backs-extending-britains-nuclear-umbrella-to-ukraine   → "just paper"
+ ss_boss.png       https://www.kyivpost.com/post/92206   → "Who is the boss"
+ ss_snapback.png   https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/
+ ss_kallas.png     https://kfgo.com/2026/12/06/eu-foreign-policy-chief-says-trumps-envoy-kushner-takes-in-russias-narratives/   → "taken in all the Russian narratives"
+(If a page is blocked or paywalled, skip it — I make a source card.)
+
+PORTRAITS (official, clear face — you send)
+ - Martin Jäger (BND president)
+ - Kyrylo Budanov
+ - Volodymyr Zelensky
+ - Kaja Kallas
+ - Sergey Lavrov (optional)
+
+I MAKE MYSELF (maps ~20–25%)
+ - Flight route map: Richmond → London Luton → Riga → Moscow Vnukovo, with a plane icon and "~1 HOUR ON THE GROUND".
+ - Map: BND targets "inside Russia" — Germany → Ukraine → Russia, old red line (occupied Ukraine only) vs new (inside Russia).
+ - Map: 7 Dec drone attack — 114 drones, 19 sites, Izium, Kryvyi Rih.
+ - Map: Kyiv → London (nuclear umbrella), and Miami G20.
+ - Statement cards from your screenshots.
+
+THUMBNAIL (AI ok — rule #14)
+ Idea: a white US government Boeing 757 on a snowy Moscow tarmac at night, Kremlin lights behind, Putin small on one side, a "?" over the plane. Text later: e.g. "WHO WAS ON THIS PLANE?"
+ Real people in AI image → YouTube "Altered or synthetic content" = YES.
