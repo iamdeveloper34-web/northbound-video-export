@@ -19,6 +19,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: "jobs\n*/tl.json", sparse-checkout-cone-mode: false }
+      - name: tmp release
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release create "tmp-${{ github.run_id }}" -R ${{ github.repository }} --title tmp --notes tmp --prerelease
       - id: p
         run: |
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
@@ -65,8 +68,9 @@ jobs:
           wait; tail -n 3 a.log b.log || true
           printf "file 'p${i}a.mp4'\nfile 'p${i}b.mp4'\n" > $EP/l.txt
           ffmpeg -v error -y -f concat -safe 0 -i $EP/l.txt -an -c:v libx264 -preset fast -b:v 3600k -maxrate 6500k -bufsize 9000k -g 60 -pix_fmt yuv420p part$(printf %02d $i).mp4
-      - uses: actions/upload-artifact@v4
-        with: { name: "part${{ matrix.r.i }}", path: "part*.mp4", retention-days: 1 }
+      - name: upload
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release upload "tmp-${{ github.run_id }}" part*.mp4 -R ${{ github.repository }} --clobber
   audio:
     needs: plan
     runs-on: ubuntu-latest
@@ -83,8 +87,9 @@ jobs:
           ffmpeg -v error -y -i $EP/voice.mp3 -ac 1 -ar 16000 -f f32le $EP/voice.f32
           python3 $EP/audio21.py && python3 $EP/bgm.py
           ffmpeg -v error -y -i $EP/audio_sfx.m4a -i $EP/bgm.m4a -filter_complex "[0:a][1:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]" -map "[a]" -c:a aac -b:a 192k audio_final.m4a
-      - uses: actions/upload-artifact@v4
-        with: { name: "audio", path: "audio_final.m4a", retention-days: 1 }
+      - name: upload
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release upload "tmp-${{ github.run_id }}" audio_final.m4a -R ${{ github.repository }} --clobber
   final:
     needs: [plan, part, audio]
     runs-on: ubuntu-latest
@@ -94,8 +99,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: "/jobs/", sparse-checkout-cone-mode: false, filter: "blob:none" }
-      - uses: actions/download-artifact@v4
-        with: { path: parts, merge-multiple: true }
+      - name: download
+        run: gh release download "tmp-${{ github.run_id }}" -R ${{ github.repository }} -D parts
       - name: mux
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
@@ -106,3 +111,4 @@ jobs:
         run: |
           TAG="$OUT-$(date -u +%Y%m%d-%H%M)"
           gh release create "$TAG" "$OUT.mp4" -R ${{ github.repository }} --title "$TAG" --notes "Cloud render (${{ needs.plan.outputs.parts }} parts)"
+          gh release delete "tmp-${{ github.run_id }}" -R ${{ github.repository }} --yes --cleanup-tag || true
