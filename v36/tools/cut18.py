@@ -1,7 +1,8 @@
 import subprocess,sys,os
 from concurrent.futures import ThreadPoolExecutor
 R='/home/claude/northbound-video-export/foot/nb18/raw/'
-SRC={k:'c/'+k for k in ['p1_01','p1_02','p2_02','p4_01','p5_01','p5_03','p5_05','l1_02','l2_01','l2_02','l3_01','l3_02','l3_03','l4_01','l5_01_av','l6_02_av','l7_01','e1_06','e1_07','x01','g4_01','g5_02','e1_09_c32_inflight_586945','e1_08']}
+SRC={k:'c/'+k for k in ['p1_01','p1_02','p2_02','p4_01','p5_01','p5_03','p5_05','l1_02','l2_01','l2_02','l3_01','l3_02','l3_03','l4_01','l5_01_av','l6_02_av','l7_01','e1_06','e1_07','x01','g4_01','g5_02','e1_09_c32_inflight_586945','e1_08','ue1_01','ue1_02']}
+TL=(0.90,0.90,0.10,0.10)
 TOPC=(0.83,0.83,0.085,0.17)
 SUB=(0.84,0.84,0.08,0.0)
 ONLY=set(sys.argv[1:])
@@ -25,6 +26,7 @@ L=[
 ('esa1','g5_02',40,9.5,'fill',None),('esa2','g5_02',120,13,'fill',None),('esa3','g5_02',260,7,'fill',None),('esa4','g5_02',180,9,'fill',None),
 ('cyb1','g4_01',4,8,'fill',None),('cyb2','g4_01',22,14,'fill',None),('cyb3','g4_01',13.5,10,'fill',None),
 ('c17a','e1_08',124,7,'fill',None),
+('ad2','ue1_02',269.3,6.5,'fill',TL),('rad2','ue1_01',98.3,5,'fill',TL),
 ('c32f','e1_09_c32_inflight_586945',1,16,'fill',None),
 ('crim3','l1_02',165,6,'fill',None),('env4','l7_01',218,11,'fill',None),('env5','l7_01',95,9,'fill',None),('env6','l7_01',330,12,'fill',None),
 ]

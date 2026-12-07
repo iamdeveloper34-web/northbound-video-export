@@ -48,6 +48,7 @@ Object.assign(V,{
 });
 Object.assign(V,{bt1:['foot/nb18/bt1.mp4',"Bundestag public hearing of Germany's intelligence chiefs · Deutscher Bundestag"],bt2:['foot/nb18/bt2.mp4',"Bundestag public hearing of Germany's intelligence chiefs · Deutscher Bundestag"],bt3:['foot/nb18/bt3.mp4',"Bundestag public hearing of Germany's intelligence chiefs · Deutscher Bundestag"],bt4:['foot/nb18/bt4.mp4',"Bundestag public hearing of Germany's intelligence chiefs · Deutscher Bundestag"],bt5:['foot/nb18/bt5.mp4',"Bundestag public hearing of Germany's intelligence chiefs · Deutscher Bundestag"],bt6:['foot/nb18/bt6.mp4',"Bundestag public hearing of Germany's intelligence chiefs · Deutscher Bundestag"],esa1:['foot/nb18/esa1.mp4','ESA mission control, Darmstadt (2023 archive) · illustrative · ESA'],esa2:['foot/nb18/esa2.mp4','ESA mission control, Darmstadt (2023 archive) · illustrative · ESA'],esa3:['foot/nb18/esa3.mp4','ESA mission control, Darmstadt (2023 archive) · illustrative · ESA'],esa4:['foot/nb18/esa4.mp4','ESA mission control, Darmstadt (2023 archive) · illustrative · ESA'],cyb1:['foot/nb18/cyb1.mp4','NATO Locked Shields cyber defence exercise (2018 archive) · illustrative · NATO / DVIDS'],cyb2:['foot/nb18/cyb2.mp4','NATO Locked Shields cyber defence exercise (2018 archive) · illustrative · NATO / DVIDS'],cyb3:['foot/nb18/cyb3.mp4','NATO Locked Shields cyber defence exercise (2018 archive) · illustrative · NATO / DVIDS'],c32f:['foot/nb18/c32f.mp4','U.S. Air Force C-32 (Boeing 757) in flight (2018 archive) · illustrative · DVIDS'],crim3:['foot/nb18/crim3.mp4','Crimea Platform parliamentary summit, London, Dec 2026 · European Commission AV'],env4:['foot/nb18/env4.mp4','Putin meets U.S. envoys Witkoff and Kushner, Kremlin (earlier meeting) · Kremlin'],env5:['foot/nb18/env5.mp4','Putin meets U.S. envoys, Kremlin (earlier meeting) · Kremlin'],env6:['foot/nb18/env6.mp4','Putin meets U.S. envoys, Kremlin (earlier meeting) · Kremlin']});
 Object.assign(V,{c17a:['foot/nb18/c17a.mp4','U.S. Air Force C-17, Ceiba, Puerto Rico (Oct 2025) · illustrative · DVIDS']});
+Object.assign(V,{ad2:['foot/nb18/ad2.mp4','Ukrainian Air Force mobile fire group (Sep 2026) · Ukrainian Air Force'],rad2:['foot/nb18/rad2.mp4','Ukrainian Air Force Su-27 (Nov 2026) · Ukrainian Air Force']});
 function still(key,t,s,cap){const im=IMG[key];if(!im)return;const z=1.04+0.10*Math.min(1,(t-s.t0)/10),sc=Math.max(W/im.width,H/im.height)*z;ctx.drawImage(im,(W-im.width*sc)/2,(H-im.height*sc)/2,im.width*sc,im.height*sc);dim(.12);
  txt(cap,W-60,H-44,{size:18,font:'Inter',weight:700,align:'right',a:.9});}
 // flight route: great-circle-ish polyline drawn progressively with a plane glyph at the head
@@ -76,7 +77,7 @@ B('And in London, Volodymyr Zelensky','crim1',0,(t,l,s)=>{dim(.08);});
 B('before aiming a sharp question','lav1',0,(t,l,s)=>{dim(.08);});
 B('By the end of this video,','night1',0,(t,l,s)=>{dim(.08);});
 B('You\'ll know how a new German','bt3',0,(t,l,s)=>{dim(.08);});
-S('and why it matters as jet-powered',[34,48.8,5.2,5.4],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.3});dronesJ([40.5,48.5],P5.khar,t,s.t0+.2,5,{dur:2.4,stop:.9});dronesJ([38.5,46.2],P5.kryv,t,s.t0+.7,4,{dur:2.4,stop:.9});});
+B('and why it matters as jet-powered','ad2',0,(t,l,s)=>{dim(.08);});
 B('And you\'ll know why Zelensky is','sub1',0,(t,l,s)=>{dim(.08);});
 B('Some of these moves come from','ops1',0,(t,l,s)=>{dim(.08);});
 // ---------------- PART 1: THE PLANE ----------------
@@ -109,7 +110,7 @@ B('It goes beyond sharing data','cyb1',0,(t,l,s)=>{dim(.08);});
 B('The report says the agency is','cyb2',0,(t,l,s)=>{dim(.08);});
 B('It is intelligence and technical assistance,','bt2',5,(t,l,s)=>{dim(.08);});
 S('Still, BND chief Martin Yeager has',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_jager','ph_jager','flag_de','MARTIN JÄGER','PRESIDENT, BND',t,s,C.amber,{src:'KYIV POST'}));
-S('Why now?',[34,48.8,5.2,5.4],(t,l,s)=>{hl('804',t,s.t0,C.cyan,'',{fa:.3});});
+B('Why now?','rad2',0,(t,l,s)=>{dim(.08);});
 S('Overnight from Sunday into Monday, Russia',[34,48.8,5.4,5.6],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.3});dronesJ([40.5,48.5],P5.khar,t,s.t0+.2,6,{dur:2.6,intercept:true,stop:.85});dronesJ([38.5,46.2],P5.kryv,t,s.t0+.6,5,{dur:2.8,intercept:true,stop:.85});
  vstack([['114 DRONES',C.red,0,s.t0+.6],['78 JET-POWERED',C.amber,0,s.t0+3.6]],t,H-250,80);},{sx:[[0,'whoosh_long',-20]]});
 S('Air defenses downed 88, including',[34,48.8,5.4,5.5],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.3});counter(88,W/2,H/2+20,t,s.t0+.2,s.t0+1.6,{size:150,color:C.cyan});txt('OF 114 SHOT DOWN',W/2,H/2+100,{size:40,align:'center',ls:4,a:A(t,s.t0+1,.3)});});
