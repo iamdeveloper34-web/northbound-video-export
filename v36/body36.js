@@ -31,6 +31,23 @@ function sat(n,t,s,o={}){const A0=IMG['img_sat_'+n+'_a'],B0=IMG['img_sat_'+n+'_b
  txt(u>.5?(o.lb||'AFTER'):(o.la||'BEFORE'),90,130,{size:54,a:A(t,s.t0,.2),color:u>.5?C.amber:C.white,ls:4});
  txt(o.lab||'',90,186,{size:30,font:'Inter',weight:700,a:A(t,s.t0+.2,.3),color:'rgba(235,240,248,.92)'});
  txt('Copernicus Sentinel-2 (10 m) · contains modified Copernicus Sentinel data 2026',W-60,H-44,{size:16,font:'Inter',weight:600,align:'right',a:.8});}
+Object.assign(V,{
+ c32a:['foot/nb18/c32a.mp4','U.S. Air Force C-32 (Boeing 757), illustrative · DVIDS'],c32b:['foot/nb18/c32b.mp4','U.S. Air Force C-32 (Boeing 757), illustrative · DVIDS'],
+ land:['foot/nb18/land.mp4','U.S. government Boeing 757 (C-32), illustrative · DVIDS'],taxi:['foot/nb18/taxi.mp4','U.S. government Boeing 757 (C-32), illustrative · DVIDS'],stair:['foot/nb18/stair.mp4','U.S. government Boeing 757 (C-32), illustrative · DVIDS'],tarm:['foot/nb18/tarm.mp4','U.S. government jet on the tarmac, illustrative · DVIDS'],c32w:['foot/nb18/c32w.mp4','U.S. government Boeing 757 (C-32), illustrative · DVIDS'],
+ night1:['foot/nb18/night1.mp4','Night arrival, Joint Base Andrews, 5 Dec 2026, illustrative · The White House'],night2:['foot/nb18/night2.mp4','Night arrival, Joint Base Andrews, 5 Dec 2026, illustrative · The White House'],
+ riga1:['foot/nb18/riga1.mp4','Riga International Airport, Latvia (2022 archive) · DVIDS / NATO'],riga2:['foot/nb18/riga2.mp4','U.S. troops arrive in Riga (2022 archive) · DVIDS / NATO'],
+ fbi2:['foot/nb18/fbi2.mp4','FBI Washington Field Office · FBI'],fbi4:['foot/nb18/fbi4.mp4','FBI drone training · FBI via DVIDS'],ops1:['foot/nb18/ops1.mp4','International Police Cooperation Center · FBI via DVIDS'],
+ crim1:['foot/nb18/crim1.mp4','Crimea Platform parliamentary summit, London, Dec 2026 · European Commission AV'],crim2:['foot/nb18/crim2.mp4','Crimea Platform parliamentary summit, London, Dec 2026 · European Commission AV'],
+ west1:['foot/nb18/west1.mp4','Palace of Westminster, London · UK Parliament'],west2:['foot/nb18/west2.mp4','Palace of Westminster, London · UK Parliament'],
+ tri1:['foot/nb18/tri1.mp4','Trident II D5 test launch, HMS Vigilant (2012 archive) · Royal Navy'],tri2:['foot/nb18/tri2.mp4','Trident II D5 test launch (2012 archive) · Royal Navy'],
+ sub1:['foot/nb18/sub1.mp4','Royal Navy submarine (archive) · Royal Navy'],sub2:['foot/nb18/sub2.mp4','Royal Navy submarine (archive) · Royal Navy'],sub3:['foot/nb18/sub3.mp4','Royal Navy submarine (archive) · Royal Navy'],
+ lav1:['foot/nb18/lav1.mp4','Sergey Lavrov, Doha Forum, 5 Dec 2026 · Russian MFA'],kal1:['foot/nb18/kal1.mp4','Kaja Kallas, Brussels · European Commission AV'],
+ epc1:['foot/nb18/epc1.mp4','European Political Community summit, Dublin, Nov 2026 · European Commission AV'],epc2:['foot/nb18/epc2.mp4','European Political Community summit, Dublin, Nov 2026 · European Commission AV'],
+ env1:['foot/nb18/env1.mp4','Putin meets U.S. envoys Witkoff and Kushner, Kremlin (earlier meeting) · Kremlin'],env2:['foot/nb18/env2.mp4','Putin meets U.S. envoys, Kremlin (earlier meeting) · Kremlin'],env3:['foot/nb18/env3.mp4','Putin meets U.S. envoys, Kremlin (earlier meeting) · Kremlin'],
+ rn1:['foot/nb18/rn1.mp4','HMS Queen Elizabeth, Nov 2026 · Royal Navy'],rn2:['foot/nb18/rn2.mp4','HMS Queen Elizabeth, strike drones, Nov 2026 · Royal Navy'],
+});
+Object.assign(V,{bt1:['foot/nb18/bt1.mp4',"Bundestag public hearing of Germany's intelligence chiefs · Deutscher Bundestag"],bt2:['foot/nb18/bt2.mp4',"Bundestag public hearing of Germany's intelligence chiefs · Deutscher Bundestag"],bt3:['foot/nb18/bt3.mp4',"Bundestag public hearing of Germany's intelligence chiefs · Deutscher Bundestag"],bt4:['foot/nb18/bt4.mp4',"Bundestag public hearing of Germany's intelligence chiefs · Deutscher Bundestag"],bt5:['foot/nb18/bt5.mp4',"Bundestag public hearing of Germany's intelligence chiefs · Deutscher Bundestag"],bt6:['foot/nb18/bt6.mp4',"Bundestag public hearing of Germany's intelligence chiefs · Deutscher Bundestag"],esa1:['foot/nb18/esa1.mp4','ESA mission control, Darmstadt (2023 archive) · illustrative · ESA'],esa2:['foot/nb18/esa2.mp4','ESA mission control, Darmstadt (2023 archive) · illustrative · ESA'],esa3:['foot/nb18/esa3.mp4','ESA mission control, Darmstadt (2023 archive) · illustrative · ESA'],esa4:['foot/nb18/esa4.mp4','ESA mission control, Darmstadt (2023 archive) · illustrative · ESA'],cyb1:['foot/nb18/cyb1.mp4','NATO Locked Shields cyber defence exercise (2018 archive) · illustrative · NATO / DVIDS'],cyb2:['foot/nb18/cyb2.mp4','NATO Locked Shields cyber defence exercise (2018 archive) · illustrative · NATO / DVIDS'],cyb3:['foot/nb18/cyb3.mp4','NATO Locked Shields cyber defence exercise (2018 archive) · illustrative · NATO / DVIDS'],c32f:['foot/nb18/c32f.mp4','U.S. Air Force C-32 (Boeing 757) in flight (2018 archive) · illustrative · DVIDS'],crim3:['foot/nb18/crim3.mp4','Crimea Platform parliamentary summit, London, Dec 2026 · European Commission AV'],env4:['foot/nb18/env4.mp4','Putin meets U.S. envoys Witkoff and Kushner, Kremlin (earlier meeting) · Kremlin'],env5:['foot/nb18/env5.mp4','Putin meets U.S. envoys, Kremlin (earlier meeting) · Kremlin'],env6:['foot/nb18/env6.mp4','Putin meets U.S. envoys, Kremlin (earlier meeting) · Kremlin']});
+Object.assign(V,{c17a:['foot/nb18/c17a.mp4','U.S. Air Force C-17, Ceiba, Puerto Rico (Oct 2025) · illustrative · DVIDS']});
 function still(key,t,s,cap){const im=IMG[key];if(!im)return;const z=1.04+0.10*Math.min(1,(t-s.t0)/10),sc=Math.max(W/im.width,H/im.height)*z;ctx.drawImage(im,(W-im.width*sc)/2,(H-im.height*sc)/2,im.width*sc,im.height*sc);dim(.12);
  txt(cap,W-60,H-44,{size:18,font:'Inter',weight:700,align:'right',a:.9});}
 // flight route: great-circle-ish polyline drawn progressively with a plane glyph at the head
@@ -45,87 +62,103 @@ function route(stops,t,t0,dur,col=C.amber,o={}){let pts=[];for(let i=1;i<stops.l
  let ra=ang,fl=false;if(Math.cos(ang)<0){fl=true;ra=Math.atan2(Math.sin(ang-Math.PI),Math.cos(ang-Math.PI));}ctx.rotate(ra*.6);if(fl)ctx.scale(-1,1);
  ctx.shadowColor='rgba(0,0,0,.75)';ctx.shadowBlur=18;ctx.shadowOffsetY=8;
  if(im)ctx.drawImage(im,-w/2,-h/2,w,h);ctx.restore();}
+function dronesJ(from,to,t,t0,n,o={}){for(let i=0;i<n;i++){const off=(i-(n-1)/2)*(o.sp||.35);strike([from[0]+off,from[1]-off*.4],[to[0]+off*.08,to[1]+off*.05],t,t0+i*(o.gap||.35),o.dur||2.2,{png:'geran3',L:o.L||130,bend:o.bend??.12,col:o.col||C.red,intercept:o.intercept,stop:o.stop});}}
 const RT=[P5.ric,P5.lon,P5.riga,P5.vnu];
 // ---------------- HOOK ----------------
-F('A US government Boeing 757','p1','US government Boeing 757 (C-32) takeoff');
+B('A US government Boeing 757','c32a',0,(t,l,s)=>{dim(.08);});
 S('stopped in London and Riga',[-20,52,2.6,2.75,25,55],(t,l,s)=>{hl('840',t,s.t0-1,C.cyan,'',{fa:.3});hl('643',t,s.t0-1,C.red,'',{fa:.22});route(RT,t,s.t0+.2,3.4);site(P5.vnu,'MOSCOW','',t,s.t0+3.3,{col:C.red,dx:150,dy:-80});},{zin:0,sx:[[0,'whoosh_long',-20]]});
 S('It stayed on the ground for',[37.29,55.60,9.6,9.9],(t,l,s)=>{site(P5.vnu,'VNUKOVO AIRPORT','Moscow',t,s.t0+.2,{col:C.red,dx:-240,dy:-110});chip('~1 HOUR ON THE GROUND',0,330,t,s.t0+1,C.amber);});
-F('Neither Washington nor the Kremlin will','p6','Kremlin / Putin with US envoys');
-F('Hours later, a German investigation','g1','BND headquarters, Berlin');
-F('The same government, long cautious','g6','Ukrainian long-range drone launch');
-F('And in London, Volodymyr Zelensky','l1','Zelensky in London, 7 Dec');
-F('before aiming a sharp question','l4','Lavrov / G20');
-F('By the end of this video,','p2','Jet on night apron');
-F('You\'ll know how a new German','g4','Bundeswehr cyber command');
-F('and why it matters as jet-powered','g7','Ukrainian air defence at night');
-F('And you\'ll know why Zelensky is','l3','Royal Navy Vanguard submarine');
-F('Some of these moves come from','p2b','Airport / tarmac');
+B('Neither Washington nor the Kremlin will','env1',0,(t,l,s)=>{dim(.08);});
+B('Hours later, a German investigation','bt1',0,(t,l,s)=>{dim(.08);});
+B('The same government, long cautious','bt2',0,(t,l,s)=>{dim(.08);});
+B('is preparing to let its foreign','esa1',0,(t,l,s)=>{dim(.08);});
+B('And in London, Volodymyr Zelensky','crim1',0,(t,l,s)=>{dim(.08);});
+B('before aiming a sharp question','lav1',0,(t,l,s)=>{dim(.08);});
+B('By the end of this video,','night1',0,(t,l,s)=>{dim(.08);});
+B('You\'ll know how a new German','bt3',0,(t,l,s)=>{dim(.08);});
+S('and why it matters as jet-powered',[34,48.8,5.2,5.4],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.3});dronesJ([40.5,48.5],P5.khar,t,s.t0+.2,5,{dur:2.4,stop:.9});dronesJ([38.5,46.2],P5.kryv,t,s.t0+.7,4,{dur:2.4,stop:.9});});
+B('And you\'ll know why Zelensky is','sub1',0,(t,l,s)=>{dim(.08);});
+B('Some of these moves come from','ops1',0,(t,l,s)=>{dim(.08);});
 // ---------------- PART 1: THE PLANE ----------------
-F('Let\'s start with the plane in','p1b','Boeing 757 landing',(t,l,s)=>tag('1 · THE PLANE IN MOSCOW',t,s.t0,C.amber));
+B('Let\'s start with the plane in','land',0,(t,l,s)=>{dim(.08);tag('1 · THE PLANE IN MOSCOW',t,s.t0,C.amber);});
 S('According to flight tracking data',[-77.32,37.51,6.4,6.8],(t,l,s)=>{site(P5.ric,'RICHMOND, VIRGINIA','5 Dec · N874TW',t,s.t0+.3,{col:C.cyan,dx:160,dy:-100});},{sx:[[0,'whoosh_long',-20]]});
 S('It stopped at London\'s Luton Airport,',[-10,54,3.6,3.75,12,55],(t,l,s)=>{route([P5.ric,P5.lon,P5.riga],t,s.t0-.2,3.2);site(P5.lon,'LONDON LUTON','',t,s.t0+1.4,{col:C.white,dx:-220,dy:-90});site(P5.riga,'RIGA, LATVIA','',t,s.t0+3,{col:C.white,dx:150,dy:-90});},{zin:0});
 S('On the evening of December 6th,',[31,56.2,5.6,5.9],(t,l,s)=>{hl('643',t,s.t0-1,C.red,'',{fa:.22});hl('428',t,s.t0-1,C.cyan,'',{fa:.4});route([P5.riga,P5.vnu],t,s.t0+.3,2.6);site(P5.riga,'RIGA','',t,s.t0-1,{col:C.white,dx:-160,dy:-80});site(P5.vnu,'VNUKOVO','government terminal',t,s.t0+2.6,{col:C.red,dx:150,dy:-90});});
-F('It didn\'t stay for a summit','p3','Vnukovo arrivals (Kremlin/MFA)');
+B('It didn\'t stay for a summit','taxi',0,(t,l,s)=>{dim(.08);});
 S('It sat on the tarmac for',[31,56.2,5.6,5.8],(t,l,s)=>{route([P5.riga,P5.vnu],t,s.t0-3,.1,C.amber,{hide:true});route([P5.vnu,P5.riga],t,s.t0+1.2,2.2,C.red,{dash:[14,10]});site(P5.vnu,'MOSCOW','',t,s.t0-1,{col:C.red,dx:150,dy:-90});chip('~1 HOUR · THEN BACK WEST',0,330,t,s.t0+.3,C.amber);});
-F('No briefing followed.','p6b','Kremlin exterior');
-F('Look closely at which plane this','p1c','757 taxiing');
+B('No briefing followed.','env2',0,(t,l,s)=>{dim(.08);});
+B('Look closely at which plane this','c32w',0,(t,l,s)=>{dim(.08);});
 S('According to Russian outlets RBC and',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_maduro',null,null,'','',t,s,C.amber,{src:'CBNC · CITING AVIATION TRACKERS'}));
-F('Special forces captured them in January.','p5','FBI / DOJ official');
-F('The timing stands out for two','p6c','Putin with US envoys');
-F('And Ukrainian intelligence chief Kirilo Budinov','p7','POW exchange / Budanov');
-F('So that\'s the first answer.','p2c','Jet on apron');
-F('If you haven\'t subscribed yet, hit','p4','Riga / NATO jets',(t,l,s)=>chip('SUBSCRIBE FOR THE UPDATE',0,330,t,s.t0+.3,C.red));
+B('Special forces captured them in January.','fbi2',0,(t,l,s)=>{dim(.08);});
+B('The timing stands out for two','env3',0,(t,l,s)=>{dim(.08);});
+S('And Ukrainian intelligence chief Kirilo Budinov',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_budanov','ph_budanov','flag_ua','KYRYLO BUDANOV','HEAD OF ZELENSKY\'S OFFICE',t,s,C.cyan,{src:'THE KYIV INDEPENDENT'}));
+B('So that\'s the first answer.','stair',0,(t,l,s)=>{dim(.08);});
+B('Justice Department jet made an unannounced','c32f',0,(t,l,s)=>{dim(.08);});
+B('And silence from both capitals','env1',4,(t,l,s)=>{dim(.08);});
+B('If you haven\'t subscribed yet, hit','riga1',0,(t,l,s)=>{dim(.08);chip('SUBSCRIBE FOR THE UPDATE',0,330,t,s.t0+.3,C.red);});
 // ---------------- PART 2: BND ----------------
-F('While Washington keeps a mystery channel','g1b','BND HQ Berlin',(t,l,s)=>tag('2 · GERMANY\'S SPY AGENCY',t,s.t0,C.amber));
+B('While Washington keeps a mystery channel','c32f',6,(t,l,s)=>{dim(.08);tag('2 · GERMANY\'S SPY AGENCY',t,s.t0,C.amber);},{sx:[[0,'whoosh_long',-20]]});
+B('Europe\'s biggest power is moving','bt4',0,(t,l,s)=>{dim(.08);});
+B('For most of this war, Germany','bt5',0,(t,l,s)=>{dim(.08);});
 S('German agencies could only track Russian',[34,50,4.7,4.9],(t,l,s)=>{hl('804',t,s.t0,C.cyan,'',{fa:.35});hl('643',t,s.t0+.6,C.red,'',{fa:.25});hl('276',t,s.t0-1,C.amber,'',{fa:.5});chip('OLD LIMIT: OCCUPIED UKRAINE ONLY',0,330,t,s.t0+1.2,C.amber);},{sx:[[0,'whoosh_long',-20]]});
 S('According to an investigation published Monday',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_bnd',null,null,'','',t,s,C.cyan,{src:'MEDUZA · CITING WDR / TAGESSCHAU'}));
 S('Under a new law taking effect',[30,52,4.4,4.6],(t,l,s)=>{hl('276',t,s.t0-1,C.amber,'',{fa:.5});hl('643',t,s.t0-1,C.red,'',{fa:.22});hl('804',t,s.t0-1,C.cyan,'',{fa:.3});
- [[44,54.5],[39.5,56.5],[46,51.5]].forEach((p,i)=>{bline([P5.ber,p],t,s.t0+.8+i*.35,C.amber,{w:4,dur:1.2,dash:[10,8]});ping(p,t,s.t0+2+i*.35,C.red);});chip('FROM 1 JAN 2027: TARGETS INSIDE RUSSIA',0,330,t,s.t0+2.2,C.red);});
-F('WDR reports the BND has already','g5','Analysts at screens / satellite imagery');
-F('It goes beyond sharing data','g4b','Bundeswehr CIR operators');
-F('The report says the agency is','g6b','Ukrainian drone unit');
-F('It is intelligence and technical assistance,','g2','Bundestag');
+ [[44,54.5],[39.5,56.5],[46,51.5]].forEach((p,i)=>{bline([P5.ber,p],t,s.t0+.8+i*.35,C.amber,{w:4,dur:1.2,dash:[10,8]});ping(p,t,s.t0+2+i*.35,C.red);});chip('FROM 1 JAN 2027: TARGETS INSIDE RUSSIA',0,330,t,s.t0+2.2,C.red);const sp=IMG['flagw_sat2'];if(sp){const u=A(t,s.t0+.2,.5),w=340,h=w*sp.height/sp.width;ctx.save();ctx.globalAlpha=u;ctx.translate(W*.62-60*(1-eo(A(t,s.t0,3))),H*.17);ctx.drawImage(sp,-w/2,-h/2,w,h);ctx.restore();}});
+B('WDR reports the BND has already','esa2',0,(t,l,s)=>{dim(.08);});
+B('It goes beyond sharing data','cyb1',0,(t,l,s)=>{dim(.08);});
+B('The report says the agency is','cyb2',0,(t,l,s)=>{dim(.08);});
+B('It is intelligence and technical assistance,','bt2',5,(t,l,s)=>{dim(.08);});
 S('Still, BND chief Martin Yeager has',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_jager','ph_jager','flag_de','MARTIN JÄGER','PRESIDENT, BND',t,s,C.amber,{src:'KYIV POST'}));
-F('Why now?','g7b','Air defence at night');
-S('Overnight from Sunday into Monday, Russia',[34,48.8,5.4,5.6],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.3});drones([40.5,48.5],P5.khar,t,s.t0+.2,6,{dur:2.6,intercept:true,stop:.85});drones([38.5,46.2],P5.kryv,t,s.t0+.6,5,{dur:2.8,intercept:true,stop:.85});
+S('Why now?',[34,48.8,5.2,5.4],(t,l,s)=>{hl('804',t,s.t0,C.cyan,'',{fa:.3});});
+S('Overnight from Sunday into Monday, Russia',[34,48.8,5.4,5.6],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.3});dronesJ([40.5,48.5],P5.khar,t,s.t0+.2,6,{dur:2.6,intercept:true,stop:.85});dronesJ([38.5,46.2],P5.kryv,t,s.t0+.6,5,{dur:2.8,intercept:true,stop:.85});
  vstack([['114 DRONES',C.red,0,s.t0+.6],['78 JET-POWERED',C.amber,0,s.t0+3.6]],t,H-250,80);},{sx:[[0,'whoosh_long',-20]]});
 S('Air defenses downed 88, including',[34,48.8,5.4,5.5],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.3});counter(88,W/2,H/2+20,t,s.t0+.2,s.t0+1.6,{size:150,color:C.cyan});txt('OF 114 SHOT DOWN',W/2,H/2+100,{size:40,align:'center',ls:4,a:A(t,s.t0+1,.3)});});
 S('But strikes still hit 19 locations.',[35,48.9,6.0,6.2],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.25});[[P5.khar,'KHARKIV'],[P5.izium,'IZIUM'],[P5.kryv,'KRYVYI RIH']].forEach(([p,n],i)=>site(p,n,'',t,s.t0+.3+i*.5,{col:C.red,dx:i==1?160:-200,dy:i==2?90:-90}));chip('19 LOCATIONS HIT',0,330,t,s.t0+1.6,C.red);});
-F('Over 24 hours, Russian attacks killed','g8','Aftermath (SES)');
-F('Meanwhile, Ukraine\'s own deep strike','g9','Ruta / missile-drone launch');
-F('Pairing longer-range Ukrainian weapons with','g6c','Drone launch');
-F('So that\'s the second answer.','g4c','Bundeswehr');
-F('Starting January 1st, Germany\'s spy','g1c','BND HQ');
+S('Over 24 hours, Russian attacks killed',[36.6,49.4,7.0,7.3],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.25});site(P5.izium,'IZIUM','Kharkiv region',t,s.t0+.3,{col:C.red,dx:200,dy:-110});ping(P5.izium,t,s.t0+.6,C.red);vstack([['7 CIVILIANS KILLED',C.red,0,s.t0+.8],['47 INJURED',C.amber,0,s.t0+1.8]],t,H-250,80);});
+S('Meanwhile, Ukraine\'s own deep strike',[36,51,4.6,4.8],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.35});hl('643',t,s.t0-1,C.red,'',{fa:.2});[[[33.5,50.8],[40.5,54.8]],[[35,49.6],[42.5,52.2]],[[36.5,48.3],[44.5,50.6]]].forEach(([a,b],i)=>bline([a,b],t,s.t0+.4+i*.3,C.cyan,{w:5,dur:1.4,dash:[12,9]}));chip('UPGRADED RUTA MISSILES · EXPECTED BY YEAR-END',0,330,t,s.t0+1.6,C.cyan);});
+B('Pairing longer-range Ukrainian weapons with','cyb3',0,(t,l,s)=>{dim(.08);});
+B('So that\'s the second answer.','bt1',6,(t,l,s)=>{dim(.08);});
+B('Starting January 1st, Germany\'s spy','esa3',0,(t,l,s)=>{dim(.08);});
+S('hunting military targets inside Russia',[30,52,4.4,4.6],(t,l,s)=>{hl('276',t,s.t0-1,C.amber,'',{fa:.5});hl('643',t,s.t0-1,C.red,'',{fa:.22});hl('804',t,s.t0-1,C.cyan,'',{fa:.3});[[44,54.5],[39.5,56.5],[46,51.5]].forEach((p,i)=>{bline([P5.ber,p],t,s.t0+.3+i*.3,C.amber,{w:4,dur:1.1,dash:[10,8]});ping(p,t,s.t0+1.3+i*.3,C.red);});});
 // ---------------- PART 3: LONDON ----------------
-F('If Germany\'s move shows Europe bracing','l2','Westminster',(t,l,s)=>tag('3 · LONDON',t,s.t0,C.amber));
-S('Visiting Britain for a parliamentary summit',[16,51,4.2,4.4],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.4});hl('826',t,s.t0+.6,C.cyan,'',{fa:.5});route([P5.kyiv,P5.lnd],t,s.t0+.3,2.2,C.cyan,{back:false});site(P5.lnd,'LONDON','Crimea summit · Downing Street',t,s.t0+2.2,{col:C.cyan,dx:120,dy:-150});},{sx:[[0,'whoosh_long',-20]]});
+B('If Germany\'s move shows Europe bracing','west1',0,(t,l,s)=>{dim(.08);tag('3 · LONDON',t,s.t0,C.amber);},{sx:[[0,'whoosh_long',-20]]});
+S('Visiting Britain for a parliamentary summit',[16,51,4.2,4.4],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.4});hl('826',t,s.t0+.6,C.cyan,'',{fa:.5});bline(gc(P5.kyiv,P5.lnd),t,s.t0+.3,C.cyan,{w:6,dur:2.2});site(P5.lnd,'LONDON','Crimea summit · Downing Street',t,s.t0+2.2,{col:C.cyan,dx:120,dy:-150});const sb=IMG['flagw_sub'];if(sb&&t>s.t0+3.2){const [x,y]=pr([-9.5,56.5]),w=230,h=w*sb.height/sb.width;ctx.save();ctx.globalAlpha=A(t,s.t0+3.2,.4);ctx.drawImage(sb,x-w/2,y-h/2,w,h);ctx.restore();chip('NUCLEAR UMBRELLA?',0,330,t,s.t0+3.4,C.amber);}},{sx:[[0,'whoosh_long',-20]]});
 S('Nobody in Ukraine now trusts in',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_umbrella','ph_zelensky','flag_ua','VOLODYMYR ZELENSKY','PRESIDENT OF UKRAINE',t,s,C.cyan,{src:'HROMADSKE · CITING THE TELEGRAPH'}));
-F('Without concrete deterrence, he warned,','l3b','Royal Navy submarine');
-F('Why is Zelensky leaning so hard','l1b','Zelensky in London');
+B('Without concrete deterrence, he warned,','tri1',0,(t,l,s)=>{dim(.08);chip('UK TRIDENT TEST LAUNCH · 2012 ARCHIVE',0,330,t,s.t0+.3,C.amber);});
+B('Why is Zelensky leaning so hard','crim2',0,(t,l,s)=>{dim(.08);});
 S('Zelensky confirmed Ukraine still hasn\'t been',[-40,40,2.4,2.55,-80,27],(t,l,s)=>{site(P5.mia,'G20 · MIAMI','14–15 Dec',t,s.t0+1.6,{col:C.amber,dx:180,dy:-100});},{zin:0});
 S('While Vladimir Putin was invited, even',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_boss','ph_zelensky','flag_ua','VOLODYMYR ZELENSKY','NEWSMAX INTERVIEW',t,s,C.amber,{src:'KYIV POST'}));
-F('That friction isn\'t just between','l6','EU leaders meeting');
+B('That friction isn\'t just between','epc2',0,(t,l,s)=>{dim(.08);});
 S('According to Politico, European governments drafted',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_snapback',null,null,'','',t,s,C.cyan,{src:'KYIV INDEPENDENT · CITING POLITICO'}));
-F('Meanwhile, EU foreign policy chief','l5','Kallas (EU AV service)');
+B('Meanwhile, EU foreign policy chief','kal1',0,(t,l,s)=>{dim(.08);});
+B('sharpened the split on the British','epc1',0,(t,l,s)=>{dim(.08);});
+B('Reacting to an interview where','env4',0,(t,l,s)=>{dim(.08);});
 S('Kallis pointed back to Georgia in',[31.5,49,5.6,5.8],(t,l,s)=>stmt('img_ss_kallas','ph_kallas','flag_eu','KAJA KALLAS','EU FOREIGN POLICY CHIEF',t,s,C.cyan,{src:'REUTERS VIA KFGO'}));
-F('So that\'s the third answer.','l1c','Zelensky London');
+B('So that\'s the third answer.','west2',0,(t,l,s)=>{dim(.08);});
+B('Left off the Miami G20 list','crim1',9,(t,l,s)=>{dim(.08);});
 // ---------------- CLOSE + NEXT ----------------
-F('So let\'s close the loops.','e1','Kremlin exterior',(t,l,s)=>{},{sx:[[0,'whoosh_long',-20]]});
+B('So let\'s close the loops.','c32b',0,(t,l,s)=>{dim(.1);},{sx:[[0,'whoosh_long',-20]]});
 S('Flight trackers caught a high-profile US',[-20,52,2.6,2.75,25,55],(t,l,s)=>{route(RT,t,s.t0+.1,3.0);},{zin:0});
-F('According to WDR, Germany\'s new law','e1b','Bundeswehr exercise');
-F('And Zelensky is pushing for Britain\'s','e1c','Royal Navy');
-F('So what happens next?','e1d','C-17 / C-32 flight (DVIDS)');
+B('According to WDR, Germany\'s new law','bt5',6,(t,l,s)=>{dim(.08);});
+B('lets the BND share target','esa4',0,(t,l,s)=>{dim(.08);});
+B('And Zelensky is pushing for Britain\'s','sub3',0,(t,l,s)=>{dim(.08);});
+B('because Kiev no longer trusts paper','crim3',0,(t,l,s)=>{dim(.08);});
+B('especially with Europe and Washington','epc2',3,(t,l,s)=>{dim(.08);});
+B('So what happens next?','riga2',0,(t,l,s)=>{dim(.08);});
 S('Washington probes Moscow through quiet back',[10,50,2.9,3.05],(t,l,s)=>{hl('840',t,s.t0-1,C.cyan,'',{fa:.3});hl('643',t,s.t0-1,C.red,'',{fa:.22});hl('276',t,s.t0+1.4,C.amber,'',{fa:.5});hl('826',t,s.t0+1.6,C.amber,'',{fa:.5});hl('804',t,s.t0+1.8,C.cyan,'',{fa:.4});
  route([P5.wdc,P5.vnu],t,s.t0+.2,2,C.white,{dash:[12,10],hide:true});bline([P5.ber,P5.kyiv],t,s.t0+2,C.amber,{w:6,dur:1});bline([P5.lnd,P5.kyiv],t,s.t0+2.3,C.amber,{w:6,dur:1});chip('TWO TRACKS',0,330,t,s.t0+2.8,C.amber);});
-F('Possible, that one-hour Justice Department','p1d','757 on tarmac');
-F('The wild card, Moscow reacts aggressively','e1e','Bundeswehr / cyber');
-F('Three signals to watch.','e1f','Air defence dusk');
-F('One, official word on tail number','p1e','757',(t,l,s)=>tag('1 · WHO WAS ON N874TW',t,s.t0,C.amber));
-F('Two, Moscow\'s response to WDR\'s','g1d','BND HQ',(t,l,s)=>tag('2 · MOSCOW vs BERLIN',t,s.t0,C.amber));
-F('Three, Downing Street\'s reaction to','l2b','Downing Street',(t,l,s)=>tag('3 · LONDON\'S ANSWER',t,s.t0,C.amber));
-F('A mystery U.S.','p1f','757 night');
-F('Germany rewriting its spy rules','g6d','Drone launch');
-F('Zelensky asking Britain for nuclear cover.','l3c','Submarine');
-F('And Europe clashing with Washington','l6b','EU');
-F('Everyone is talking about a peace','e1g','Kremlin dusk');
+B('Possible, that one-hour Justice Department','tarm',0,(t,l,s)=>{dim(.08);});
+B('The wild card, Moscow reacts aggressively','env5',0,(t,l,s)=>{dim(.08);});
+B('using cyber strikes, covert sabotage','cyb1',3,(t,l,s)=>{dim(.08);});
+B('to test whether Berlin flinches','bt6',0,(t,l,s)=>{dim(.08);});
+B('Three signals to watch.','c17a',0,(t,l,s)=>{dim(.08);});
+B('One, official word on tail number','fbi4',0,(t,l,s)=>{dim(.1);tag('1 · WHO WAS ON N874TW',t,s.t0,C.amber);});
+B('Two, Moscow\'s response to WDR\'s','env6',0,(t,l,s)=>{dim(.1);tag('2 · MOSCOW vs BERLIN',t,s.t0,C.amber);});
+B('Three, Downing Street\'s reaction to','sub2',0,(t,l,s)=>{dim(.1);tag('3 · LONDON\'S ANSWER',t,s.t0,C.amber);});
+B('Whether London treats it as wartime','west1',3,(t,l,s)=>{dim(.08);});
+B('A mystery U.S.','night2',0,(t,l,s)=>{dim(.08);});
+B('Germany rewriting its spy rules','bt3',8,(t,l,s)=>{dim(.08);});
+B('Zelensky asking Britain for nuclear cover.','tri2',0,(t,l,s)=>{dim(.08);});
+B('And Europe clashing with Washington','epc1',0,(t,l,s)=>{dim(.08);});
+B('Everyone is talking about a peace','rn2',0,(t,l,s)=>{dim(.08);});
 S('This story is moving fast.',[30,52,4.2,4.3],(t,l,s)=>{endcard(t,s.t0+.2);},{endcard:true});

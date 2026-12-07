@@ -1,20 +1,18 @@
 import json,re,pytesseract
 from PIL import Image
 Image.MAX_IMAGE_PIXELS=None
-SS='/home/claude/northbound-video-export/foot/nb17/raw/a/cards/'
-OUT='/home/claude/northbound-video-export/v35/assets/'
+SS='/home/claude/northbound-video-export/foot/nb18/raw/z_1BHynOF_vlNwz79jyj1fYvzeUYjcIowx4/cards/'
+OUT='/home/claude/northbound-video-export/v36/assets/'
 # key: ([(file, box), ...stacked], [phrases])
 C={
-'img_ss_mi6':([('ss_mi6',(40,2995,980,3075))],['more than 1.6 million, including more than','600,000 killed, with about 50,000 killed or wounded']),
-'img_ss_ratcliffe':([('ss_ratcliffe',(30,1722,990,1752)),('ss_ratcliffe',(30,1993,990,2024))],['this is the winter that the Ukrainians','Putin was getting rosier assessments']),
-'img_ss_isw':([('ss_isw',(80,1393,960,1445))],['for publishing artificial intelligence (AI)-altered footage']),
-'img_ss_sobyanin':([('ss_sobyanin',(140,165,990,335))],['сбили 91 украинский беспилотник'],'rus'),
-'img_ss_redkino':([('ss_redkino',(245,1966,790,2036))],['specialized fuel known as Decilin-M,','Kh-55 and Kh-101 cruise missiles.']),
-'img_ss_split':([('ss_split',(130,468,970,537))],['Germany and Italy blocked consensus']),
-'img_ss_base':([('ss_base',(40,2138,990,2190))],['could cost at least $8.6 billion']),
-'img_ss_lithuania':([('ss_lithuania',(410,1778,970,1860))],['Lithuania has suspended the deployment of additional troops']),
-'img_ss_tree':([('ss_tree',(410,1806,970,1915))],['people gathered around the local Christmas tree,','At least five people have been injured, including two children.']),
-'img_ss_iaea':([('ss_iaea',(40,672,990,810))],['ninth localized ceasefire','330-kV Ferosplavna-l line,']),
+'img_ss_maduro':([('ss_maduro',(95,1770,800,1945))],['identify it as the aircraft that','carried Nicolas Maduro from']),
+'img_ss_budanov':([('ss_budanov',(415,1515,1232,1612))],['prisoner exchange involving more than 1,000 people']),
+'img_ss_bnd':([('ss_bnd',(300,688,960,792))],['coordinates of targets inside Russia']),
+'img_ss_jager':([('ss_jager',(50,3022,1010,3108))],['If we have these powers, then we will use them','And our adversaries will feel it']),
+'img_ss_umbrella':([('ss_umbrella',(8,890,835,977))],['Nobody in Ukraine now trusts in something like just paper']),
+'img_ss_boss':([('ss_boss',(60,1888,885,1992))],['Who is the boss here']),
+'img_ss_snapback':([('ss_snapback',(418,1640,1222,1700))],['snapback mechanism that would allow it to immediately','reinstate sanctions']),
+'img_ss_kallas':([('ss_kallas',(350,958,1142,1000)),('ss_kallas',(350,1188,1142,1226))],['has taken in all of Russias narratives','Clearly he has taken in all the Russian narratives']),
 }
 N=lambda s:re.sub(r'[^a-z0-9%а-яё]','',s.lower().replace('’',"'").replace("'",''))
 HL={}
@@ -43,4 +41,4 @@ for k,v in C.items():
     for ln in lines.values():
       boxes.append([min(w[1] for w in ln)-6,min(w[2] for w in ln)-7,max(w[1]+w[3] for w in ln)+6,max(w[2]+w[4] for w in ln)+7])
   HL[k]=boxes;print(k,im.size,len(boxes))
-json.dump(HL,open('/home/claude/northbound-video-export/v35/tools/hl_ss.json','w'))
+json.dump(HL,open('/home/claude/northbound-video-export/v36/tools/hl_ss.json','w'))
