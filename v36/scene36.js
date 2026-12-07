@@ -325,10 +325,10 @@ function route(stops,t,t0,dur,col=C.amber,o={}){let pts=[];for(let i=1;i<stops.l
  const P=pts.map(pr);let L=0;const sg=[];for(let i=1;i<P.length;i++){const d=Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]);sg.push(d);L+=d;}
  let rem=L*k,x=P[0][0],y=P[0][1],ang=0;for(let i=1;i<P.length;i++){if(rem<=sg[i-1]){const f=rem/sg[i-1];x=P[i-1][0]+(P[i][0]-P[i-1][0])*f;y=P[i-1][1]+(P[i][1]-P[i-1][1])*f;ang=Math.atan2(P[i][1]-P[i-1][1],P[i][0]-P[i-1][0]);break;}rem-=sg[i-1];x=P[i][0];y=P[i][1];ang=Math.atan2(P[i][1]-P[i-1][1],P[i][0]-P[i-1][0]);}
  if(o.back)ang+=Math.PI;
- ctx.save();ctx.translate(x,y);ctx.rotate(ang);ctx.fillStyle='#fff';ctx.shadowColor='rgba(0,0,0,.9)';ctx.shadowBlur=12;const s=o.size||26;
- ctx.beginPath();ctx.moveTo(s,0);ctx.lineTo(-s*.6,-s*.18);ctx.lineTo(-s*.75,0);ctx.lineTo(-s*.6,s*.18);ctx.closePath();ctx.fill();
- ctx.beginPath();ctx.moveTo(s*.15,0);ctx.lineTo(-s*.25,-s*.8);ctx.lineTo(-s*.4,-s*.8);ctx.lineTo(-s*.2,0);ctx.lineTo(-s*.4,s*.8);ctx.lineTo(-s*.25,s*.8);ctx.closePath();ctx.fill();
- ctx.beginPath();ctx.moveTo(-s*.55,0);ctx.lineTo(-s*.8,-s*.35);ctx.lineTo(-s*.9,-s*.35);ctx.lineTo(-s*.8,0);ctx.lineTo(-s*.9,s*.35);ctx.lineTo(-s*.8,s*.35);ctx.closePath();ctx.fill();ctx.restore();}
+ const im=IMG['flagw_757'];const w=o.size||230,h=w*(im?im.height/im.width:.31);ctx.save();ctx.translate(x,y);
+ let ra=ang,fl=false;if(Math.cos(ang)<0){fl=true;ra=Math.atan2(Math.sin(ang-Math.PI),Math.cos(ang-Math.PI));}ctx.rotate(ra*.6);if(fl)ctx.scale(-1,1);
+ ctx.shadowColor='rgba(0,0,0,.75)';ctx.shadowBlur=18;ctx.shadowOffsetY=8;
+ if(im)ctx.drawImage(im,-w/2,-h/2,w,h);ctx.restore();}
 const RT=[P5.ric,P5.lon,P5.riga,P5.vnu];
 // ---------------- HOOK ----------------
 F('A US government Boeing 757','p1','US government Boeing 757 (C-32) takeoff');

@@ -156,7 +156,7 @@ window.ready=(async()=>{
   await Promise.all(list.map(k=>new Promise(res=>{const im=new Image();im.onload=()=>{TILE[k]=im;res();};im.onerror=()=>res();im.src=`tiles_b/${k}.jpg`;})));
   const bl=await fetch('bm.json').then(r=>r.json()).catch(()=>[]);
   await Promise.all(bl.map(k=>new Promise(res=>{const im=new Image();im.onload=()=>{BMT[k]=im;res();};im.onerror=()=>res();im.src=`bm/${k}.png`;})));
-  const al=['img_ss_maduro','img_ss_bnd','img_ss_jager','img_ss_umbrella','img_ss_boss','img_ss_snapback','img_ss_kallas','ph_jager','ph_zelensky','ph_kallas','flag_ua','flag_ru','flag_us','flag_gb','flag_pl','flag_de','flag_it','flag_lt','flag_eu','flag_nato','flag_nb','flagx_logo','flagw_bm','flagw_khside','flagw_shahed'];
+  const al=['img_ss_maduro','img_ss_bnd','img_ss_jager','img_ss_umbrella','img_ss_boss','img_ss_snapback','img_ss_kallas','ph_jager','ph_zelensky','ph_kallas','flag_ua','flag_ru','flag_us','flag_gb','flag_pl','flag_de','flag_it','flag_lt','flag_eu','flag_nato','flag_nb','flagx_logo','flagw_bm','flagw_khside','flagw_shahed','flagw_757'];
   await Promise.all(al.map(k=>new Promise(res=>{const im=new Image();im.onload=()=>{IMG[k]=im;res();};im.onerror=()=>res();im.src=`assets/${k}.${k.startsWith('flag')?'png':'jpg'}`;})));
   return Object.keys(TILE).length;})();
 </script>
