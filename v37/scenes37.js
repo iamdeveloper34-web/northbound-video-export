@@ -1,0 +1,95 @@
+// ======================= NB19: 50,000 North Korean troops · Germany revives Army Air Defence · UK Storm Shadow =======================
+const P6={pyo:[125.75,39.02],vla:[131.9,43.1],kur:[36.19,51.73],mos:[37.62,55.75],lun:[10.41,53.25],ber:[13.40,52.52],lon:[-0.13,51.50],kyiv:[30.52,50.45],par:[2.35,48.86],con:[28.65,44.17],teh:[51.39,35.69],rze:[22.0,50.04],vil:[25.28,54.69],bel:[27.56,53.9]};
+const NK=[P6.pyo,P6.vla,P6.mos,P6.kur];
+function troopArrow(a,b,t,t0,col,o={}){bline(gc(a,b,40),t,t0,col,{w:o.w||7,dur:o.dur||1.6,dash:o.dash});}
+// recap tag helper for close
+// ---------------- HOOK ----------------
+F('Volodymyr Zelenskyi just issued one','k1','Zelensky speaking, Dec 2026 (president.gov.ua)');
+S('claiming Russia plans to bring in',[95,50,2.9,3.1],(t,l,s)=>{hl('408',t,s.t0-1,C.red,'',{fa:.55});hl('643',t,s.t0-1,C.red,'',{fa:.18});hl('804',t,s.t0-1,C.cyan,'',{fa:.3});troopArrow(P6.pyo,P6.kur,t,s.t0+.3,C.red,{dur:2.2});site(P6.pyo,'NORTH KOREA','',t,s.t0+.2,{col:C.red,dx:-320,dy:90});chip('50,000 MORE TROOPS?',0,330,t,s.t0+1.6,C.red);},{zin:0,sx:[[0,'whoosh_long',-20]],track:{stops:[P6.pyo,P6.kur],d0:.3,dur:2.2,z0:4.3,z1:3.5,out:.5,push:.1}});
+F('And when he asked who those','k6','NATO / Polish jets scrambling');
+F('Hours earlier, in northern Germany,','d1','Lüneburg ceremony 7 Dec (Bundeswehr)');
+F('years after Germany abolished its','d1b','Lüneburg parade / vehicles');
+F('With its top general warning that','d5','Drones in the air / counter-drone training');
+F('And in London, British Prime Minister','u1','Burnham–Zelensky meeting 7 Dec');
+F('and announced a fresh package of','u2','RAF Typhoon with Storm Shadow');
+F('set to begin arriving in Ukraine','u3','Ukrainian Su-24 with Storm Shadow (archive)');
+F('By the end of this video,','k8','Ukrainian Air Force F-16');
+F('and the key intelligence twist from','k4','HUR official');
+F('You\'ll know why Germany revived a','d2','Ozelot / Stinger');
+F('and the exact counter-drone weapons Berlin','d3','Skyranger 30 firing');
+F('And you\'ll know why Britain\'s January','u2b','Storm Shadow / RAF');
+F('goes deeper than a single arms','u6','Ukrainian missile production');
+F('These Ukrainian claims remain unconfirmed by','k5','Kremlin exterior');
+F('while the German and British moves','e1','Action B-roll');
+// ---------------- PART 1 — NORTH KOREA ----------------
+F('Let\'s start with the North Korea','k2','Putin–Kim archive (kremlin.ru)',(t,l,s)=>tag('1 · NORTH KOREA',t,s.t0,C.amber));
+F('In excerpts from a meeting with','k1b','Zelensky meeting journalists');
+S('claimed Russia previously trained 10,000 North',[100,48,2.9,3.05],(t,l,s)=>{hl('408',t,s.t0-1,C.red,'',{fa:.55});hl('643',t,s.t0-1,C.red,'',{fa:.18});troopArrow(P6.pyo,P6.kur,t,s.t0+.2,C.red,{dur:1.8});chip('10,000 TRAINED IN RUSSIA',0,330,t,s.t0+.5,C.red);if(t>s.t0+3.2)troopArrow(P6.kur,P6.pyo,t,s.t0+3.2,C.cyan,{dur:1.8,dash:[14,10]});if(t>s.t0+3.4)chip('… NOW BACK HOME',0,250,t,s.t0+3.4,C.cyan);});
+S('Then he dropped the headline number.',[30,50,4,4],(t,l,s)=>stmt('img_ss_nk50k','ph_zelensky','flag_ua','VOLODYMYR ZELENSKY','PRESIDENT OF UKRAINE',t,s,C.cyan,{src:'LB.UA · 8 DEC 2026'}));
+F('Here is the context you need','k5b','Kremlin');
+F('Neither Russia nor North Korea has','k2b','Putin–Kim archive');
+S('Even more interesting, on November 26,',[30,50,4,4],(t,l,s)=>stmt('img_ss_hur',null,null,'','',t,s,C.amber,{src:'KYIV INDEPENDENT · 26 NOV 2026'}));
+F('So Zelenskyi\'s warning may reflect Moscow\'s','k3','North Korean troops in Russia (archive)');
+F('Still, his message targeted NATO capitals','k6b','NATO jets / air defence');
+S('There are no red lines anymore,',[30,50,4,4],(t,l,s)=>stmt('img_ss_redlines','ph_zelensky','flag_ua','VOLODYMYR ZELENSKY','PRESIDENT OF UKRAINE',t,s,C.cyan,{src:'UNN · 8 DEC 2026'}));
+S('Romania, Poland, Germany, Denmark, and Belgium.',[18,52,4.6,4.75],(t,l,s)=>{['642','616','276','208','056'].forEach((c,i)=>hl(c,t,s.t0+i*.35,C.amber,'',{fa:.55}));hl('643',t,s.t0-1,C.red,'',{fa:.2});hl('112',t,s.t0-1,C.red,'',{fa:.15});
+ [[P6.bel,[21,52.2]],[[31,47.5],[26.5,45.4]],[P6.bel,[12,54.5]],[P6.bel,[11,55.6]],[P6.bel,[4.6,50.9]]].forEach(([a,b],i)=>strike(a,b,t,s.t0+.3+i*.35,2.4,{png:'geran3',L:60,bend:.1,col:C.red,noHit:true}));
+ chip('DRONE INCURSIONS',0,330,t,s.t0+1.2,C.amber);},{sx:[[0,'whoosh_long',-20]]});
+S('Plus strikes on ships near Romania,',[40,44,3.9,4.05],(t,l,s)=>{hl('642',t,s.t0-1,C.amber,'',{fa:.5});hl('364',t,s.t0+.8,C.amber,'',{fa:.45});hl('643',t,s.t0-1,C.red,'',{fa:.2});
+ site(P6.con,'ROMANIA · SHIPS HIT','',t,s.t0+.2,{col:C.red,dx:-280,dy:120});ping(P6.con,t,s.t0+.4,C.red);troopArrow(P6.mos,P6.teh,t,s.t0+1.2,C.red,{dur:1.6,w:6});site(P6.teh,'IRAN','Russian weapons',t,s.t0+2.4,{col:C.amber,dx:140,dy:60});chip('+ CYBERATTACKS ACROSS EUROPE',0,330,t,s.t0+3.4,C.red);});
+F('Meanwhile, Ukraine\'s skies remain strained.','k8b','F-16 takeoff');
+F('said Kiev\'s older F-16s intercept roughly','k8c','F-16 in flight');
+S('with one unit downing over 600',[30,50,4,4],(t,l,s)=>stmt('img_ss_f16',null,null,'','',t,s,C.cyan,{src:'MILITARNYI · 29 SEP 2026'}));
+F('Yet, Kiev still lacks enough jets','k8d','F-16 / air defence at night');
+F('So that\'s the first answer.','k3b','North Korean troops archive');
+F('If you haven\'t subscribed yet, hit','e1b','Action B-roll',(t,l,s)=>chip('SUBSCRIBE FOR THE UPDATE',0,330,t,s.t0+.3,C.red));
+// ---------------- PART 2 — GERMANY ----------------
+F('While Zelenskyi warns Europe that red','d1c','Bundeswehr ceremony',(t,l,s)=>tag('2 · GERMANY\'S AIR SHIELD',t,s.t0,C.amber));
+S('Back in 2012, during a quieter',[10.4,51.2,5.6,5.8],(t,l,s)=>{hl('276',t,s.t0-1,C.amber,'',{fa:.5});chip('2012: ARMY AIR DEFENCE DISBANDED',0,330,t,s.t0+.4,C.red);},{sx:[[0,'whoosh_long',-20]]});
+F('assuming ground troops wouldn\'t need dedicated','d5b','Bundeswehr archive');
+S('This week, at the Theodore-Kirner barracks',[10.41,53.25,7.0,7.6],(t,l,s)=>{hl('276',t,s.t0-1,C.amber,'',{fa:.1});site(P6.lun,'LÜNEBURG','Theodor-Körner barracks · 7 Dec',t,s.t0+.3,{col:C.amber,dx:160,dy:-110});ping(P6.lun,t,s.t0+.5,C.amber);chip('2026: BRANCH REVIVED',0,330,t,s.t0+1.4,C.cyan);});
+F('Berlin officially reversed that decision.','d1d','Ceremony / flags');
+F('With Defense Minister Boris Pistorius and','d1e','Pistorius & Breuer at ceremony');
+F('counter-drone battery.','d5c','Counter-drone battery');
+F('Pistorius stated bluntly that the security','d1f','Pistorius speaking');
+S('General Breuer explained the urgency.',[30,50,4,4],(t,l,s)=>stmt('img_ss_breuer','ph_breuer','flag_de','GEN. CARSTEN BREUER','CHIEF OF DEFENCE, GERMANY',t,s,C.amber,{src:'SOLDAT & TECHNIK · 8 DEC 2026'}));
+F('To restart immediately, the German army','d2b','Ozelot driving');
+F('a tracked carrier armed with Stinger','d2c','Stinger launch');
+F('That is only the first layer.','d3b','Skyranger 30');
+F('anti-aircraft gun tank and mobile IRIS-T','d4','IRIS-T launch');
+F('with Rheinmetall unveiling a tracked IRIS-T','d4b','IRIS-T vehicle');
+F('Longer term, Berlin aims to build','d5d','Bundeswehr armour');
+F('So that\'s the second answer.','d3c','Skyranger firing');
+F('Germany is rebuilding it from the','d2d','Ozelot');
+// ---------------- PART 3 — BRITAIN ----------------
+F('And if Germany is building a','u2c','RAF Typhoon',(t,l,s)=>tag('3 · BRITAIN\'S STORM SHADOW',t,s.t0,C.amber));
+F('During Zelensky\'s visit to London for','u1b','Burnham–Zelensky');
+S('British Prime Minister Andy Burnham announced a',[30,50,4,4],(t,l,s)=>stmt('img_ss_storm','ph_burnham','flag_gb','ANDY BURNHAM','PRIME MINISTER, UK',t,s,C.cyan,{src:'RTÉ · 7 DEC 2026'}));
+F('Air-launched storm shadow missiles hit high-value','u3b','Su-24 / Storm Shadow');
+S('Britain first sent them in 2023,',[16,51,4.2,4.4],(t,l,s)=>{hl('826',t,s.t0-1,C.cyan,'',{fa:.5});hl('804',t,s.t0-1,C.cyan,'',{fa:.35});bline(gc(P6.lon,P6.kyiv,40),t,s.t0+.2,C.cyan,{w:6,dur:1.4,dash:[14,10]});
+ vstack([['2023 · FIRST DELIVERY',C.cyan,0,s.t0+.6],['NOV 2025 · NEW BATCH',C.cyan,0,s.t0+1.8],['JAN 2027 · NEXT PACKAGE',C.amber,0,s.t0+3.0]],t,H-300,70);},{sx:[[0,'whoosh_long',-20]]});
+S('and has committed roughly £35 billion,',[30,50,4,4],(t,l,s)=>stmt('img_ss_ukdata',null,null,'','',t,s,C.cyan,{src:'GOV.UK · NOV 2026'}));
+F('The financial runway extends well into','u5','Westminster / Treasury');
+S('British Finance Minister John Healy has',[30,50,4,4],(t,l,s)=>stmt('img_ss_10bn',null,null,'','',t,s,C.cyan,{src:'KYIV INDEPENDENT · 28 OCT 2026'}));
+F('There is also a quieter detail.','u6b','Missile production');
+S('London approved sharing classified technical data',[14,50.5,4.6,4.8],(t,l,s)=>{hl('826',t,s.t0-1,C.cyan,'',{fa:.5});hl('250',t,s.t0-1,C.cyan,'',{fa:.4});hl('804',t,s.t0-1,C.amber,'',{fa:.4});
+ bline(gc(P6.lon,P6.kyiv,40),t,s.t0+.3,C.cyan,{w:5,dur:1.4,dash:[10,8]});bline(gc(P6.par,P6.kyiv,40),t,s.t0+.8,C.cyan,{w:5,dur:1.4,dash:[10,8]});site(P6.kyiv,'UKRAINE','local missile assembly',t,s.t0+1.8,{col:C.amber,dx:120,dy:-110});chip('STORM SHADOW / SCALP TECH DATA',0,330,t,s.t0+.6,C.cyan);});
+F('In other words, January\'s deliveries keep','u3c','Su-24 takeoff');
+F('In London, Zelensky rejected recognizing Russia\'s','u1c','Zelensky in London');
+F('So that\'s the third answer.','u2d','Storm Shadow');
+// ---------------- CLOSE ----------------
+F('So let\'s close the loops.','e1c','Action B-roll',null);
+S('What did Zelensky warn about North',[100,48,2.9,3.0],(t,l,s)=>{hl('408',t,s.t0-1,C.red,'',{fa:.55});hl('643',t,s.t0-1,C.red,'',{fa:.18});troopArrow(P6.pyo,P6.kur,t,s.t0+.2,C.red,{dur:1.8,dash:[14,10]});chip('50,000 MORE? UNCONFIRMED',0,330,t,s.t0+.6,C.red);},{sx:[[0,'whoosh_long',-20]]});
+F('What did Germany reverse?','d2e','Ozelot / Skyranger');
+F('And what did Britain lock in?','u2e','Storm Shadow');
+F('So what happens next?','e1d','Action B-roll');
+F('Most likely, European capitals accelerate military','d3d','Skyranger');
+F('Possible. Moscow and Pyongyang resolve their','k2c','Putin–Kim archive');
+F('The wildcard, Ukrainian and French efforts','u6c','Missile production');
+F('Three signals to watch.','e1e','Action B-roll');
+S('One, Pyongyang\'s next move.',[128,40,5.0,5.2],(t,l,s)=>{hl('408',t,s.t0-1,C.red,'',{fa:.55});hl('410',t,s.t0-1,C.cyan,'',{fa:.4});ping(P6.pyo,t,s.t0+.3,C.red);tag('1 · PYONGYANG\'S NEXT MOVE',t,s.t0,C.amber);});
+S('Two, January\'s strike map.',[38,51,4.7,4.9],(t,l,s)=>{hl('804',t,s.t0-1,C.cyan,'',{fa:.35});hl('643',t,s.t0-1,C.red,'',{fa:.2});[[[33.5,48.8],[39.5,51.6]],[[35,47.6],[40.5,48.4]],[[32,50.2],[36.5,53.4]]].forEach(([a,b],i)=>strike(a,b,t,s.t0+.4+i*.5,2.2,{L:80,bend:.1,col:C.amber}));tag('2 · JANUARY\'S STRIKE MAP',t,s.t0,C.amber);});
+F('Three, Germany\'s rollout pace.','d3e','Skyranger / IRIS-T',(t,l,s)=>tag('3 · GERMANY\'S ROLLOUT PACE',t,s.t0,C.amber));
+F('A warning over 50,000 North Korean','k8e','F-16 / air defence');
+F('No matter what diplomats say about','e1f','Action B-roll');
+S('This story is moving fast.',[30,52,4.2,4.3],(t,l,s)=>{endcard(t,s.t0+.2);},{endcard:true});
