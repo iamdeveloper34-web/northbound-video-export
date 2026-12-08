@@ -1,0 +1,103 @@
+NB19 — FOOTAGE FILE (line by line)
+Script: 50,000 North Korean troops / Germany revives Army Air Defence / UK Storm Shadow package
+
+SAME STYLE AS NB17/NB18 (locked)
+- Real footage ~60–65%, statement cards ~8, maps 20–25% (only for routes and places).
+- Talking heads only on the FIRST mention of each person. After that, use action B-roll, so send more ACTION clips than speeches.
+- Official sources only: governments, armed forces, ministries, NATO, EU, parliaments, manufacturers' own channels. Telegram: official channels only.
+- NO news or agency footage (Reuters, AP, AFP, BBC, CNN, Sky, DW, Al Jazeera, RT, TASS, Zvezda). NO aggregators (Astra, Exilenova+, Baza, Shot, Rybar). NO logos, NO burned-in subtitles, NO gore.
+- Nothing reused from NB12–NB18. Long videos are fine (I cut them). Add a small txt: file name → post link.
+- Photos and clips of real people: you send them, I only crop.
+
+────────────────────────────────────────
+HOOK + PART 1 — 50,000 NORTH KOREAN TROOPS
+────────────────────────────────────────
+"Zelensky just issued one of his starkest warnings… meeting with journalists and think tanks"
+  k1  Zelensky speaking, Dec 2026 (Office of the President of Ukraine: president.gov.ua / official YouTube). 1 clip (first mention only).
+"…Russia previously trained 10,000 North Korean soldiers…"
+  k2  Putin–Kim Jong Un meetings (kremlin.ru — Pyongyang June 2024 / Vostochny 2023). 2 clips. I will label them as ARCHIVE.
+  k3  North Korean troops in Russia: Russian MoD official video (Kursk, 2025), labelled archive. 1–2 clips. NO prisoners' faces, NO gore.
+"…Neither Russia nor North Korea has commented… HUR reported North Korea was delaying…"
+  k4  HUR (Ukraine's military intelligence) official video or building exterior. 1 clip.
+  k5  Kremlin exterior / Russian MFA. 1 clip.
+"…drone incursions across Romania, Poland, Germany, Denmark, and Belgium… strikes on ships near Romania…"
+  k6  Poland, Romania or Denmark armed forces' official footage: jets scrambling, air defence, drone wreckage (e.g. Polish Operational Command, Romanian MoD). 2–3 clips.
+  k7  Romanian port / Black Sea shipping (Romanian MoD or government). 1 clip (optional).
+"…F-16s… 666 cruise missiles… 2,500 drones…"
+  k8  Ukrainian Air Force F-16 official footage: takeoff, missiles under the wings, in flight (Ukrainian Air Force YouTube/Telegram). 3 clips. VERY IMPORTANT, these are action shots.
+
+────────────────────────────────────────
+PART 2 — GERMANY REVIVES ARMY AIR DEFENCE
+────────────────────────────────────────
+"…Theodor-Körner barracks in Lüneburg… Pistorius and General Breuer…"
+  d1  Lüneburg ceremony, 7 Dec 2026: Bundeswehr official (bundeswehr.de, Bundeswehr YouTube/Instagram, BMVg). 2–3 clips: parade, flags, vehicles, Pistorius, Breuer.
+"…the Ozelot — a tracked carrier armed with Stinger missiles…"
+  d2  Ozelot / LeFlaSys (Wiesel 2 with Stinger) — Bundeswehr official. 2 clips (firing or driving). Spartan Arrow, Crete, Oct 2026 if available.
+"…Skyranger 30… IRIS-T SLS and SLM…"
+  d3  Skyranger 30 — Rheinmetall official YouTube (no logo on screen) or Bundeswehr. 2 clips (firing at drones).
+  d4  IRIS-T SLM / SLS — Diehl Defence official or Bundeswehr/Luftwaffe. 2 clips (launch).
+"…reconnaissance drones, cruise missiles and swarms of small drones…"
+  d5  Bundeswehr counter-drone training / drones in the air (Bundeswehr official). 2 clips.
+
+────────────────────────────────────────
+PART 3 — BRITAIN'S STORM SHADOW
+────────────────────────────────────────
+"…Zelensky's visit to London… Crimea Platform… Burnham…"
+  u1  Burnham–Zelensky meeting, 7 Dec 2026 (UK Prime Minister's Office / No.10 YouTube or Flickr, or Office of the President of Ukraine). 2 clips.
+  (Crimea Platform clips were already used in NB18. Use only NEW shots.)
+"…Storm Shadow cruise missiles…"
+  u2  Storm Shadow: RAF Typhoon or Tornado carrying/firing Storm Shadow (UK MoD / RAF official, Crown copyright OGL). 2 clips.
+  u3  Ukrainian Air Force Su-24M with Storm Shadow/SCALP (Ukrainian Air Force official, 2023). 1–2 clips. Labelled archive.
+  u4  MBDA official (Storm Shadow/SCALP production or test). 1 clip (optional, no logo on screen).
+"…£10 billion… John Healey…"
+  u5  UK Parliament / Treasury exterior (UK Parliament official). 1 clip.
+"…technical data… local missile assembly inside Ukraine…"
+  u6  Ukrainian defence industry / missile production (Ministry of Strategic Industries, Ukroboronprom official). 1–2 clips.
+
+────────────────────────────────────────
+CLOSE + WHAT'S NEXT + SIGNALS
+────────────────────────────────────────
+  e1  More ACTION B-roll for the recap (very important — no repeated talking heads):
+      - Ukrainian Air Force F-16 / air defence at night: 2 clips
+      - Bundeswehr air defence firing (Skyranger, IRIS-T): 2 clips
+      - RAF Typhoon / British Army: 2 clips
+      - South Korean MND official footage (watching North Korea): 1 clip (optional)
+
+STATEMENT SCREENSHOTS (full-page PNG — I crop and highlight)
+ ss_nk50k.png     https://en.lb.ua/news/2026/12/08/53422_zelenskyy_russians_plan_bring.html   → "another 50,000 North Korean troops"
+ ss_redlines.png  https://unn.ua/en/news/zelenskyy-said-that-there-are-no-longer-any-red-lines-amid-russias-war-against-ukraine   → "There are no red lines anymore"
+ ss_hur.png       https://kyivindependent.com/north-korea-pauses-military-aid-to-russia-ukrainian-intelligence-says/   → holding off the 50,000 request
+ ss_f16.png       https://militarnyi.com/en/news/air-force-reveals-f-16-performance-ukraine/   → 666 cruise missiles / 2,500 drones
+ ss_breuer.png    https://soldat-und-technik.de/2026/12/streitkraefte/51024/heeresflugabwehr/   → "the battlefield is transparent"
+ ss_storm.png     https://www.rte.ie/news/2026/1207/1601922-ukraine-zelensky/   → "a significant package of Storm Shadow missiles"
+ ss_10bn.png      https://kyivindependent.com/uk-budgets-over-13-billion-support-for-ukraine-in-2027/   → £10 billion for 2027
+ ss_ukdata.png    https://www.gov.uk/government/publications/uk-support-to-ukraine-factsheet/uk-support-to-ukraine-factsheet   → £35.5 billion / 24 August decision
+(If a page is blocked or paywalled, skip it and I will make a source card.)
+
+PORTRAITS (official, clear face — you send)
+ - Volodymyr Zelensky (new one, not the NB18 one)
+ - Kim Jong Un
+ - Boris Pistorius
+ - General Carsten Breuer
+ - Andy Burnham
+ - John Healey (optional)
+
+PNGs FOR MAPS (transparent background, seen FROM ABOVE / top-down so they turn naturally on the map)
+ - storm_shadow.png   Storm Shadow cruise missile, top view
+ - su24.png           Su-24M jet, top view (it carries Storm Shadow)
+ - f16.png            F-16 jet, top view
+ - nk_troops.png      group of soldiers silhouette (or a North Korean soldier icon), no real faces
+ - ozelot.png         Ozelot / Wiesel with Stinger, side view (for the Germany card/map)
+ - skyranger.png      Skyranger 30, side view (optional)
+ (I draw Shahed drones and plane trails myself.)
+
+I MAKE MYSELF (maps ~20–25%)
+ - North Korea → Russia map: 10,000 trained and back home, "50,000 MORE?" with a question mark (unconfirmed).
+ - Europe map: drone incursions — Romania, Poland, Germany, Denmark, Belgium highlighted.
+ - Germany map: Lüneburg, with the 2012 → 2026 timeline ("disbanded → revived").
+ - UK → Ukraine Storm Shadow map, with a follow-cam (same new style as NB18 v2).
+ - Statement cards from your screenshots.
+
+THUMBNAIL (AI ok — rule #14)
+ Idea: Kim Jong Un on one side, North Korean soldiers marching, a Russian flag behind, "50,000?" big. Text later, e.g. "50,000 MORE NORTH KOREAN TROOPS?"
+ Real people in an AI image → YouTube "Altered or synthetic content" = YES.
