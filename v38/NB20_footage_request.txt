@@ -1,105 +1,73 @@
 NB20 — FOOTAGE FILE (line by line)
-Script: Estonia's "one week" warning / Zelensky vs the White House + Congress intel rule / Kremlin, EU and the AfD win in Germany
+Topic: Estonia's air-defence warning / Ukraine and the White House, U.S. Congress / Kremlin, EU and the Saxony-Anhalt vote in Germany
 
-SAME RULES AS NB17–NB19 (locked)
-- Real footage ~60–65%, statement cards ~8 (each card max 7–8 sec), maps 20–25%.
-- Talking heads only on the FIRST mention of each person. After that, ACTION B-roll, so send more action clips than speeches.
-- Official sources only: governments, armed forces, ministries, NATO, EU, parliaments, Congress, manufacturers. NO news or agency footage, NO aggregators, NO logos, NO burned-in subtitles, NO gore.
+SAME STYLE AS NB17–NB19
+- Official sources only: governments, armed forces, ministries, NATO, EU, parliaments, U.S. Congress, manufacturers' own channels.
+- No news-agency footage, no aggregator channels, no logos, no burned-in subtitles.
 - Nothing reused from NB12–NB19. Long videos are fine (I cut them). Add a small txt: file name → post link.
-- Photos and clips of real people: you send them, I only crop.
+- Send more action/B-roll clips than speeches.
 
 ────────────────────────────────────────
-HOOK + PART 1 — "EUROPE HAS ONE WEEK"
+PART 1 — EUROPE'S AIR DEFENCE
 ────────────────────────────────────────
-"…Estonia's defense minister warned…" / "Martin Herem…"
-  a1  Martin Herem speaking or visiting troops (Estonian Ministry of Defence / Estonian Defence Forces: mil.ee, kaitseministeerium.ee, their YouTube/Flickr). 1–2 clips (first mention only).
-"…roughly 200 Shahed drones alongside cruise missiles…"
-  a2  Ukrainian air defence at night: mobile fire groups, tracers, drone shot down (Ukrainian Air Force / Ukrainian Ground Forces official). 3 clips. VERY IMPORTANT, action.
-"…interceptors costing €300,000–500,000 each…"
-  a3  Air-defence missile launches: Patriot, IRIS-T, NASAMS, SAMP/T (NATO, Bundeswehr, U.S. Army/DVIDS, manufacturer official). 3 clips.
-  a4  Cheap counter-drone options: interceptor drones, guns, lasers (Ukrainian official, UK MoD DragonFire, Bundeswehr). 2 clips.
-"…Estonia / NATO's eastern flank…"
-  a5  Estonian or Baltic exercise footage (Estonian Defence Forces, NATO eFP). 2 clips.
-"…Chernivtsi, Vinnytsia, Zaporizhzhia… heavy snow and blackouts…"
-  a6  State Emergency Service of Ukraine (DSNS) footage: rescuers, damaged buildings, snow and blackout. 2–3 clips. NO gore, no bodies.
-"…Ukrainian drones struck Rosneft's Dinskaya oil depot…"
-  a7  Ukrainian long-range drone launches (Ukrainian General Staff / SBU / Unmanned Systems Forces official). 2 clips. (No Russian Telegram night-fire videos unless from an official channel.)
+a1  Estonian Defence Minister Martin Herem — speaking or visiting troops (Estonian Ministry of Defence / Estonian Defence Forces: kaitseministeerium.ee, mil.ee, their YouTube/Flickr). 1–2 clips.
+a2  Ukrainian air defence at night — mobile air-defence teams, searchlights, launchers (Ukrainian Air Force / Ground Forces official). 3 clips.
+a3  Air-defence missile launches — Patriot, IRIS-T, NASAMS, SAMP/T (NATO, Bundeswehr, U.S. Army/DVIDS, manufacturer official). 3 clips.
+a4  Low-cost counter-drone systems — interceptor drones, anti-aircraft guns, DragonFire laser (Ukrainian official, UK MoD, Bundeswehr). 2 clips.
+a5  Estonian / Baltic military exercises (Estonian Defence Forces, NATO eFP). 2 clips.
+a6  Ukrainian State Emergency Service (DSNS) — rescuers at work, winter, snow, power cuts. 2–3 clips.
+a7  Ukrainian long-range drone launches (Ukrainian General Staff / Unmanned Systems Forces official). 2 clips.
 
 ────────────────────────────────────────
-PART 2 — ZELENSKY vs THE WHITE HOUSE / CONGRESS
+PART 2 — UKRAINE, THE WHITE HOUSE AND CONGRESS
 ────────────────────────────────────────
-"…Zelenskyy… Finland… Politico interview…"
-  b1  Zelensky in Finland / with President Stubb, Dec 2026 (Office of the President of Ukraine or the Finnish Presidency: presidentti.fi). 2 clips.
-"…Washington views a Ukrainian victory as escalation… Trump…"
-  b2  White House exterior / Trump at an event (The White House official YouTube). 1–2 clips. Avoid repeating Trump talking.
-"…funding set to expire Friday… government shutdown…"
-  b3  U.S. Capitol exterior, Congress floor (House.gov / Senate recording studio / C-SPAN only if it has no logo). 2 clips.
-"…House Armed Services Committee… intelligence sharing through 2028…"
-  b4  House Armed Services Committee hearing room (armedservices.house.gov YouTube). 1 clip.
-  b5  Pentagon exterior or press briefing room (DVIDS / defense.gov). 1 clip.
-"…if the White House suspends intelligence sharing…"
-  b6  Intelligence/command-centre B-roll (DVIDS, ODNI official). 1–2 clips, labelled illustrative.
+b1  Zelensky's visit to Finland, Dec 2026 — with President Stubb (Office of the President of Ukraine / presidentti.fi). 2 clips.
+b2  White House exterior / official White House B-roll. 1–2 clips.
+b3  U.S. Capitol exterior, House or Senate floor (house.gov / senate.gov official recordings). 2 clips.
+b4  House Armed Services Committee hearing room (armedservices.house.gov YouTube). 1 clip.
+b5  Pentagon exterior or briefing room (DVIDS / defense.gov). 1 clip.
+b6  Command-centre / operations-room B-roll (DVIDS). 1–2 clips.
 
 ────────────────────────────────────────
-PART 3 — KREMLIN, EU, GERMANY
+PART 3 — KREMLIN, NATO, EU, GERMANY
 ────────────────────────────────────────
-"…Kremlin spokesman Dmitry Peskov…"
-  c1  Peskov briefing (kremlin.ru). 1 clip (first mention).
-"…NATO Chief Mark Rutte rejected…"
-  c2  Rutte at a NATO press point (nato.int / NATO YouTube), new Dec 2026 if possible. 1 clip.
-  c3  NATO eastern-flank B-roll: troops, armour, eFP Poland/Lithuania (NATO / national MoDs). 2–3 clips.
-"…prisoner swap…"
-  c4  Prisoner exchange footage (Coordination HQ for POWs / Office of the President of Ukraine). 1–2 clips. No close-up faces in distress.
-"…European Union softening… security architecture…"
-  c5  EU Council / Commission B-roll (audiovisual.ec.europa.eu / Council newsroom), Dec 2026. 2 clips.
-"…Saxony-Anhalt… Ulrich Siegmund elected state premier…"
-  c6  Saxony-Anhalt Landtag, Magdeburg, 8 Dec 2026 vote (landtag.sachsen-anhalt.de / its stream). 2 clips. If none: Magdeburg Landtag exterior.
-"…Chancellor Friedrich Merz called the result a profound turning point…"
-  c7  Merz speaking (Bundesregierung / bundestag.de). 1 clip (first mention).
+c1  Dmitry Peskov briefing (kremlin.ru). 1 clip.
+c2  NATO Secretary General Mark Rutte at a press point (nato.int / NATO YouTube), Dec 2026 if possible. 1 clip.
+c3  NATO troops on the eastern flank — Poland, Lithuania, Estonia (NATO / national defence ministries). 2–3 clips.
+c4  Ukraine–Russia prisoner exchange, official footage (Ukraine's Coordination HQ for POWs / Office of the President of Ukraine). 1–2 clips.
+c5  EU Council / European Commission B-roll, Dec 2026 (audiovisual.ec.europa.eu / Council newsroom). 2 clips.
+c6  Saxony-Anhalt state parliament, Magdeburg, 8 Dec 2026 vote (landtag.sachsen-anhalt.de / official stream). 2 clips. If none: Landtag building exterior.
+c7  Chancellor Friedrich Merz speaking (bundesregierung.de / bundestag.de). 1 clip.
 
 ────────────────────────────────────────
-CLOSE + WHAT'S NEXT + SIGNALS
+CLOSE
 ────────────────────────────────────────
-  e1  More ACTION B-roll for the recap (no repeated talking heads):
-      - Air-defence launches at night: 2 clips
-      - U.S. Capitol / Congress: 1 clip
-      - NATO troops on the eastern flank: 2 clips
-      - Bundestag / Berlin: 1 clip
+e1  Extra B-roll for the recap:
+    - Air-defence launches at night: 2 clips
+    - U.S. Capitol: 1 clip
+    - NATO troops on the eastern flank: 2 clips
+    - Bundestag / Berlin: 1 clip
 
-STATEMENT SCREENSHOTS (full-page PNG — I crop and highlight)
- ss_herem.png     https://www.kyivpost.com/post/92458   → "no European country could withstand… more than a week"
- ss_cost.png      https://united24media.com/world/estonia-warns-nato-countries-could-withstand-russian-air-attacks-for-only-a-week-25063   → €300,000–500,000 interceptors
- ss_politico.png  https://www.eurointegration.com.ua/eng/news/2026/12/9/7251704/   → "No, of course they don't want to…"
- ss_friend.png    https://news.liga.net/en/politics/news/zelenskyy-i-am-not-sure-trump-is-my-friend   → "not sure Trump is my friend"
- ss_ndaa.png      https://iz.ru/2215947/kongress-ssha-prodlil-peredachu-razveddannykh-kievu-do-kontca-2028-goda   OR https://en.apa.az/america/us-congress-extends-intelligence-sharing-with-ukraine-541030   → through 31 Dec 2028 / 48 hours / 90 days
- ss_shutdown.png  https://euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down   → Trump threatens Ukraine cuts
- ss_talks.png     https://tass.com/politics/2231675   → talks to resume early 2027 (TASS screenshot is ok as a quoted source card, not footage)
- ss_afd.png       https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt   → "profound turning point"
-(If a page is blocked or paywalled, skip it and I will make a source card.)
+SCREENSHOTS (full-page PNG)
+ ss_herem.png     https://www.kyivpost.com/post/92458
+ ss_cost.png      https://united24media.com/world/estonia-warns-nato-countries-could-withstand-russian-air-attacks-for-only-a-week-25063
+ ss_politico.png  https://www.eurointegration.com.ua/eng/news/2026/12/9/7251704/
+ ss_friend.png    https://news.liga.net/en/politics/news/zelenskyy-i-am-not-sure-trump-is-my-friend
+ ss_ndaa.png      https://en.apa.az/america/us-congress-extends-intelligence-sharing-with-ukraine-541030
+ ss_shutdown.png  https://euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down
+ ss_talks.png     https://tass.com/politics/2231675
+ ss_afd.png       https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt
+(If a page doesn't open, skip it.)
 
-PORTRAITS (official, clear face — you send)
+PORTRAITS (official photos)
  - Martin Herem
- - Volodymyr Zelensky (a new one, not NB18/NB19)
+ - Volodymyr Zelensky (a new one)
  - Dmitry Peskov
  - Mark Rutte
  - Ulrich Siegmund
  - Friedrich Merz
 
-PNGs FOR MAPS (transparent, TOP-DOWN view)
- - patriot_missile.png   interceptor missile, top view
- - shahed_swarm.png      not needed (I draw Shaheds myself)
- - fuel_tank.png         oil depot / fuel tank icon (for the Dinskaya strike)
- - capitol.png           U.S. Capitol icon (optional, for the Washington map)
-
-I MAKE MYSELF (maps ~20–25%)
- - Europe map: "7 DAYS" — Ukraine-style barrage arrows into the Baltics/Poland, with a 7-day countdown.
- - Cost graphic: €500,000 interceptor vs a cheap Shahed (illustration).
- - Ukraine map: Chernivtsi, Vinnytsia, Zaporizhzhia, and the Romania/Moldova border.
- - Krasnodar map: Dinskaya depot strike.
- - Washington map/graphic: 48 HOURS · 90 DAYS · 2028.
- - Europe map: NATO's eastern flank and the "pre-1997" line Moscow demands.
- - Germany map: Saxony-Anhalt highlighted.
-
-THUMBNAIL (AI ok — rule #14)
- Idea: Europe map with a burning sky/drone swarm, a "7 DAYS" clock, the Estonian minister or Zelensky on the side. Text later, e.g. "EUROPE HAS 7 DAYS?"
- Real people in an AI image → YouTube "Altered or synthetic content" = YES.
+PNGs FOR MAPS (transparent background, top view)
+ - interceptor_missile.png   air-defence missile, top view
+ - fuel_tank.png            fuel storage tank icon
+ - capitol.png              U.S. Capitol building icon (optional)
