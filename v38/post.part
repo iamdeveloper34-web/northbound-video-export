@@ -1,0 +1,41 @@
+// ======================= build timeline =======================
+SH.sort((a,b)=>a.t0-b.t0);
+// snap every cut to a sentence start so scenes never change mid-sentence (owner rule)
+{const SS=(window.ANCH.SS||[]).map(x=>Tq(Math.max(0,x-0.06)));if(SS.length){SH.forEach(s=>{if(s.t0<0.05)return;let b=null,bd=1e9;SS.forEach(x=>{const d=Math.abs(x-s.t0);if(d<bd){bd=d;b=x;}});if(bd>0.6){s.t0snap=s.t0;s.dsn=0;}else{s.t0snap=b;s.dsn=bd;}});
+ const keep=[];SH.forEach(s=>{if(s.t0<0.05){keep.push(s);return;}const o=keep.find(k=>Math.abs((k.t0snap??k.t0)-s.t0snap)<0.01);if(o){if(s.dsn<o.dsn||(s.kind==='clip'&&o.kind!=='clip'&&s.dsn<1.2)){keep.splice(keep.indexOf(o),1,s);}}else keep.push(s);});
+ SH.length=0;keep.forEach(s=>{if(s.t0snap!=null)s.t0=s.t0snap;SH.push(s);});SH.sort((a,b)=>a.t0-b.t0);}}
+// drop zero-length duplicates (two shots on the same anchor): keep the later-defined one only if distinct start
+for(let i=SH.length-1;i>0;i--){if(SH[i].t0-SH[i-1].t0<0.6){SH[i].t0=Tq(SH[i-1].t0+0.6);}}
+SH.forEach((s,i)=>{s.t1=i+1<SH.length?SH[i+1].t0:END;});
+let ci=0;SH.forEach(s=>{if(s.kind==='clip'){s.id='c'+(++ci);}});
+const FIRST_END=SH.find(s=>s.endcard)?.t0??END;
+K=[];let last=null;SH.forEach((s,i)=>{if(s.kind!=='map'){if(last)K.push([s.t0+.002,...last],[s.t1-.004,...last]);return;}const [lo,la,z0,z1,lo1=lo,la1=la]=s.cam;
+  if(s.track){const tr=s.track,R=Math.PI/180,my=la=>Math.log(Math.tan(Math.PI/4+la*R/2))/R;let pts=[];for(let i=1;i<tr.stops.length;i++){const g=gc(tr.stops[i-1],tr.stops[i]);pts=pts.concat(i>1?g.slice(1):g);}
+   const cum=[0];for(let i=1;i<pts.length;i++)cum.push(cum[i-1]+Math.hypot(pts[i][0]-pts[i-1][0],my(pts[i][1])-my(pts[i-1][1])));const TOT=cum[cum.length-1];
+   const at=u=>{const d=u*TOT;for(let i=1;i<pts.length;i++){if(d<=cum[i]){const f=(d-cum[i-1])/((cum[i]-cum[i-1])||1);return [pts[i-1][0]+(pts[i][0]-pts[i-1][0])*f,pts[i-1][1]+(pts[i][1]-pts[i-1][1])*f];}}return pts[pts.length-1];};
+   const ta=s.t0+tr.d0,te=ta+tr.dur;let lp=null;
+   for(let t=s.t0;t<=s.t1-.004+1e-9;t+=1/15){const u=eo(A(t,ta,tr.dur)),c=at(Math.min(1,u)),c2=at(Math.min(1,u+.06));const ctr=[c[0]*.65+c2[0]*.35,c[1]*.65+c2[1]*.35];
+     const z=tr.z0+(tr.z1-tr.z0)*eio(Math.min(1,Math.max(0,(t-ta)/tr.dur)))-(tr.out||0)*Math.sin(Math.PI*Math.min(1,Math.max(0,(t-ta)/tr.dur)))+(tr.push??.25)*eo(A(t,te,Math.max(1,s.t1-te)));
+     K.push([t,ctr[0],ctr[1],z,1]);lp=[ctr[0],ctr[1],z];}
+   K.push([s.t1-.004,...lp,1]);last=lp;return;}
+  const dd=s.t1-s.t0,zi=s.ae?0:(s.zin??.75);K.push([s.t0,lo,la,z0-zi],[s.t0+Math.min(1.1,dd*.35),lo+(lo1-lo)*.1,la+(la1-la)*.1,z0-zi*.08],[s.t1-.004,lo1,la1,z1+(s.ae?0:.18)]);last=[lo1,la1,z1];});
+K.sort((a,b)=>a[0]-b[0]);
+const CL=SH.filter(s=>s.kind==='clip').map(s=>[s.id,s.file,s.ss,s.t0,+(s.t1-s.t0).toFixed(4),s.cap]);
+const SX=[];SH.forEach(s=>{(s.sx||[]).forEach(([d,n,g])=>SX.push([+(s.t0+d).toFixed(2),n,g]));});
+window.TL={K,CL,SKIP:[],SH:SH.map(s=>[s.t0,s.t1,s.kind,s.a,s.id||'']),SX,END,LENS:[]};
+const FRC={};window.FR=null;
+window.prepFrame=async function(t){let s=SH[0];for(const x of SH){if(x.t0<=t+1e-6)s=x;else break;}if(s.kind!=='clip'){window.FR=null;return;}
+  const n=Math.max(1,Math.round((t-s.t0)*FPS)+1);const src=`cl/${s.id}/${String(n).padStart(5,'0')}.jpg`;
+  const im=new Image();im.src=src;try{await im.decode();window.FR=im;}catch(e){}};
+function zmT(s,fq){if(!s.zm)return;const [cx,cy,z,ti,du]=s.zm;const k=1+(z-1)*eio(A(fq,ti,du));ctx.translate(cx,cy);ctx.scale(k,k);ctx.translate(-cx,-cy);}
+window.renderFrame=function(t){
+  window.PHU=new Set();window.T_=t;
+  let s=SH[0];for(const x of SH){if(x.t0<=t+1e-6)s=x;else break;}
+  if(s.kind==='clip'){ctx.fillStyle='#000';ctx.fillRect(0,0,W,H);const fq=t-s.t0;if(window.FR){let kz=0,dx=0,dy=0;(s.hit||[]).forEach(h=>{const d=fq-h;if(d>=0&&d<.8){const e=Math.exp(-d*6);kz+=.07*e;dx+=Math.sin(d*90)*22*e;dy+=Math.cos(d*77)*16*e;}});const sc=1+kz;ctx.save();zmT(s,fq);ctx.drawImage(window.FR,-W*(sc-1)/2+dx,-H*(sc-1)/2+dy,W*sc,H*sc);ctx.restore();}{const g=ctx.createRadialGradient(W*(.15+.7*((fq*.08+s.t0*.37)%1)),H*.2,10,W*.5,H*.4,W*.8);g.addColorStop(0,'rgba(255,170,90,.16)');g.addColorStop(.4,'rgba(255,120,60,.05)');g.addColorStop(1,'rgba(0,0,0,0)');ctx.save();ctx.globalCompositeOperation='lighter';ctx.fillStyle=g;ctx.fillRect(0,0,W,H);ctx.restore();}if(fq<.24)glitch(t,(1-fq/.24)*.85);ctx.save();ctx.globalAlpha=.06;ctx.fillStyle='#000';for(let y=0;y<H;y+=4)ctx.fillRect(0,y,W,1);ctx.restore();(s.hit||[]).forEach(h=>{const d=fq-h;if(d>=0&&d<.35){ctx.fillStyle='rgba(255,240,220,'+(.45*(1-d/.35))+')';ctx.fillRect(0,0,W,H);}});ctx.save();s.g(t,t-s.t0,s);ctx.restore();if(s.mkz){ctx.save();zmT(s,fq);s.mkz(t,t-s.t0,s);ctx.restore();}hudB(t);cap(s.cap,t);}
+  else{{let dx=0,dy=0;const ft=t-s.t0;(s.shk||[]).forEach(([h,amp])=>{const d=ft-h;if(d>=0&&d<.7){const e=Math.exp(-d*6)*amp;dx+=Math.sin(d*85)*20*e;dy+=Math.cos(d*71)*14*e;}});setCam(t,dx,dy);window._sh=[dx,dy];}ctx.globalAlpha=1;ctx.filter='none';drawSat(...(window._sh||[0,0]));borders(.8);if(s.ae)aeUnder(t);ctx.save();s.f(t,t-s.t0,s);ctx.restore();if(s.ae){aeTilt(t);hud(1,t);}if(s.g){ctx.save();s.g(t,t-s.t0,s);ctx.restore();}if(!s.ae&&t<FIRST_END)hud(.5,t);credit(t<FIRST_END?0.85:0);}
+  if(window.chipFlush)chipFlush();
+  const ft=t-s.t0;if(ft>=0&&ft<.14&&s.t0>0.01){ctx.fillStyle=`rgba(255,255,255,${.2*(1-ft/.14)})`;ctx.fillRect(0,0,W,H);}
+  ctx.globalAlpha=1;ctx.drawImage(vig,0,0);ctx.save();ctx.globalAlpha=.05;ctx.globalCompositeOperation='overlay';ctx.drawImage(grain[Math.floor(t*24)%6],0,0,W,H);ctx.restore();
+  if(false&&window.PHU.size){txt('PHOTOS — '+[...window.PHU].join(' · '),60,s.kind==='clip'?H-64:H-40,{size:15,font:'Inter',weight:600,color:'rgba(225,230,240,.75)',ls:.5});}
+  const fade=prog(t,END-1.0,END);if(fade>0){ctx.fillStyle=`rgba(0,0,0,${fade})`;ctx.fillRect(0,0,W,H);}
+};
