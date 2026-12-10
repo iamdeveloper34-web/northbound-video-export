@@ -1,0 +1,92 @@
+TERRAFILE 01 — FOOTAGE FILE (line by line)
+Topic: The Crimean Bridge — the November strikes, the fallen arch, Putin's 10 Dec admission, the repairs
+
+SAME RULES AS NORTHBOUND
+- Official sources only: governments, armed forces, ministries, security services, manufacturers' own channels.
+- No news-agency footage, no aggregator channels, no logos, no burned-in subtitles.
+- Long videos are fine (I cut them). Add a small txt: file name → post link.
+- Send more action/B-roll clips than speeches.
+- Folder name in Drive: TF01
+
+────────────────────────────────────────
+HOOK — THE NIGHT THE ARCH FELL
+────────────────────────────────────────
+h1  Crimean Bridge strike, 16–17 Nov 2026 — night video, explosions, the collapsed road arch (SBU / Ukrainian General Staff / President of Ukraine official channels). All available clips.
+h2  Collapsed road span in the Kerch Strait — daytime aerial or satellite view (SBU / Ukrainian Navy / Russian Ministry of Transport or Rosavtodor official). 2 clips or photos.
+h3  Ukrainian missile crew / launcher at night — Neptune launch (Ukrainian Navy / General Staff / Ukroboronprom official). 2 clips.
+h4  Zelensky speaking about the bridge, 17–21 Nov 2026 (president.gov.ua official). 1 clip.
+h5  Putin, Direct Line / year-end show, 10 Dec 2026 — the bridge answer (kremlin.ru). 1–2 clips.
+
+────────────────────────────────────────
+PART 1 — WHAT THE BRIDGE IS
+────────────────────────────────────────
+p1  Crimean Bridge before the war — wide shots, road and rail side by side, trains and cars crossing (kremlin.ru / Russian Ministry of Transport / Grand Service Express official). 3 clips.
+p2  Opening of the bridge, May 2018 — Putin driving the truck at the head of the convoy (kremlin.ru). 1 clip.
+p3  Earlier attacks: Oct 2022 truck bomb damage, July 2023 sea-drone strike, June 2025 underwater blast (SBU official videos). 1 clip each.
+
+────────────────────────────────────────
+PART 2 — THE OPERATION AND THE WEAPONS
+────────────────────────────────────────
+w1  Strikes on air defence / radars in Crimea — drone footage of hits on S-400, Pantsir, radars (SBU / HUR / Ukrainian Navy / Unmanned Systems Forces official). 3–4 clips.
+w2  SBU "Alpha" unit — drone operators, launches (SBU official). 2 clips.
+w3  Palianytsia missile-drone — launch (Ukrainian Ministry of Defence / Ministry of Strategic Industries official). 1–2 clips.
+w4  Neptune — launch, launcher trucks, test footage (Ukrainian Navy / Ukroboronprom / Luch official). 2–3 clips.
+w5  FP-5 Flamingo cruise missile — production and launch (Fire Point official). 2 clips.
+w6  Ruta missile — launch / production (Destinus official). 1–2 clips.
+w7  Long-range attack drones launching in a group (Ukrainian MoD / Unmanned Systems Forces official). 2 clips.
+w8  Cruiser Moskva, 2022 — the ship at sea before sinking (Russian MoD mil.ru archive) or the burning ship (Ukrainian official). 1 clip.
+
+────────────────────────────────────────
+PART 3 — CAN RUSSIA FIX IT
+────────────────────────────────────────
+r1  Repair work on the bridge — cranes, barges, workers (Russian Ministry of Transport / Rosavtodor / Crimean authorities official). 2–3 clips.
+r2  Marat Khusnullin, Deputy Prime Minister, 6 Dec 2026 or any recent bridge statement (government.ru official). 1 clip.
+r3  Trains on the bridge at low speed, single track (Grand Service Express / Russian Railways official). 1–2 clips.
+r4  Ukrainian Navy spokesman Dmytro Pletenchuk on the bridge / Kerch channel, Nov–Dec 2026 (Ukrainian Navy official). 1 clip.
+r5  Large bridge-building equipment — pile drivers, floating cranes, span float-in (any official construction or ministry channel). 2 clips.
+
+────────────────────────────────────────
+PART 4 — THE CHANNEL, THE ROAD OF DEATH, CRIMEA
+────────────────────────────────────────
+s1  Kerch Strait shipping — cargo ships, tankers, Azov ports (Russian Ministry of Transport / port authority official). 2 clips.
+s2  Black Sea Fleet ships at sea (Russian MoD mil.ru official). 2 clips.
+s3  Drone strikes on trucks / fuel tankers on the southern land route in occupied Zaporizhzhia–Kherson (Ukrainian Defence Forces / Unmanned Systems Forces official). 3 clips.
+s4  Cars loaded onto trains across the strait, Dec 2026 (North Caucasus Railway / Russian Railways official). 1 clip.
+s5  Kerch ferry crossing (official). 1 clip.
+s6  Crimea fuel stations / queues (Crimean authorities official only; skip if none). 1 clip.
+
+────────────────────────────────────────
+PART 5 — CEASEFIRE TALK AND THE CLOSE
+────────────────────────────────────────
+c1  Zelensky interview / statement on ceasefire along the contact line, late Nov 2026 (president.gov.ua official). 1 clip.
+c2  Ukrainian air defence / drone launches at night — general B-roll for the ending (Ukrainian MoD official). 2 clips.
+c3  Crimean Bridge long wide shot, sunset or night (any official). 1 clip.
+
+────────────────────────────────────────
+PNG ICONS (same style as NB21, name them flagw_*)
+────────────────────────────────────────
+ flagw_neptune      missile launcher truck (Neptune)
+ flagw_cruise       cruise missile
+ flagw_drone        long-range attack drone
+ flagw_bridge       arch bridge
+ flagw_train        train
+ flagw_truck        cargo truck / fuel tanker
+ flagw_crane        floating crane / barge
+ flagw_ferry        ferry
+ flagw_s400         air-defence launcher (S-400 / Pantsir)
+ flagw_warship      warship (reuse NB21 if fine)
+Flags: ua and ru (already have them from earlier episodes — no need to send).
+
+────────────────────────────────────────
+SCREENSHOTS (full-page PNG) — search the headline, take the official or major outlet page
+────────────────────────────────────────
+ ss_telegraph.png   Telegraph — Zelensky wants Crimean Bridge "completely demolished" (late Nov 2026)
+ ss_putin.png       kremlin.ru / TASS — Putin Direct Line, 10 Dec 2026, "won't name any deadlines" for the bridge
+ ss_putin2.png      TASS — Putin: Novorossiya highway "combat-like… we have losses"
+ ss_khus.png        TASS / RIA — Khusnullin: "we will not give these deadlines", 6 Dec 2026
+ ss_navy.png        Ukrainska Pravda / Kyiv Independent — Pletenchuk: Russia needs foreign equipment, 7 Dec 2026
+ ss_atesh.png       Kyiv Independent — Atesh: repair crews on alert, 10 Dec 2026
+ ss_channel.png     Maritime Executive — central span fell into the Kerch shipping channel, 24 Nov 2026
+ ss_aljaz.png       Al Jazeera — Zelensky: ceasefire on the contact line "a very big compromise", 29 Nov 2026
+ ss_nbc.png         Kyiv Post / NBC — Zelensky: "this bridge will not stay anyway", 21 Nov 2026
+(If a page doesn't open, skip it.)
