@@ -35,7 +35,7 @@ window.renderFrame=function(t){
   else{{let dx=0,dy=0;const ft=t-s.t0;(s.shk||[]).forEach(([h,amp])=>{const d=ft-h;if(d>=0&&d<.7){const e=Math.exp(-d*6)*amp;dx+=Math.sin(d*85)*20*e;dy+=Math.cos(d*71)*14*e;}});setCam(t,dx,dy);window._sh=[dx,dy];}ctx.globalAlpha=1;ctx.filter='none';drawSat(...(window._sh||[0,0]));borders(.8);if(s.ae)aeUnder(t);ctx.save();s.f(t,t-s.t0,s);ctx.restore();if(s.ae){aeTilt(t);hud(1,t);}if(s.g){ctx.save();s.g(t,t-s.t0,s);ctx.restore();}if(!s.ae&&t<FIRST_END)hud(.5,t);credit(t<FIRST_END?0.85:0);}
   if(window.chipFlush)chipFlush();
   const ft=t-s.t0;if(ft>=0&&ft<.14&&s.t0>0.01){ctx.fillStyle=`rgba(255,255,255,${.2*(1-ft/.14)})`;ctx.fillRect(0,0,W,H);}
-  ctx.globalAlpha=1;ctx.drawImage(vig,0,0);ctx.save();ctx.globalAlpha=.05;ctx.globalCompositeOperation='overlay';ctx.drawImage(grain[Math.floor(t*24)%6],0,0,W,H);ctx.restore();
+  ctx.globalAlpha=(window.BRIGHT&&s.kind!=='clip')?.45:1;ctx.drawImage(vig,0,0);ctx.globalAlpha=1;ctx.save();ctx.globalAlpha=.05;ctx.globalCompositeOperation='overlay';ctx.drawImage(grain[Math.floor(t*24)%6],0,0,W,H);ctx.restore();
   if(false&&window.PHU.size){txt('PHOTOS — '+[...window.PHU].join(' · '),60,s.kind==='clip'?H-64:H-40,{size:15,font:'Inter',weight:600,color:'rgba(225,230,240,.75)',ls:.5});}
   const fade=prog(t,END-1.0,END);if(fade>0){ctx.fillStyle=`rgba(0,0,0,${fade})`;ctx.fillRect(0,0,W,H);}
 };

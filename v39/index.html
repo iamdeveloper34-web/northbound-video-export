@@ -23,7 +23,7 @@ const pr=ll=>P(ll);
 // ---------------- tiles ----------------
 const TILE={};let TLIST=[];
 function tileImg(z,x,y){return TILE[`${z}/${x}/${y}`];}
-function drawSat(shx,shy){ctx.fillStyle='#0a1422';ctx.fillRect(0,0,W,H);
+function drawSat(shx,shy){ctx.fillStyle='#0a1422';ctx.fillRect(0,0,W,H);if(window.BRIGHT)ctx.filter='brightness(1.45) saturate(1.35) contrast(1.04)';
   const tz=Math.min(13,Math.ceil(Z-1e-9));const f=2**(Z-tz);const [cx,cy]=[CX/2**(Z-tz),CY/2**(Z-tz)];const n=2**tz;
   const x0=Math.floor((cx-(W/2+40)/f)/256),x1=Math.floor((cx+(W/2+40)/f)/256),y0=Math.floor((cy-(H/2+40)/f)/256),y1=Math.floor((cy+(H/2+40)/f)/256);
   for(let X=x0;X<=x1;X++)for(let Y=y0;Y<=y1;Y++){if(Y<0||Y>=n)continue;let im=tileImg(tz,((X%n)+n)%n,Y);
@@ -32,11 +32,12 @@ function drawSat(shx,shy){ctx.fillStyle='#0a1422';ctx.fillRect(0,0,W,H);
       for(let up=1;up<=4&&!im;up++){const pz=tz-up;const px=Math.floor((((X%n)+n)%n)/2**up),py=Math.floor(Y/2**up);const pim=tileImg(pz,px,py);if(pim){const sub=256/2**up;const ox=((((X%n)+n)%n)%2**up)*sub,oy=(Y%2**up)*sub;ctx.drawImage(pim,ox,oy,sub,sub,sx,sy,s+1,s+1);im=1;}}
       continue;}
     ctx.drawImage(im,sx,sy,s+1,s+1);}
+  ctx.filter='none';
   // uniform deep-blue water (hides tile seams), BM style
-  const MK=1-prog(Z,9.3,10.0);if(MK>0){ctx.save();ctx.globalAlpha=MK;ctx.beginPath();ctx.rect(-10,-10,W+20,H+20);for(const f of (Z>5.5?G10.concat(W50x):GEO.w50))path(f);ctx.fillStyle='rgba(9,27,50,.84)';ctx.fill('evenodd');
+  const MK=1-prog(Z,9.3,10.0);if(MK>0){ctx.save();ctx.globalAlpha=MK;ctx.beginPath();ctx.rect(-10,-10,W+20,H+20);for(const f of (Z>5.5?G10.concat(W50x):GEO.w50))path(f);ctx.fillStyle=window.BRIGHT?'rgba(28,66,104,.78)':'rgba(9,27,50,.84)';ctx.fill('evenodd');
   ctx.beginPath();for(const f of (Z>5.5?G10.concat(W50x):GEO.w50))path(f);ctx.strokeStyle='rgba(150,205,255,.28)';ctx.lineWidth=1.6;ctx.stroke();ctx.restore();}
   // grade
-  const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(8,18,34,.30)');g.addColorStop(1,'rgba(4,10,20,.42)');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);}
+  if(!window.BRIGHT){const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(8,18,34,.30)');g.addColorStop(1,'rgba(4,10,20,.42)');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);}else{ctx.fillStyle='rgba(6,14,26,.10)';ctx.fillRect(0,0,W,H);}}
 const BMT={};
 function drawBM(al){const tz=Math.min(6,Math.ceil(Z-1e-9));const f=2**(Z-tz);const [cx,cy]=[CX/2**(Z-tz),CY/2**(Z-tz)];const n=2**tz;ctx.save();ctx.globalAlpha=al;ctx.fillStyle='#050b1c';ctx.fillRect(0,0,W,H);ctx.filter='brightness(1.4) contrast(1.12) saturate(1.15)';
   const x0=Math.floor((cx-(W/2+40)/f)/256),x1=Math.floor((cx+(W/2+40)/f)/256),y0=Math.floor((cy-(H/2+40)/f)/256),y1=Math.floor((cy+(H/2+40)/f)/256);
@@ -156,7 +157,7 @@ window.ready=(async()=>{
   await Promise.all(list.map(k=>new Promise(res=>{const im=new Image();im.onload=()=>{TILE[k]=im;res();};im.onerror=()=>res();im.src=`tiles_b/${k}.jpg`;})));
   const bl=await fetch('bm.json').then(r=>r.json()).catch(()=>[]);
   await Promise.all(bl.map(k=>new Promise(res=>{const im=new Image();im.onload=()=>{BMT[k]=im;res();};im.onerror=()=>res();im.src=`bm/${k}.png`;})));
-  const al=['flag_ae','flag_at','flag_bh','flag_cn','flag_co','flag_de','flag_dk','flag_ee','flag_eu','flag_fi','flag_fr','flag_gb','flag_ie','flag_il','flag_in','flag_iq','flag_ir','flag_it','flag_jp','flag_kp','flag_kw','flag_lt','flag_lv','flag_ly','flag_nato','flag_nb','flag_nl','flag_no','flag_om','flag_pk','flag_pl','flag_qa','flag_ru','flag_sa','flag_se','flag_sy','flag_tr','flag_tw','flag_ua','flag_un','flag_us','flag_ye','flagw_757','flagw_bm','flagw_capitol','flagw_f16','flagw_fuel','flagw_geran3','flagw_globe','flagw_gps','flagw_intc','flagw_ka27','flagw_khside','flagw_khtop','flagw_launcher','flagw_merk','flagw_ozelot','flagw_radar','flagw_sat','flagw_sat2','flagw_shahed','flagw_shahedf','flagw_ship','flagw_skyranger','flagw_storm','flagw_su24','flagw_sub','flagw_telstar','flagw_troops','flagw_usv','flagx_logo','flagx_mig31','img_lt_ch','img_lt_ext','img_ss_afd','img_ss_cost','img_ss_friend','img_ss_herem','img_ss_ndaa','img_ss_politico','img_ss_shutdown','img_ss_talks','ph_herem','ph_merz','ph_peskov','ph_rutte','ph_zelensky'];
+  const al=['flag_ae','flag_at','flag_bh','flag_cn','flag_co','flag_de','flag_dk','flag_ee','flag_eu','flag_fi','flag_fr','flag_gb','flag_ie','flag_il','flag_in','flag_iq','flag_ir','flag_it','flag_jp','flag_kp','flag_kw','flag_lt','flag_lv','flag_ly','flag_nato','flag_nb','flag_nl','flag_no','flag_om','flag_pk','flag_pl','flag_qa','flag_ru','flag_sa','flag_se','flag_sy','flag_tr','flag_tw','flag_ua','flag_un','flag_us','flag_ye','flagw_awacs','flagw_car','flagw_geran3','flagw_il20','flagw_rc135'];
   await Promise.all(al.map(k=>new Promise(res=>{const im=new Image();im.onload=()=>{IMG[k]=im;res();};im.onerror=()=>res();im.src=`assets/${k}.${k.startsWith('flag')?'png':'jpg'}`;})));
   return Object.keys(TILE).length;})();
 </script>
