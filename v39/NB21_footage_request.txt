@@ -1,0 +1,73 @@
+NB21 — FOOTAGE FILE (line by line)
+Topic: NATO surveillance flights over the Baltic / Kaliningrad, Russia's statements, Lithuania's transit rules
+
+SAME STYLE AS NB17–NB20
+- Official sources only: governments, armed forces, ministries, NATO, EU, parliaments, manufacturers' own channels.
+- No news-agency footage, no aggregator channels, no logos, no burned-in subtitles.
+- Nothing reused from NB12–NB20. Long videos are fine (I cut them). Add a small txt: file name → post link.
+- Send more action/B-roll clips than speeches.
+- I will download the U.S. military (DVIDS) aircraft clips myself. Muse only needs the items below.
+
+────────────────────────────────────────
+HOOK + PART 1 — SURVEILLANCE AIRCRAFT OVER THE BALTIC
+────────────────────────────────────────
+a1  RAF RC-135W Rivet Joint — take-off, in flight, crew (UK Ministry of Defence / Royal Air Force official). 2 clips.
+a2  Swedish Air Force Gulfstream S102B Korpen (Swedish Armed Forces / Försvarsmakten official). 1–2 clips.
+a3  NATO E-3A AWACS — take-off, in flight, crew at consoles (NATO / NAEW&C Force Geilenkirchen official). 2–3 clips.
+a4  Polish Air Force F-16 or MiG-29 quick-reaction alert — scramble, take-off (Polish Armed Forces / Operational Command official). 2–3 clips.
+a5  NATO Baltic Air Policing — fighter jets over the Baltic Sea (NATO AIRCOM official). 2 clips.
+a6  Russian Il-20 aircraft — in flight or photographed by NATO jets during intercepts (NATO / Polish Operational Command official photos or video). 1–2 clips or photos.
+a7  Baltic Sea coast and ships — Polish Navy / German Navy / NATO maritime group (official). 2 clips.
+
+────────────────────────────────────────
+PART 2 — KALININGRAD, MOSCOW, LONDON, PARIS
+────────────────────────────────────────
+b1  Kaliningrad city / Baltiysk port / Baltic Fleet ships (Russian Ministry of Defence official, mil.ru, CC BY 4.0). 2–3 clips.
+b2  Vladimir Putin, year-end press conference, 10 Dec 2026 (kremlin.ru). 1–2 clips.
+b3  Russian Foreign Ministry building / Smolensk Square, Moscow (official). 1 clip.
+b4  10 Downing Street exterior, UK Prime Minister Andy Burnham (gov.uk / UK Government official). 1 clip.
+b5  Élysée Palace / President Macron (elysee.fr official). 1 clip.
+b6  French Foreign Minister Jean-Noël Barrot at the Medininkai border crossing, Lithuania, 6 Dec 2026 (French Ministry for Europe and Foreign Affairs / Lithuanian MFA official). 1 clip.
+
+────────────────────────────────────────
+PART 3 — LITHUANIA'S ROADS AND BORDER
+────────────────────────────────────────
+c1  Lithuanian border crossings — Medininkai, Šalčininkai, Kybartai — checkpoints, cars, border guards (Lithuanian State Border Guard Service VSAT official). 3 clips.
+c2  Lithuanian highways / A1 motorway traffic (Lithuanian Road Administration or Government official). 1–2 clips.
+c3  Lithuanian Armed Forces on patrol or exercise near the border (kariuomene.lt official). 2 clips.
+c4  Lithuanian Defence Minister Robertas Kaunas (kam.lt official). 1 clip.
+c5  Franco-German Brigade soldiers on exercise (Bundeswehr / French Army official). 2 clips.
+c6  NATO Secretary General Mark Rutte at a press point, Dec 2026 (nato.int). 1 clip.
+
+────────────────────────────────────────
+CLOSE
+────────────────────────────────────────
+e1  Extra B-roll for the recap:
+    - Fighter jets over the Baltic: 2 clips
+    - Lithuanian border guards: 1 clip
+    - NATO troops in Lithuania / Poland: 2 clips
+
+SCREENSHOTS (full-page PNG)
+ ss_putin.png       https://tass.com/politics/2232501
+ ss_putin2.png      https://tass.com/politics/2232543
+ ss_mod.png         https://www.themoscowtimes.com/2026/12/03/moscow-accuses-europe-of-possible-plan-to-annex-kaliningrad-a812441
+ ss_fake.png        https://www.cbsnews.com/news/russia-macron-burnham-fake-call-transcript/
+ ss_barrot.png      https://www.freemalaysiatoday.com/category/world/2026/12/06/france-says-europe-has-no-intention-of-blockading-russian-exclave
+ ss_transit.png     https://united24media.com/world/lithuania-moves-to-tighten-kaliningrad-transit-rules-as-violations-by-russian-travelers-quadruple-25003
+ ss_troops.png      https://www.kyivpost.com/post/92065
+ ss_rutte.png       https://aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture
+(If a page doesn't open, skip it.)
+
+PORTRAITS (official photos)
+ - Vladimir Putin (new, Dec 2026 if possible)
+ - Jean-Noël Barrot
+ - Robertas Kaunas
+ - Mark Rutte
+ - Andy Burnham
+ - Emmanuel Macron
+
+PNGs FOR MAPS (transparent background, top view)
+ - rc135.png        RC-135 type aircraft, top view
+ - awacs.png        E-3 AWACS aircraft, top view
+ - il20.png         Il-20 type aircraft, top view
+ - car.png          passenger car, top view
