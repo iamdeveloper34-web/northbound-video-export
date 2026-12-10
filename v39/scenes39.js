@@ -1,17 +1,54 @@
-// ======================= NB21 (style test) =======================
-const NATOB='#3d8bff';
-function base9(t,t0){liftId('616',t,t0,NATOB,{h:8,fa:.38,lw:3});liftId('440',t,t0+.1,NATOB,{h:8,fa:.38,lw:3});lift(KAL(),t,t0+.4,'#ff2a1f',{h:22,fa:.72});}
-S('Six NATO spy planes circled Kaliningrad in a single day.',[19.4,55.3,7.0,7.55],(t,l,s)=>{
-  base9(t,s.t0+.1);
-  badge('flag_ru',[21.1,54.95],40,t,s.t0+.9);badge('flag_pl',[19.6,53.95],34,t,s.t0+1.2);badge('flag_lt',[23.4,55.35],34,t,s.t0+1.35);
-  bigLbl('KALININGRAD',P9.kal,t,s.t0+1.0,{dy:70,size:50});
-  const O=[['flagw_rc135',[18.75,55.25],.55,.17,.3,'#39ff6a'],['flagw_rc135',[17.9,55.75],.6,.16,-.2,'#ffe14a'],['flagw_awacs',[18.9,56.35],.7,.16,.1,'#4ad8ff'],['flagw_rc135',[19.95,55.55],.45,.12,.2,'#ff9d2f'],['flagw_il20',[17.2,56.55],.55,.15,-.3,'#d77bff'],['flagw_rc135',[16.9,55.0],.45,.15,.4,'#ffffff']];
-  O.forEach(([k,c,rx,ry,rot,col],i)=>orbiter(k,c,rx,ry,rot,t,s.t0+1.6+i*.3,col,{L:112,ph:i*.17,sp:.07,w:4.5}));
-  if(t>s.t0+3.4){const a=A(t,s.t0+3.4,.3);tagLbl('6 AIRCRAFT · 4 FLAGS · 1 DAY',W/2,H-150,'#39ff6a',a);}
-},{sx:[[0,'whoosh_long',-20]]});
-S('Now Putin says he will arm it.',[21.0,54.9,7.6,7.9],(t,l,s)=>{
-  base9(t,s.t0-1);badge('flag_ru',[21.1,54.95],48,t,s.t0+.1);
-  neon([[28,55.6],[24.5,55.2],[21.3,54.85]],t,s.t0+.3,1.4,'#ff3b2f',{w:6});
-  if(t>s.t0+1.2){const a=A(t,s.t0+1.2,.3);tagLbl('PUTIN: "WE WILL STRENGTHEN" KALININGRAD',W/2,H-150,'#ff3b2f',a);}
-});
-S('On Wednesday, flight trackers watched American, British,',[18,56,4.8,5.0],(t,l,s)=>{dim(.0);});
+// ======================= NB21 MAPS =======================
+const NB='#3d8bff';
+const SPY=[['flagw_rc135',[18.75,55.25],.55,.17,.3,'#39ff6a','RC-135U','flag_us'],['flagw_rc135',[17.9,55.75],.6,.16,-.2,'#ffe14a','RIVET JOINT','flag_gb'],['flagw_awacs',[18.9,56.35],.7,.16,.1,'#4ad8ff','E-3 AWACS','flag_nato'],['flagw_rc135',[19.95,55.55],.45,.12,.2,'#ff9d2f','ARTEMIS','flag_us'],['flagw_il20',[17.2,56.55],.55,.15,-.3,'#d77bff','KORPEN','flag_se'],['flagw_rc135',[16.9,55.0],.45,.15,.4,'#ffffff','WC-135R','flag_us']];
+function spies(t,t0,o={}){SPY.forEach(([k,c,rx,ry,rot,col],i)=>{if(o.only&&!o.only.includes(i))return;orbiter(k,c,rx,ry,rot,t,t0+(o.gap??.3)*i,col,{L:o.L||112,ph:i*.17,sp:.07,w:4.5});});}
+function balt(t,t0,o={}){liftId('616',t,t0,NB,{h:8,fa:o.fa??.7,lw:3});liftId('440',t,t0+.1,NB,{h:8,fa:o.fa??.7,lw:3});liftKal(t,t0+.3,{h:22});}
+const X=(t,l,s)=>{dim(0);};
+// ---- HOOK ----
+S('Six NATO spy planes circled Kaliningrad in a single day.',[19.4,55.3,7.0,7.55],(t,l,s)=>{balt(t,s.t0+.1);bigLbl('KALININGRAD',P9.kal,t,s.t0+1.0,{dy:70,size:50});spies(t,s.t0+1.4);if(t>s.t0+3.2)tagLbl('6 AIRCRAFT · 4 FLAGS · 1 DAY',W/2,H-150,'#39ff6a',A(t,s.t0+3.2,.3));},{sx:[[0,'whoosh_long',-20]]});
+S('Now Putin says he will arm it.',[21.0,54.9,7.6,7.95],(t,l,s)=>{balt(t,s.t0-2);neon([[28,55.6],[24.5,55.2],[21.3,54.85]],t,s.t0+.2,1.2,'#ff3b2f',{w:6});icon3('flagw_launcher_truck',[20.4,54.75],170,t,s.t0+1.3);icon3('flagw_radar_dish',[21.4,54.8],120,t,s.t0+1.6);icon3('flagw_airbase',[20.0,54.55],130,t,s.t0+1.9);});
+S('On Wednesday, flight trackers watched American, British,',[30,52,4,4],X);
+S('Many of them pointed straight at Russia\'s most isolated piece',[18.6,55.6,6.7,7.3],(t,l,s)=>{balt(t,s.t0-2);spies(t,s.t0-2,{gap:0});ring9(P9.kal,150,t,s.t0+.6,'#ff3b2f',{dash:[18,12]});bigLbl('KALININGRAD',P9.kal,t,s.t0+.4,{dy:75,size:52});});
+S('Less than 24 hours later, Vladimir Putin',[30,52,4,4],X);
+S('Russia claims Europe is planning to blockade Kaliningrad',[20.3,55.0,7.0,7.5],(t,l,s)=>{balt(t,s.t0);ring9(P9.kal,200,t,s.t0+.6,'#ff3b2f',{dash:[22,14],w:8});[[18.9,55.3],[19.3,55.6],[20.2,55.6],[19.0,54.9]].forEach((p,i)=>icon3('flagw_warship',p,70,t,s.t0+1.0+i*.25,{rot:i*.6}));if(t>s.t0+1.6)tagLbl('RUSSIAN CLAIM: "BLOCKADE"',W/2,H-150,'#ff3b2f',A(t,s.t0+1.6,.3));});
+S('Britain and France say the evidence for that claim is fake.',[30,52,4,4],X);
+// ---- PART 1 ----
+S('On Wednesday, December 9, flight trackers',[17.8,55.9,6.2,6.9],(t,l,s)=>{balt(t,s.t0);liftId('752',t,s.t0+.2,NB,{h:6,fa:.55,lw:3});spies(t,s.t0+1.0,{gap:.55});SPY.forEach(([k,c,rx,ry,rot,col,lab,fl],i)=>{const tt=s.t0+1.2+i*.55;if(t>tt){const [x,y]=pr([c[0],c[1]+ry+.17]);badge(fl,null,24,t,tt,{xy:[x-80,y]});tagLbl(lab,x+20,y,col,A(t,tt,.3));}});if(t>s.t0+5)tagLbl('6 AIRCRAFT · 4 FLAGS · 1 DAY',W/2,H-130,'#39ff6a',A(t,s.t0+5,.3));},{sx:[[0,'whoosh_long',-20]]});
+S('From the United States came an RC-135U combat',[30,52,4,4],X);
+S('Both spent hours on the approaches to Kaliningrad.',[19.6,55.2,7.4,7.7],(t,l,s)=>{balt(t,s.t0-2);spies(t,s.t0-2,{only:[0,3],gap:0,L:130});cone(SPY[0][1],P9.kal,t,s.t0+.5,'rgba(57,255,106,.8)',{sp:.22});cone(SPY[3][1],P9.kal,t,s.t0+.8,'rgba(255,157,47,.8)',{sp:.22});});
+S('Britain sent its RC-135W Rivet joint,',[30,52,4,4],X);
+S('The tracking site that logged it',[34,55.5,4.6,4.9],(t,l,s)=>{liftId('643',t,s.t0,'#ff2a1f',{h:10,fa:.55,lw:3});pin9([43.35,54.93],'SAROV',t,s.t0+.6,'#ff3b2f');mover('flagw_rc135',[[0.5,52.4],[10,54.5],[16.9,55.0]],t,s.t0+.3,2.4,'#ffffff',{L:90});if(t>s.t0+7.3)tagLbl('NO CONFIRMED LINK',W/2,H-150,'#ffd23c',A(t,s.t0+7.3,.3));});
+S('Now pause and think about what that combination means.',[30,52,4,4],X);
+S('One spy plane gives you a snapshot.',[19.4,55.3,7.1,7.4],(t,l,s)=>{balt(t,s.t0-2);spies(t,s.t0-2,{only:[0],gap:0,L:125});cone(SPY[0][1],P9.kal,t,s.t0+.3,'rgba(57,255,106,.85)',{sp:.18});if(t>s.t0+3.4){spies(t,s.t0+3.4,{only:[1,2,3,4,5],gap:.15,L:110});SPY.slice(1).forEach(([k,c,rx,ry,rot,col],i)=>cone(c,P9.kal,t,s.t0+3.6+i*.2,col.replace('#','#')+'cc',{sp:.16}));}icon3('flagw_radar_dish',[20.2,54.75],120,t,s.t0+6.6,{lab:'RADARS',col:'#39ff6a'});icon3('flagw_launcher_truck',[21.2,54.6],130,t,s.t0+7.4,{lab:'AIR DEFENCES',col:'#4ad8ff'});});
+S('And there is only one place on that map',[20.0,55.0,6.8,7.6],(t,l,s)=>{balt(t,s.t0-2);spies(t,s.t0-2,{gap:0,L:100});ring9(P9.kal,160,t,s.t0+2.2,'#ff3b2f',{w:8});bigLbl('KALININGRAD',P9.kal,t,s.t0+3.4,{dy:0,size:70});});
+S('Kaliningrad is a piece of Russia that doesn\'t touch Russia.',[27,55.3,5.6,5.9],(t,l,s)=>{liftId('643',t,s.t0,'#ff2a1f',{h:10,fa:.75,lw:3});liftKal(t,s.t0+.6,{h:24});liftId('440',t,s.t0+2.2,NB,{h:8});liftId('428',t,s.t0+2.4,NB,{h:8});liftId('112',t,s.t0+2.6,NB,{h:8,fa:.7});liftId('616',t,s.t0+5.0,NB,{h:8});if(t>s.t0+1.0)tagLbl('NO LAND LINK TO RUSSIA',W/2,H-150,'#ff3b2f',A(t,s.t0+1.0,.3));});
+S('It is the home of Russia\'s Baltic fleet.',[20.1,54.75,8.2,8.5],(t,l,s)=>{balt(t,s.t0-2);pin9(P9.balt,'BALTIYSK',t,s.t0+.3,'#ff3b2f',{dy:70,dx:60});[[19.45,54.9],[19.3,54.75],[19.55,55.05]].forEach((p,i)=>icon3('flagw_warship',p,80,t,s.t0+.6+i*.3,{rot:-.4}));});
+S('And in October, Putin warned that Russia',[30,52,4,4],X);
+S('In the same week,',[18.4,54.7,7.3,7.7],(t,l,s)=>{liftId('616',t,s.t0,NB,{h:8});liftKal(t,s.t0+.1,{h:18});pin9([19.03,54.03],'MALBORK',t,s.t0+.5,NB,{dy:60});pin9([16.86,54.58],'USTKA',t,s.t0+.7,NB,{dy:60});mover('flagw_il20',[[20.0,55.1],[18.5,55.0],[17.0,54.95]],t,s.t0+1.0,4.0,'#ff3b2f',{L:110});mover('flagw_fighter_jet',[[19.03,54.03],[18.4,54.6],[17.3,54.85]],t,s.t0+2.4,3.0,'#3d8bff',{L:80});mover('flagw_fighter_jet',[[19.13,54.0],[18.5,54.5],[17.4,54.75]],t,s.t0+2.6,3.0,'#3d8bff',{L:80});if(t>s.t0+5.6&&t<s.t0+11)tagLbl('4 INTERCEPTS IN 6 DAYS',W/2,H-150,'#ffd23c',A(t,s.t0+5.6,.3));if(t>s.t0+11){}if(t>s.t0+11)tagLbl('TRANSPONDER OFF · NO FLIGHT PLAN',W/2,H-150,'#ff3b2f',A(t,s.t0+11,.3));},{sx:[[0,'whoosh_long',-20]]});
+S('Poland\'s defense minister',[30,52,4,4],X);
+// ---- PART 2 ----
+S('It claimed that European powers led by Britain',[8,54,4.7,5.0],(t,l,s)=>{liftId('826',t,s.t0,'#fff',{h:10});liftId('250',t,s.t0+.3,'#fff',{h:10});liftKal(t,s.t0+.6,{h:20});neon([[-1.5,52.5],[8,55.5],[19.8,54.8]],t,s.t0+1.2,1.8,'#ff3b2f',{w:5});neon([[2.4,47.5],[12,52.5],[19.8,54.6]],t,s.t0+1.5,1.8,'#ff3b2f',{w:5});ring9(P9.kal,70,t,s.t0+3,'#ff3b2f',{dash:[12,8]});if(t>s.t0+.8)tagLbl('RUSSIAN DEFENCE MINISTRY CLAIM',W/2,H-150,'#ff3b2f',A(t,s.t0+.8,.3));});
+S('It said British intelligence was overseeing the plan',[30,52,4,4],X);
+S('Then on Sunday,',[25.3,54.6,8.4,8.7],(t,l,s)=>{liftId('440',t,s.t0,NB,{h:8});liftId('112',t,s.t0+.1,NB,{h:8,fa:.6});pin9(P9.med,'MEDININKAI',t,s.t0+.4,'#ffd23c');badge('flag_fr',null,40,t,s.t0+.8,{xy:pr([25.35,54.85])});});
+S('Europe has no intention of blockading Kaliningrad.',[30,52,4,4],X);
+S('on Russian ships in the Baltic.',[19.5,56.2,5.9,6.2],(t,l,s)=>{balt(t,s.t0-2);icon3('flagw_cargo_ship',[19.5,56.3],90,t,s.t0+.3,{rot:.9});if(t>s.t0+3.4){const [x,y]=pr([19.5,56.3]);boom(x,y,t,s.t0+3.4);}if(t>s.t0+3.6)tagLbl('NOVEMBER · RUSSIAN CARGO SHIP HIT BY DRONES',W/2,H-150,'#ff3b2f',A(t,s.t0+3.6,.3));});
+S('Then he made his promise.',[21.5,55.0,6.9,7.4],(t,l,s)=>{balt(t,s.t0);neon([P9.mos,[30,56],[24.5,55.3],[21.3,54.85]],t,s.t0+.2,1.4,'#ff3b2f',{w:6});icon3('flagw_launcher_truck',[20.3,54.85],150,t,s.t0+2.4,{a:.9});icon3('flagw_radar_dish',[21.4,54.75],110,t,s.t0+2.8);icon3('flagw_airbase',[20.1,54.5],120,t,s.t0+3.2);if(t>s.t0+11)tagLbl('WHICH WEAPONS? WHEN? NOT SAID',W/2,H-150,'#ffd23c',A(t,s.t0+11,.3));});
+S('So that\'s the second answer.',[30,52,4,4],X);
+// ---- PART 3 ----
+S('To drive from mainland Russia to Kaliningrad,',[25.0,54.8,6.3,6.6],(t,l,s)=>{liftId('643',t,s.t0,'#ff2a1f',{h:10,fa:.7});liftKal(t,s.t0+.1,{h:18});liftId('440',t,s.t0+.2,NB,{h:10});liftId('112',t,s.t0+.3,NB,{h:8,fa:.6});liftId('616',t,s.t0+.3,NB,{h:6,fa:.5});mover('flagw_car',[[30.5,54.4],[27.5,54.5],[25.75,54.54],[25.2,54.65],[23.95,54.63],[23.35,54.56],[22.76,54.64],[21.0,54.72]],t,s.t0+.8,6.0,'#ffd23c',{L:56,w:6});if(t>s.t0+6&&t<s.t0+16.8)tagLbl('~235 KM · ~3 HOURS · 24-HOUR LIMIT',W/2,H-150,'#ffd23c',A(t,s.t0+6,.3));if(t>s.t0+16.8)tagLbl('~13,000 RUSSIAN CARS IN 2025',W/2,H-150,'#ffd23c',A(t,s.t0+16.8,.3));},{sx:[[0,'whoosh_long',-20]]});
+S('And according to Lithuanian authorities,',[30,52,4,4],X);
+S('360 in 2024,',[24,55,5,5],(t,l,s)=>{bg(.82);bars9([['2024',360,'#3d8bff'],['2025',1493,'#ff3b2f']],t,s.t0,W/2-290,H-260,{bw:200,hmax:520});if(t>s.t0+1.6)txt('×4',W/2+430,H/2-60,{size:130,weight:800,color:'#ff3b2f',a:A(t,s.t0+1.6,.3)});txt('TRANSIT VIOLATIONS',W/2,140,{size:54,align:'center',weight:800});});
+S('So on December 6th,',[30,52,4,4],X);
+S('Russian drivers would be allowed to use',[24.2,54.55,7.4,7.8],(t,l,s)=>{liftId('440',t,s.t0,NB,{h:10});liftKal(t,s.t0+.1,{h:18});liftId('112',t,s.t0+.1,NB,{h:6,fa:.55});const R1=[P9.sal,[25.22,54.65],[23.95,54.63],[23.35,54.56],[23.03,54.65],P9.kyb],R2=[P9.med,[25.22,54.65],[23.95,54.63],[23.35,54.56],[23.03,54.65],P9.kyb];neon(R1,t,s.t0+.6,2.4,'#ffd23c',{w:7});neon(R2,t,s.t0+1.0,2.4,'#39ff6a',{w:7});icon3('flagw_border_checkpoint',P9.sal,90,t,s.t0+6.0,{lab:'ŠALČININKAI'});icon3('flagw_border_checkpoint',P9.med,90,t,s.t0+6.4,{lab:'MEDININKAI'});icon3('flagw_border_checkpoint',P9.kyb,90,t,s.t0+8.0,{lab:'KYBARTAI'});if(t>s.t0+10.6){mover('flagw_car',R2,t,s.t0+10.6,4.5,'#39ff6a',{L:52,w:3});tagLbl('NO DETOURS',W/2,H-150,'#ff3b2f',A(t,s.t0+10.8,.3));}if(t>s.t0+16)tagLbl('DRAFT · NOT SIGNED',W/2,H-150,'#ffd23c',A(t,s.t0+16,.3));});
+S('But here\'s the twist.',[30,52,4,4],X);
+S('Moscow went the other way.',[18,52,5.0,5.3],(t,l,s)=>{['616','440','428','233','642','100','703','348','203','705','191'].forEach((id,i)=>liftId(id,t,s.t0+.3+i*.12,NB,{h:8,fa:.75,lw:3,flag:null}));pin9([16.37,48.21],'VIENNA',t,s.t0+1.8,'#ffd23c');if(t>s.t0+3.4)tagLbl('MOSCOW: "WITHDRAW FROM CENTRAL & EASTERN EUROPE"',W/2,H-150,'#ff3b2f',A(t,s.t0+3.4,.3));});
+S('NATO Secretary General Mark Ruta\'s answer was short.',[30,52,4,4],X);
+// ---- CLOSE ----
+S('What can six spy planes see in one day?',[19.4,55.3,7.0,7.3],(t,l,s)=>{balt(t,s.t0);spies(t,s.t0+.3,{gap:.15});if(t>s.t0+6.8)mover('flagw_il20',[[20.0,55.1],[18.5,55.0],[17.0,54.95]],t,s.t0+6.8,4,'#ff3b2f',{L:105});},{sx:[[0,'whoosh_long',-20]]});
+S('How did a call that Britain and France say never happened',[30,52,4,4],X);
+S('Most likely, Russia announces specific deployments',[20.0,55.0,7.0,7.4],(t,l,s)=>{balt(t,s.t0);[['flagw_launcher_truck',[20.3,54.95],190],['flagw_radar_dish',[21.5,54.8],140],['flagw_airbase',[20.6,54.45],160]].forEach(([k,p,w],i)=>icon3(k,p,w,t,s.t0+.6+i*.4));if(t>s.t0+10.9)spies(t,s.t0+10.9,{gap:.1,L:96});});
+S('Possible, Lithuania signs the transit order',[30,52,4,4],X);
+S('The wild card, an incident in the air,',[18.0,55.0,7.8,8.2],(t,l,s)=>{liftKal(t,s.t0-2,{h:16});liftId('616',t,s.t0-2,NB,{h:6});mover('flagw_il20',[[19.8,55.2],[18.6,55.1],[17.4,55.0]],t,s.t0+.3,6,'#ff3b2f',{L:120});mover('flagw_fighter_jet',[[18.6,54.4],[18.3,54.85],[17.6,55.06]],t,s.t0+2.2,4,'#3d8bff',{L:80});if(t>s.t0+5.5){const [x,y]=pr([17.6,55.05]);ring9([17.6,55.05],90,t,s.t0+5.5,'#ffd23c',{w:6});}});
+S('Three signals to watch.',[30,52,4,4],X);
+S('Kaliningrad has always been Russia\'s most exposed outpost.',[21.0,55.0,6.4,7.0],(t,l,s)=>{balt(t,s.t0);liftId('428',t,s.t0+.2,NB,{h:6});spies(t,s.t0+.4,{gap:.1,L:96});ring9(P9.kal,140,t,s.t0+3.6,'#ff3b2f',{w:8});if(t>s.t0+4.4)tagLbl('THE FRONT LINE?',W/2,H-150,'#ff3b2f',A(t,s.t0+4.4,.3));});
+S('This story is moving fast.',[30,52,4,4],X);
