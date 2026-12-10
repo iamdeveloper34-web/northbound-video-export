@@ -43,6 +43,8 @@ r1  Repair work on the bridge — cranes, barges, workers (Russian Ministry of T
 r2  Marat Khusnullin, Deputy Prime Minister, 6 Dec 2026 or any recent bridge statement (government.ru official). 1 clip.
 r3  Trains on the bridge at low speed, single track (Grand Service Express / Russian Railways official). 1–2 clips.
 r4  Ukrainian Navy spokesman Dmytro Pletenchuk on the bridge / Kerch channel, Nov–Dec 2026 (Ukrainian Navy official). 1 clip.
+r6  Baltimore Key Bridge wreckage clearance, 2024 (U.S. Army Corps of Engineers / DVIDS) — I will download this myself.
+r7  Robert Brovdi, commander of Ukraine's Unmanned Systems Forces — any recent statement (official channel). 1 clip.
 r5  Large bridge-building equipment — pile drivers, floating cranes, span float-in (any official construction or ministry channel). 2 clips.
 
 ────────────────────────────────────────
@@ -88,5 +90,7 @@ SCREENSHOTS (full-page PNG) — search the headline, take the official or major 
  ss_atesh.png       Kyiv Independent — Atesh: repair crews on alert, 10 Dec 2026
  ss_channel.png     Maritime Executive — central span fell into the Kerch shipping channel, 24 Nov 2026
  ss_aljaz.png       Al Jazeera — Zelensky: ceasefire on the contact line "a very big compromise", 29 Nov 2026
+ ss_grekhov.png     Reuters / Moscow Times — Col. Gen. Yuri Grekhov arrested for bribery, 25 Nov 2026
+ ss_kyivind.png     Kyiv Independent, 1 Dec 2026 — Crimea "no longer an asset… now a liability"
  ss_nbc.png         Kyiv Post / NBC — Zelensky: "this bridge will not stay anyway", 21 Nov 2026
 (If a page doesn't open, skip it.)
