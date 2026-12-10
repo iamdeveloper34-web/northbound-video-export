@@ -23,7 +23,7 @@ const pr=ll=>P(ll);
 // ---------------- tiles ----------------
 const TILE={};let TLIST=[];
 function tileImg(z,x,y){return TILE[`${z}/${x}/${y}`];}
-function drawSat(shx,shy){ctx.fillStyle='#0a1422';ctx.fillRect(0,0,W,H);if(window.BRIGHT)ctx.filter='brightness(1.45) saturate(1.35) contrast(1.04)';
+function drawSat(shx,shy){ctx.fillStyle='#0a1422';ctx.fillRect(0,0,W,H);
   const tz=Math.min(13,Math.ceil(Z-1e-9));const f=2**(Z-tz);const [cx,cy]=[CX/2**(Z-tz),CY/2**(Z-tz)];const n=2**tz;
   const x0=Math.floor((cx-(W/2+40)/f)/256),x1=Math.floor((cx+(W/2+40)/f)/256),y0=Math.floor((cy-(H/2+40)/f)/256),y1=Math.floor((cy+(H/2+40)/f)/256);
   for(let X=x0;X<=x1;X++)for(let Y=y0;Y<=y1;Y++){if(Y<0||Y>=n)continue;let im=tileImg(tz,((X%n)+n)%n,Y);
@@ -32,7 +32,7 @@ function drawSat(shx,shy){ctx.fillStyle='#0a1422';ctx.fillRect(0,0,W,H);if(windo
       for(let up=1;up<=4&&!im;up++){const pz=tz-up;const px=Math.floor((((X%n)+n)%n)/2**up),py=Math.floor(Y/2**up);const pim=tileImg(pz,px,py);if(pim){const sub=256/2**up;const ox=((((X%n)+n)%n)%2**up)*sub,oy=(Y%2**up)*sub;ctx.drawImage(pim,ox,oy,sub,sub,sx,sy,s+1,s+1);im=1;}}
       continue;}
     ctx.drawImage(im,sx,sy,s+1,s+1);}
-  ctx.filter='none';
+  ctx.filter='none';if(window.BRIGHT){ctx.save();ctx.globalCompositeOperation='soft-light';ctx.fillStyle='rgba(255,255,255,.55)';ctx.fillRect(0,0,W,H);ctx.globalCompositeOperation='saturation';ctx.fillStyle='rgba(60,150,60,.18)';ctx.fillRect(0,0,W,H);ctx.restore();}
   // uniform deep-blue water (hides tile seams), BM style
   const MK=1-prog(Z,9.3,10.0);if(MK>0){ctx.save();ctx.globalAlpha=MK;ctx.beginPath();ctx.rect(-10,-10,W+20,H+20);for(const f of (Z>5.5?G10.concat(W50x):GEO.w50))path(f);ctx.fillStyle=window.BRIGHT?'rgba(28,66,104,.78)':'rgba(9,27,50,.84)';ctx.fill('evenodd');
   ctx.beginPath();for(const f of (Z>5.5?G10.concat(W50x):GEO.w50))path(f);ctx.strokeStyle='rgba(150,205,255,.28)';ctx.lineWidth=1.6;ctx.stroke();ctx.restore();}
@@ -157,7 +157,7 @@ window.ready=(async()=>{
   await Promise.all(list.map(k=>new Promise(res=>{const im=new Image();im.onload=()=>{TILE[k]=im;res();};im.onerror=()=>res();im.src=`tiles_b/${k}.jpg`;})));
   const bl=await fetch('bm.json').then(r=>r.json()).catch(()=>[]);
   await Promise.all(bl.map(k=>new Promise(res=>{const im=new Image();im.onload=()=>{BMT[k]=im;res();};im.onerror=()=>res();im.src=`bm/${k}.png`;})));
-  const al=['flag_ae','flag_at','flag_bg','flag_bh','flag_by','flag_cn','flag_co','flag_cz','flag_de','flag_dk','flag_ee','flag_eu','flag_fi','flag_fr','flag_gb','flag_hr','flag_hu','flag_ie','flag_il','flag_in','flag_iq','flag_ir','flag_it','flag_jp','flag_kp','flag_kw','flag_lt','flag_lv','flag_ly','flag_nato','flag_nb','flag_nl','flag_no','flag_om','flag_pk','flag_pl','flag_qa','flag_ro','flag_ru','flag_sa','flag_se','flag_si','flag_sk','flag_sy','flag_tr','flag_tw','flag_ua','flag_un','flag_us','flag_ye','flagw_airbase','flagw_awacs','flagw_border_checkpoint','flagw_car','flagw_cargo_ship','flagw_fighter_jet','flagw_geran3','flagw_il20','flagw_launcher_truck','flagw_radar_dish','flagw_rc135','flagw_warship'];
+  const al=['flag_ae','flag_at','flag_bg','flag_bh','flag_by','flag_cn','flag_co','flag_cz','flag_de','flag_dk','flag_ee','flag_eu','flag_fi','flag_fr','flag_gb','flag_hr','flag_hu','flag_ie','flag_il','flag_in','flag_iq','flag_ir','flag_it','flag_jp','flag_kp','flag_kw','flag_lt','flag_lv','flag_ly','flag_nato','flag_nb','flag_nl','flag_no','flag_om','flag_pk','flag_pl','flag_qa','flag_ro','flag_ru','flag_sa','flag_se','flag_si','flag_sk','flag_sy','flag_tr','flag_tw','flag_ua','flag_un','flag_us','flag_ye','flagw_airbase','flagw_awacs','flagw_border_checkpoint','flagw_car','flagw_cargo_ship','flagw_fighter_jet','flagw_geran3','flagw_il20','flagw_launcher_truck','flagw_radar_dish','flagw_rc135','flagw_warship','img_baltiysk','img_barrotb','img_burn10','img_duo','img_il20','img_kalcath','img_kyb','img_med','img_putin_w','img_rc135','img_sal','img_ss_barrot','img_ss_fake','img_ss_mod','img_ss_putin','img_ss_putin2','img_ss_rutte','img_ss_transit','img_ss_troops','ph_barrot','ph_burnham','ph_kaunas','ph_macron','ph_putin','ph_rutte'];
   await Promise.all(al.map(k=>new Promise(res=>{const im=new Image();im.onload=()=>{IMG[k]=im;res();};im.onerror=()=>res();im.src=`assets/${k}.${k.startsWith('flag')?'png':'jpg'}`;})));
   return Object.keys(TILE).length;})();
 </script>
