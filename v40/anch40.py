@@ -44,6 +44,7 @@ for i in range(len(tm)):
 tm[0]=0.0
 print('matched', len(known), 'of', len(ST))
 
+json.dump([[t[0] for t in ST],tm],open('tm.json','w'))
 # sentence starts
 SS = [round(tm[0], 3)]
 for i in range(1, len(ST)):
