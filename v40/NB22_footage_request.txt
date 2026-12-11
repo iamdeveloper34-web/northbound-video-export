@@ -1,0 +1,78 @@
+NB22 — FOOTAGE FILE (line by line)
+Topic: Ukraine's daytime strike on the Atlant Aero drone factory in Taganrog (9 Dec 2026), and Putin's answer aimed at Europe/NATO (10 Dec 2026)
+
+SAME STYLE AS NB17–NB21
+- Official sources only: governments, armed forces, ministries, security services, manufacturers' own channels.
+- No news-agency footage, no aggregator channels, no logos, no burned-in subtitles.
+- Nothing reused from NB12–NB21 (for the Putin 10 Dec press conference, send different parts than NB21 used).
+- Long videos are fine (I cut them). Add a small txt: file name → post link.
+- Send more action/B-roll clips than speeches.
+- Folder name in Drive: NB22
+
+────────────────────────────────────────
+HOOK — THE STRIKE IN BROAD DAYLIGHT
+────────────────────────────────────────
+h1  Ukrainian missile launch — Neptune or other cruise missile, daytime if possible (Ukrainian Navy / General Staff / Ukroboronprom official). 2–3 clips.
+h2  Ukrainian General Staff statement / post about the Taganrog strike, 10 Dec 2026 (General Staff official channel). 1 clip or screen recording.
+h3  Taganrog strike aftermath — smoke over the city, damaged buildings (Rostov region governor's official Telegram / Taganrog city administration official). 2–3 clips.
+h4  Air-raid siren / alert scenes in a Russian city (Russian official channels only; skip if none). 1 clip.
+
+────────────────────────────────────────
+PART 1 — THE FACTORY AND THE MOLNIYA DRONE
+────────────────────────────────────────
+f1  Molniya fixed-wing drone — launch, in flight (Russian MoD mil.ru official) or shot down/captured (Ukrainian Defence Forces official). 3 clips.
+f2  Orion strike drone (Russian MoD / Kronstadt official). 1 clip.
+f3  Russian drone production lines / workshops — any Russian drone factory (Russian MoD / Rostec official). 2 clips.
+f4  Ukrainian trench positions under drone threat; Ukrainian soldiers shooting down drones (Ukrainian Defence Forces / brigade official channels). 3 clips.
+f5  Taganrog city — wide shots, port on the Sea of Azov (Taganrog administration / Rostov region official). 2 clips.
+f6  Beriev aircraft plant, Taganrog (Rostec / UAC official). 1 clip.
+f7  Earlier strikes on Atlant Aero — Jan 2026 and April 2026 Neptune strike (Ukrainian General Staff / Ukrainian Navy official). 1 clip each if available.
+
+────────────────────────────────────────
+PART 2 — THE COST ON THE GROUND
+────────────────────────────────────────
+g1  Rostov governor Yuri Slyusar at the hospital / meeting, 9–10 Dec 2026 (governor's official Telegram). 1 clip.
+g2  Damaged apartment blocks, college building, burned cars in Taganrog (Russian official sources). 2 clips.
+g3  Day of mourning in Taganrog, 11 Dec 2026 — lowered flags, flowers (city administration official). 1 clip.
+g4  Chernihiv shopping centre strike, 9 Dec 2026 — rescuers, damage (Ukraine State Emergency Service DSNS / Chernihiv regional administration official). 2 clips.
+g5  Russian envoy Dmitry Polyansky at the OSCE Permanent Council, Vienna, 10 Dec 2026 (Russian mission to OSCE / OSCE official). 1 clip.
+
+────────────────────────────────────────
+PART 3 — PUTIN'S ANSWER: KALININGRAD AND NUCLEAR TALK
+────────────────────────────────────────
+k1  Putin year-end press conference, 10 Dec 2026 — parts about the "fake call", Kaliningrad, Hiroshima, "strategic initiative" (kremlin.ru). 2–3 clips (different parts from NB21).
+k2  Kaliningrad — Baltic Fleet ships, Baltiysk (Russian MoD mil.ru, CC BY 4.0). 2 clips (new ones, not NB21).
+k3  Iskander missile system — launch or on the move (Russian MoD mil.ru). 2 clips.
+k4  Russian strategic nuclear forces — Yars launch / missile on parade (Russian MoD mil.ru). 1–2 clips.
+k5  UK PM Andy Burnham (gov.uk official) and President Macron (elysee.fr official) — any recent clip. 1 clip each.
+
+────────────────────────────────────────
+PART 4 — EUROPE AND THE CLOSE
+────────────────────────────────────────
+e1  European air defence / weapons production for Ukraine — e.g. IRIS-T, missile factories (Diehl, MBDA, Rheinmetall official channels). 2–3 clips.
+e2  NATO troops in Poland / Lithuania near Kaliningrad (NATO / Polish Armed Forces / Lithuanian Armed Forces official). 2 clips.
+e3  Ukrainian long-range drones launching at night (Ukrainian MoD / Unmanned Systems Forces official). 2 clips.
+
+────────────────────────────────────────
+PNG ICONS (same style as NB21, name them flagw_*)
+────────────────────────────────────────
+ flagw_factory      factory building
+ flagw_drone        small fixed-wing attack drone (Molniya type)
+ flagw_cruise       cruise missile
+ flagw_iskander     missile launcher truck (reuse flagw_launcher_truck from NB21 if fine)
+ flagw_nuke         nuclear warning symbol
+ flagw_mall         shopping centre
+Flags: ua, ru, gb, fr, pl, lt — I already have them, no need to send.
+
+────────────────────────────────────────
+SCREENSHOTS (full-page PNG)
+────────────────────────────────────────
+ ss_genstaff.png  https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/
+ ss_governor.png  https://euromaidanpress.com/2026/12/10/a-russian-governor-named-only-a-trade-equipment-plant-ukraines-military-named-the-drone-factory-and-counted-three-workshops-gone/
+ ss_daytime.png   https://euromaidanpress.com/2026/12/09/missiles-hit-a-russian-drone-plant-170-km-from-the-front-line-during-a-working-day-ukrainian-monitors-say/
+ ss_mourning.png  https://tass.com/politics/2232135
+ ss_osce.png      https://tass.com/politics/2233253
+ ss_toll.png      https://www.irishtimes.com/world/europe/2026/12/09/ukrainian-attack-on-russian-city-of-taganrog-kills-eight-governor-says/
+ ss_putin.png     https://www.uniladtech.com/news/putin-nuclear-warning-fake-phone-call-786082-20261210
+ ss_wsj.png       https://www.realcleardefense.com/russia/links/putin-adding-weapons-to-natos-border-as-he-rattles-nuclear-saber-2026-12-11
+(If a page doesn't open, skip it.)
