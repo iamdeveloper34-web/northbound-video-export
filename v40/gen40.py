@@ -14,13 +14,13 @@ DUR={}
 try:
   for a,b,k,ph,c in json.load(open('tl.json'))['SH']: DUR[ph]=b-a
 except Exception: pass
-END={};USE={};END2={}
+END={};USE={};END2={};LATE=[False]
 BAD=set()
 POOL=[k for k in LEN if not k.startswith(('pu','pl','th','bm','ch','tm','ev','bf','mo','nl','nr','nd'))]
 FAM=lambda c:'|'.join(sorted([k for k in LEN if re.match(r'[a-z]+',k).group(0)==re.match(r'[a-z]+',c).group(0)],key=lambda k:-LEN[k]))
 def pick(ph,cands):
   d=DUR.get(ph,4)+0.12
-  rest=sorted(POOL,key=lambda k:-(LEN[k]-END.get(k,0.1)))
+  rest=sorted([k for k in POOL if LATE[0] or not k.startswith('x')],key=lambda k:-(LEN[k]-END.get(k,0.1)))
   fam=FAM(cands.split('|')[0]).split('|') if cands.split('|')[0] in LEN else []
   for k in cands.split('|')+fam+rest:
     if k not in LEN or k in BAD: continue
@@ -34,7 +34,7 @@ def pick(ph,cands):
 def q(p): return "'"+p.replace("'","\\'")+"'"
 WH=",{sx:[[0,'whoosh_long',-20]]}"
 CAP={}
-CAPS={'xb':'German Army Air Defence, Lüneburg, 7 Dec 2026 · Bundeswehr','xr':'Victory Day parade, Moscow, 9 May 2026 · Kremlin','hn':'Fixed-wing drone training, Germany, 2026 (illustrative) · U.S. Army / DVIDS','sb':'Drone training, Poland, 2026 (illustrative) · U.S. Army / DVIDS','cn':'Drone training, Latvia, 2026 (illustrative) · DVIDS','lt':"Lithuanian Riflemen's Union exercise, 2026 · DVIDS",'ft':'Allied drone tests, Project Flytrap 5.0, 2026 (illustrative) · DVIDS','cu':'Counter-drone course, Poland (illustrative) · DVIDS','nl':'Long Neptune night launch, Nov 2025 · Office of the President of Ukraine','nr':'Neptune strike aftermath, Rostov Oblast, 13 Nov 2026 · Ukrainian Navy','th':'Gov. Slyusar at Taganrog hospital, 9 Dec 2026 · Rostov Region Governor','ev':'EMERCOM medical evacuation, 11 Dec 2026 · EMERCOM of Russia','mo':'Molniya-2 drones · Russian Ministry of Defence','ad2':'Anti-drone fire group, 10 Dec 2026 · State Border Guard Service of Ukraine','ad3':'MANPADS vs Geran drone, 11 Dec 2026 · Ukrainian Ground Forces','ad4':'MANPADS vs Geran drone, 11 Dec 2026 · Ukrainian Ground Forces','ad6':'MANPADS team, 7 Dec 2026 · National Guard of Ukraine','ad7':'Gepard vs Geran drone, Dec 2026 · Armed Forces of Ukraine','pu':'Year-end press conference, 10 Dec 2026 · kremlin.ru','ch1':'Chernihiv, 9 Dec 2026 · Ministry of Internal Affairs of Ukraine','ch2':'Chernihiv, 9 Dec 2026 · Ministry of Internal Affairs of Ukraine','ch3':'Chernihiv, 9 Dec 2026 · Ministry of Internal Affairs of Ukraine','ch4':'Chernihiv, 9 Dec 2026 · Ministry of Internal Affairs of Ukraine','ch5':'Chernihiv, 9 Dec 2026 · Office of the President of Ukraine','ch6':'Chernihiv, 9 Dec 2026 · National Police of Ukraine','ch7':'Chernihiv, 9 Dec 2026 · National Police of Ukraine','tm1':'Taganrog, 11 Dec 2026 · Supernova+ (Telegram)','tm2':'Taganrog, 11 Dec 2026 · Supernova+ (Telegram)','tm3':'Taganrog, 10 Dec 2026 · Astra (Telegram)','tm4':'Across from the plant, 9 Dec 2026 · Astra (Telegram)','tm5':'Across from the plant, 9 Dec 2026 · Astra (Telegram)','tm6':'Plant territory, 11 Dec 2026 · Exilenova+ (Telegram)','bf':'Baltiysk, 5 Dec 2026 · Vesti Kaliningrad','nd':'Night drone launch, 28 Nov 2026 · Unmanned Systems Forces of Ukraine','pl':'Dmitry Polyansky, Vienna, 8 Dec 2026 · Russian Mission to the OSCE','bm':'Berlin, 19 Nov 2026 · © European Union','pd':'Emergency drill, Poland, 2025 (archive) · U.S. Army / DVIDS'}
+CAPS={'ch':'Chernihiv, 9 Dec 2026 · National Police of Ukraine','xb':'German Army Air Defence, Lüneburg, 7 Dec 2026 · Bundeswehr','xr':'Victory Day parade, Moscow, 9 May 2026 · Kremlin','hn':'Fixed-wing drone training, Germany, 2026 (illustrative) · U.S. Army / DVIDS','sb':'Drone training, Poland, 2026 (illustrative) · U.S. Army / DVIDS','cn':'Drone training, Latvia, 2026 (illustrative) · DVIDS','lt':"Lithuanian Riflemen's Union exercise, 2026 · DVIDS",'ft':'Allied drone tests, Project Flytrap 5.0, 2026 (illustrative) · DVIDS','cu':'Counter-drone course, Poland (illustrative) · DVIDS','nl':'Long Neptune night launch, Nov 2025 · Office of the President of Ukraine','nr':'Neptune strike aftermath, Rostov Oblast, 13 Nov 2026 · Ukrainian Navy','th':'Gov. Slyusar at Taganrog hospital, 9 Dec 2026 · Rostov Region Governor','ev':'EMERCOM medical evacuation, 11 Dec 2026 · EMERCOM of Russia','mo':'Molniya-2 drones · Russian Ministry of Defence','ad2':'Anti-drone fire group, 10 Dec 2026 · State Border Guard Service of Ukraine','ad3':'MANPADS vs Geran drone, 11 Dec 2026 · Ukrainian Ground Forces','ad4':'MANPADS vs Geran drone, 11 Dec 2026 · Ukrainian Ground Forces','ad6':'MANPADS team, 7 Dec 2026 · National Guard of Ukraine','ad7':'Gepard vs Geran drone, Dec 2026 · Armed Forces of Ukraine','pu':'Year-end press conference, 10 Dec 2026 · kremlin.ru','ch1':'Chernihiv, 9 Dec 2026 · Ministry of Internal Affairs of Ukraine','ch2':'Chernihiv, 9 Dec 2026 · Ministry of Internal Affairs of Ukraine','ch3':'Chernihiv, 9 Dec 2026 · Ministry of Internal Affairs of Ukraine','ch4':'Chernihiv, 9 Dec 2026 · Ministry of Internal Affairs of Ukraine','ch5':'Chernihiv, 9 Dec 2026 · Office of the President of Ukraine','ch6':'Chernihiv, 9 Dec 2026 · National Police of Ukraine','ch7':'Chernihiv, 9 Dec 2026 · National Police of Ukraine','tm1':'Taganrog, 11 Dec 2026 · Supernova+ (Telegram)','tm2':'Taganrog, 11 Dec 2026 · Supernova+ (Telegram)','tm3':'Taganrog, 10 Dec 2026 · Astra (Telegram)','tm4':'Across from the plant, 9 Dec 2026 · Astra (Telegram)','tm5':'Across from the plant, 9 Dec 2026 · Astra (Telegram)','tm6':'Plant territory, 11 Dec 2026 · Exilenova+ (Telegram)','bf':'Baltiysk, 5 Dec 2026 · Vesti Kaliningrad','nd':'Night drone launch, 28 Nov 2026 · Unmanned Systems Forces of Ukraine','pl':'Dmitry Polyansky, Vienna, 8 Dec 2026 · Russian Mission to the OSCE','bm':'Berlin, 19 Nov 2026 · © European Union','pd':'Emergency drill, Poland, 2025 (archive) · U.S. Army / DVIDS'}
 def cap(k):
   if k in CAPS: return CAPS[k]
   return CAPS[k[:2]] if k[:2] in CAPS else CAPS[re.match(r'[a-z]+',k).group(0)]
@@ -81,11 +81,13 @@ def spdur(n):
 for n,e in enumerate(ENT):
   if e[0]=='B': DUR[e[1]]=spdur(n)
 for n,e in enumerate(ENT):
+  if e[1].startswith('Because on December 10th'): LATE[0]=True
   if e[0]!='B': OUT.append(e[2]);continue
   _,ph,c,extra,wh=e;d=DUR.get(ph,4);c0=c.split('|')[0];L=LEN.get(c0,0)-END.get(c0,0.1)
   i=pos[n];j=next((pos[m] for m in range(n+1,len(ENT)) if pos[m] is not None),None)
   if d>max(L,3.0)+0.1 and d>3.8 and i is not None and j is not None and j-i>=6:
     mid=i+(j-i)//2;ph2=' '.join(SCRIPT[mid:mid+4]).replace('"','')
+    DUR[ph]=d/2+0.3;DUR[ph2]=d/2+0.3
     emitB(ph,c,extra,wh);emitB(ph2,FAM(c0),None,False)
   else: emitB(ph,c,extra,wh)
 print('unused maps',list(MAPS.keys()))
