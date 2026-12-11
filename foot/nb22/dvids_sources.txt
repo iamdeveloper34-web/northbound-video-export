@@ -5,3 +5,18 @@ cn1,cn4–cn6  https://www.dvidshub.net/video/1009060  Canadian troops drone ski
 lt1–lt5  https://www.dvidshub.net/video/1010849  Lithuanian Riflemen's Union validation exercise, June 2026 (DVIDS)
 ft1,ft2,ft4–ft7  https://www.dvidshub.net/video/1008430  Project Flytrap 5.0 allied drone tests, 2026 (DVIDS)
 cu1–cu6  https://www.dvidshub.net/video/987186  C-UAS T3 course DV day, Poland 2025 (DVIDS)
+
+Official clips from the owner's pack (raw/z3, README has all links)
+nl1        Long Neptune night launch, 14 Nov 2025 — President of Ukraine (t.me/V_Zelenskiy_official/16883)
+nr1,nr2    Neptune strike aftermath, Rostov Oblast, 13 Nov 2026 — Ukrainian Navy
+th1–th3    Gov. Slyusar at Taganrog hospital, 9 Dec 2026 — t.me/Yuri_Slusar/8162
+ev1–ev4    EMERCOM Il-76 medical evacuation, 11 Dec 2026 — t.me/Yuri_Slusar/8171
+mo1–mo8    Molniya-2 drones — Russian Ministry of Defence (t.me/mod_russia/69686, mod_russia_en/30852, /30525)
+ad2        DPSU "Shkval" fire groups vs Shaheds, 10 Dec 2026 — State Border Guard Service of Ukraine
+ad3,ad4    Presidential Brigade MANPADS vs Geran-4, 11 Dec 2026 — Ukrainian Ground Forces
+ad6        Spartan Brigade MANPADS, 7 Dec 2026 — National Guard of Ukraine
+ad7        Gepard vs Geran-4, 9–10 Dec 2026 — 12th Army Corps
+pu1–pu7    Putin year-end press conference, 10 Dec 2026 — kremlin.ru (CC BY 4.0)
+ch1–ch4    Chernihiv shopping centre rescue, 9 Dec 2026 — Ministry of Internal Affairs / DSNS of Ukraine
+ch5        Chernihiv, 9 Dec 2026 — Office of the President of Ukraine
+ch6,ch7    Chernihiv, 9 Dec 2026 — National Police of Ukraine
