@@ -1,0 +1,71 @@
+NB23 — FOOTAGE FILE (line by line)
+Topic: Kyiv car bomb kills Brig. Gen. Sirchenko (11 Dec) · Zaporizhzhia bus strikes · Trump–Putin call & holiday truce · ~600 drones toward Moscow · US shutdown averted · EU 22nd sanctions package
+
+SAME RULES AS NB22
+- Official sources first (governments, armed forces, police, emergency services, EU/US official channels).
+- Monitoring/Telegram clips are OK if official ones don't exist — add the channel name so I can credit it.
+- No news-agency logos, no burned-in subtitles if possible. Long videos are fine, I cut.
+- Add a small txt: file name → post link.
+- Folder name in Drive: NB23 (keep it "Anyone with the link").
+
+────────────────────────────────────────
+HOOK + PART 1 — THE KYIV CAR BOMB (11 Dec)
+────────────────────────────────────────
+k1  Explosion site on Velyka Zhytomyrska St, Kyiv — burned car, shattered windows, police tape (National Police of Ukraine / Kyiv City Police / SBU / Kyiv City Administration official). 3–4 clips.
+k2  Police and investigators working at the scene (National Police / Prosecutor General's Office official). 2 clips.
+k3  Brig. Gen. Serhii Sirchenko — official photo or memorial post (Armed Forces / Ministry of Defence of Ukraine official). 1 photo.
+k4  SBU statement / video on the attack and the agent networks (SBU official). 1 clip or screen recording.
+k5  Zelensky speaking about the attack and the suspect, 11–12 Dec (president.gov.ua — NOTE: CC BY-NC-ND licence, keep to 1 short clip). 1 clip.
+k6  Ukraine–Poland border crossing (State Border Guard Service of Ukraine / Polish Border Guard official). 2 clips.
+k7  Central Kyiv street B-roll — embassies / business district, daytime (Kyiv City Administration official). 2 clips.
+
+────────────────────────────────────────
+PART 2 — ZAPORIZHZHIA BUSES (11 Dec)
+────────────────────────────────────────
+z1  Destroyed minibus and city bus, rescuers at the scene (State Emergency Service DSNS / Zaporizhzhia Regional Military Administration — Ivan Fedorov official). 3–4 clips.
+z2  Ambulances / wounded being helped (DSNS / regional administration official). 1–2 clips.
+
+────────────────────────────────────────
+PART 3 — THE TRUMP–PUTIN CALL & HOLIDAY TRUCE
+────────────────────────────────────────
+t1  Kremlin — Putin at the Presidential Human Rights Council meeting, 11–12 Dec (kremlin.ru). 2 clips.
+t2  Yuri Ushakov briefing journalists about the call, 11 Dec (kremlin.ru or official Kremlin pool). 1 clip.
+t3  Trump speaking about the call / holiday ceasefires, 11 Dec (White House official YouTube / X). 1–2 clips.
+t4  Previous prisoner exchange footage — buses, soldiers returning home (Coordination HQ for POWs of Ukraine / Ukrainian Ombudsman official). 2–3 clips.
+t5  Zelensky reacting to the holiday truce (president.gov.ua — 1 short clip only). 1 clip.
+
+────────────────────────────────────────
+PART 4 — DRONES TOWARD MOSCOW & STRIKES IN RUSSIA (11–12 Dec)
+────────────────────────────────────────
+d1  Air defence firing over Moscow region at night / drone interceptions (Russian Ministry of Defence or Moscow city official; monitoring channels OK with name). 2–3 clips.
+d2  Moscow airports — departure boards / delays Vnukovo, Domodedovo, Zhukovsky (airport official channels / Rosaviatsia). 1–2 clips.
+d3  Ust-Luga (Novatek) fire after the strike (General Staff of Ukraine; monitoring channels OK with name). 2 clips.
+d4  Bolkhov semiconductor plant / Oryol strike (monitoring channels with name). 1–2 clips.
+d5  Ukrainian long-range drones launching at night (Unmanned Systems Forces / Ukrainian MoD official). 2 clips.
+
+────────────────────────────────────────
+PART 5 — WASHINGTON & BRUSSELS (11 Dec)
+────────────────────────────────────────
+w1  U.S. Capitol / Senate vote, 11 Dec (senate.gov / Senate Recording Studio / official YouTube). 2 clips.
+w2  EU — ambassadors / Council building / von der Leyen on the 22nd package (EC Audiovisual Service, © European Union). 2–3 clips.
+(Capitol and Pentagon exterior B-roll: I can reuse DVIDS clips from NB20 if needed.)
+
+────────────────────────────────────────
+STILLS / SCREENSHOTS (full-page PNG)
+────────────────────────────────────────
+ ss_euronews.png   https://www.euronews.com/2026/12/11/four-killed-after-car-explodes-in-kyiv-city-centre-authorities-say
+ ss_poland.png     https://tvpworld.com/97008427/kyiv-car-bombing-suspect-escaped-through-poland-and-belarus
+ ss_owner.png      https://censor.net/en/news/4038353/car-bomb-attack-targeting-military-personnel-in-kyiv-owner-of-suv-turned-out-to-be-native-of
+ ss_buses.png      https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/
+ ss_truce.png      https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/
+ ss_drones.png     https://abc7news.com/post/ukraine-launches-600-drones-moscow-major-barrage-mayor-says/19687840/
+ ss_senate.png     https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote
+ ss_eu22.png       https://www.eunews.it/en/2026/12/11/eu-ambassadors-give-the-go-ahead-to-the-22nd-package-of-sanctions-against-moscow/
+(If a page doesn't open, skip it.)
+
+PNG ICONS — already have from NB21/NB22 (drone, cruise, factory, warship, airbase). New ones needed:
+ flagw_car     car (reuse NB21 if fine)
+ flagw_bus     city bus
+ flagw_phone   telephone handset (for the Trump–Putin call)
+ flagw_plane   airliner (for Moscow airports)
+ flagw_refinery oil refinery
