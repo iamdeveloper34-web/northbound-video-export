@@ -51,7 +51,7 @@ for i in range(1, len(ST)):
     if re.search(r'[.?!:]["”]?$', ST[i - 1][2]):
         SS.append(round(tm[i], 3))
 
-body = open('body41.js').read()
+body = open('body43.js').read()
 phr_seq = re.findall(r"^\s*[SBF]\('((?:[^'\\]|\\.)+)'", body, re.M)
 phr_at = re.findall(r"at\('((?:[^'\\]|\\.)+)'\)", body)
 low = [t[0] for t in ST]
