@@ -1,0 +1,61 @@
+TERRAFILE 02 — FOOTAGE FILE (line by line)
+Topic: Ukraine's strikes on Russia's Baltic oil port Ust-Luga (Novatek complex) — and the stray drones in Estonia, Latvia, Lithuania and Finland
+
+SAME RULES AS TF01 / NB23
+- Official sources first (armed forces, ministries, security services, governments, NATO).
+- Monitoring/Telegram clips OK if nothing official exists — put the channel name in the file name.
+- No news-agency logos if possible. Long videos fine, I cut.
+- Add a small txt: file name → post link.
+- Folder name in Drive: TF02 (keep "Anyone with the link").
+
+────────────────────────────────────────
+HOOK — 11 DEC, UST-LUGA BURNS
+────────────────────────────────────────
+h1  Ust-Luga fire, 11 Dec 2026 — night video of the port burning (General Staff of Ukraine / SBU; monitoring channels like Astra / Exilenova+ with name). 3 clips.
+h2  Leningrad region governor Drozdenko post / statement, 11 Dec (official Telegram — screen recording or photo). 1.
+h3  Ukrainian long-range drones launching at night (Unmanned Systems Forces / SBU / HUR official). 3 clips.
+
+────────────────────────────────────────
+PART 1 — WHAT UST-LUGA IS
+────────────────────────────────────────
+p1  Ust-Luga port — wide shots, terminals, tankers loading (Novatek official / Ust-Luga port / Russian Ministry of Transport official). 3–4 clips.
+p2  Oil tankers at sea in the Baltic / Gulf of Finland (official or archive). 2 clips.
+p3  Primorsk oil port (official or archive). 1–2 clips.
+
+────────────────────────────────────────
+PART 2 — THE STRIKES (MAR, AUG, SEP, NOV 2026)
+────────────────────────────────────────
+s1  Ust-Luga strikes in March 2026 — fires, smoke (General Staff / SBU / monitoring with name). 2–3 clips.
+s2  Ust-Luga strike 11 Nov 2026 — burning tanks, loading berth (General Staff / SBU / monitoring). 3 clips.
+s3  Satellite image of the fire at Ust-Luga (NASA FIRMS / Copernicus / Maxar via official post). 1–2 images.
+
+────────────────────────────────────────
+PART 3 — STRAY DRONES IN NATO COUNTRIES
+────────────────────────────────────────
+n1  Estonia — Auvere power station (Eesti Energia / Estonian government official). 1 clip or photo.
+n2  Finland — Kouvola drone, police / Defence Forces (Finnish Police / Puolustusvoimat official), March 2026. 1–2.
+n3  Latvia — Rēzekne oil storage after drone, May 2026 (Latvian State Police / NBS Latvia official). 1–2.
+n4  NATO Baltic Air Policing — F-16 / Rafale / Eurofighter scramble (NATO AIRCOM / Baltic Air Policing official). 3 clips.
+n5  Vilnius airport closed / alert (Lithuanian Airports / LRT official). 1 clip.
+n6  Sparta II cargo ship in the Gulf of Finland, Nov 2026 (Finnish Border Guard / Coast Guard official). 1–2 clips.
+n7  Estonia–Russia border at Narva — closed crossing, Dec 2026 (Estonian Police and Border Guard official). 2 clips.
+n8  Russian electronic-warfare systems (Russian MoD official). 1–2 clips.
+
+────────────────────────────────────────
+PART 4 — THE CLOSE
+────────────────────────────────────────
+c1  Akron chemical plant fire, Veliky Novgorod, 11 Dec (monitoring with name). 1 clip.
+c2  Baltic / Nordic leaders or foreign ministers (official government channels) — any 2026 meeting. 1–2 clips.
+
+────────────────────────────────────────
+STILLS / SCREENSHOTS (full-page PNG)
+────────────────────────────────────────
+ ss_meduza.png    https://meduza.io/en/news/2026/12/11/ukrainian-drones-strike-russia-s-ust-luga-port-again-a-chemical-plant-in-veliky-novgorod-catches-fire
+ ss_armyinform.png https://armyinform.com.ua/en/2026/11/12/from-storage-tanks-to-tankers-how-ukraine-is-weakening-russias-oil-exports-by-striking-ust-luga/
+ ss_nv.png        https://english.nv.ua/russian-war/osint-reports-fires-at-novatek-s-ust-luga-terminal-after-drone-attack-50658316.html
+ ss_estonia.png   https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia
+ (Plus any official post about: Romanian F-16 shoot-down over Estonia 19 May; Finland PM Orpo on Sparta II.)
+
+PNG ICONS — already have: drone, cruise, refinery, warship, cargo_ship, fighter_jet, radar_dish, factory. New ones needed:
+ flagw_tanker   oil tanker
+ flagw_jammer   electronic-warfare truck / antenna
