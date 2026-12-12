@@ -26,7 +26,9 @@ And the numbers that followed were dramatic. According to analysts at the Kyiv S
 
 The same researchers estimated that the spring campaign cost Russia about one point seven six billion dollars in lost oil export revenue. Not destroyed equipment. Lost sales.
 
-Then Ukraine came back. The Novatek terminal was hit again on August 14th. And on the night of November 11th came one of the heaviest strikes yet.
+Then Ukraine came back. The Novatek terminal was hit again on August 14th. At the start of September, Ukraine's military intelligence said it had struck the Novatek complex once more, and the General Staff later released details of a fire at the facility.
+
+Think about what that means for the people running the port. Every repair crew knows the next attack could come before the work is finished. Every tanker captain knows the loading berth might be the target. And every insurer pricing a voyage out of the Baltic has to factor that in. And on the night of November 11th came one of the heaviest strikes yet.
 
 Ukraine's General Staff said its forces hit five oil product storage tanks with a combined capacity of one hundred and fifty thousand cubic metres, a hydrocracking unit, a pumping station and a tanker loading berth. Ukraine's security service, the SBU, said its drones hit the oil loading stands and the tank park. The regional governor said three workers were injured and an electrical substation was shut down.
 
@@ -46,15 +48,23 @@ And Russia has filled that border region with electronic warfare. Jammers that s
 
 So some of those drones do not end up where they were aimed.
 
+Imagine a drone that has been flying for hours, low and slow, through the night. Suddenly its navigation signal is jammed. It no longer knows exactly where it is. It keeps flying, still carrying its warhead, until the fuel runs out or it hits something. And the nearest land, in many cases, belongs to a NATO country.
+
 This is where the story gets difficult.
 
 In March, a Ukrainian drone crashed in Lithuania. Two days later, drones came down in Latvia and Estonia. One of them hit the chimney of the Auvere power station in Estonia. Nobody was hurt, but it was a Ukrainian military drone striking infrastructure inside a NATO country.
 
 On March 29th, two drones fell near Kouvola in Finland. One was identified as a Ukrainian model. Police later said it was carrying an unexploded warhead, and it was destroyed in a controlled detonation. Ukraine apologised, said it had not sent any drones toward Finland, and blamed Russian interference.
 
+And Ust-Luga was not the only target. On May 3rd, as Ukraine attacked Primorsk, a drone was spotted near Virolahti in Finland, before it turned back toward Russia. In April, the foreign ministers of Estonia, Latvia and Lithuania had already issued a joint statement rejecting Russian claims that their airspace was being used for Ukrainian attacks.
+
 In May, it got worse. A stray drone exploded at an oil storage facility in Rēzekne, in Latvia, damaging four empty tanks. Latvia's defence minister resigned, and the crisis that followed helped bring down the government.
 
 Twelve days later, on May 19th, a Romanian F-16 flying NATO's Baltic air policing mission shot down a suspected Ukrainian drone over Estonia. It was the first time NATO had shot down a drone over Estonian territory.
+
+The next day, an air alert suspended flights at Vilnius Airport in Lithuania, and lawmakers in the Lithuanian parliament had to take shelter underground. In June, a French Rafale shot down a drone over Latvia, which Latvia said had been pushed in from Russia by electronic warfare. In August, an Italian Eurofighter shot down another foreign drone over eastern Latvia.
+
+For people living in these small countries, this is no longer a war happening somewhere else. It is a war whose drones sometimes fall into their lakes, their fields and their towns.
 
 Then came November 11th. During the Ust-Luga strike, air raid alerts went off across all three Baltic states. NATO jets were scrambled. Lithuania temporarily closed the airports in Vilnius and Kaunas.
 
@@ -78,7 +88,13 @@ There is also a political cost. One Baltic government has already fallen in the 
 
 But look at who is actually being blamed. Not Kyiv. The governments closest to the danger keep pointing at Russia, and at the jammers Russia has placed along their borders. For now, their message is clear. Ukraine has the right to defend itself, and Russia is responsible for the war that is spilling over.
 
+Ukraine, for its part, says it is not aiming anywhere near NATO. Its drones are sent at Russian targets, and when they stray, Kyiv points to Russia's jammers. After the incident in Finland, Ukraine apologised publicly. That matters, because the partnership between Ukraine and its Baltic neighbours is built on trust, and both sides know it.
+
 And Ukraine is not slowing down. On the same night as the latest Ust-Luga strike, monitoring channels reported a fire at the Akron chemical plant in Veliky Novgorod, which produces ammonium nitrate, a key ingredient in explosives. Days before, Ukraine hit a drone factory in Taganrog in broad daylight. The long-range campaign is not a single raid. It is a system.
+
+Russia, for its part, now has to defend this coast too. On December 11th alone, the Leningrad region's governor reported sixty-nine drones shot down over his territory. But air defence is expensive, and every system protecting an oil port in the Baltic is a system that is not protecting a refinery somewhere else, or a front-line position in Ukraine.
+
+That is the quiet logic behind these strikes. Ukraine does not need to destroy Ust-Luga completely. It only needs to make it expensive, unreliable and dangerous to run. Every pause in loadings, every damaged tank, every rerouted tanker eats into the money that keeps Russia's war machine moving.
 
 So where does this leave us?
 
