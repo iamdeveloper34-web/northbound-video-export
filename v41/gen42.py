@@ -14,13 +14,13 @@ DUR={}
 try:
   for a,b,k,ph,c in json.load(open('tl.json'))['SH']: DUR[ph]=b-a
 except Exception: pass
-END={};USE={};END2={};LATE=[True]
+END={};USE={};END2={};LATE=[False]
 BAD=set()
 POOL=[k for k in LEN if not k.startswith(('pu','pt','zt','ev','sn','pl'))]
 FAM=lambda c:'|'.join(sorted([k for k in LEN if re.match(r'[a-z]+',k).group(0)==re.match(r'[a-z]+',c).group(0)],key=lambda k:-LEN[k]))
 def pick(ph,cands):
   d=DUR.get(ph,4)+0.12
-  rest=sorted([k for k in POOL if LATE[0] or not k.startswith('x')],key=lambda k:-(LEN[k]-END.get(k,0.1)))
+  rest=sorted([k for k in POOL if LATE[0] or not k.startswith(('xcap','xec'))],key=lambda k:-(LEN[k]-END.get(k,0.1)))
   fam=FAM(cands.split('|')[0]).split('|') if cands.split('|')[0] in LEN else []
   for k in cands.split('|')+fam+rest:
     if k not in LEN or k in BAD: continue
@@ -30,7 +30,7 @@ def pick(ph,cands):
     if k not in LEN: continue
     e=END2.get(k,0.1)
     if LEN[k]-e>=d+0.05: END2[k]=e+d+0.2;return k,round(e,2)
-  print('NOCLIP',ph,file=sys.stderr);k=max(POOL,key=lambda k:LEN[k]-USE.get(k,0)*99);USE[k]=USE.get(k,0)+1;return k,0.1
+  print('NOCLIP',ph,file=sys.stderr);k=max([k for k in POOL if LATE[0] or not k.startswith(('xcap','xec'))],key=lambda k:LEN[k]-USE.get(k,0)*99);USE[k]=USE.get(k,0)+1;return k,0.1
 def q(p): return "'"+p.replace("'","\\'")+"'"
 WH=",{sx:[[0,'whoosh_long',-20]]}"
 CAP={}
@@ -81,7 +81,7 @@ def spdur(n):
 for n,e in enumerate(ENT):
   if e[0]=='B': DUR[e[1]]=spdur(n)
 for n,e in enumerate(ENT):
-  pass
+  if e[1].startswith('Step back from the front line'): LATE[0]=True
   if e[0]!='B': OUT.append(e[2]);continue
   _,ph,c,extra,wh=e;d=DUR.get(ph,4);c0=c.split('|')[0];L=LEN.get(c0,0)-END.get(c0,0.1)
   i=pos[n];j=next((pos[m] for m in range(n+1,len(ENT)) if pos[m] is not None),None)
