@@ -1,0 +1,68 @@
+NB24 — FOOTAGE FILE (line by line)
+Title: Ukraine Hits Deep Inside Russia — Then Japan Deploys Hypersonic Missiles
+Topic: OKB-Planeta strike, Veliky Novgorod (11–12 Dec) · Azot, Tula · 105 Shaheds overnight (13 Dec) · Prva Iskra blast, Serbia + Zastava TERVO fire (12 Dec) · Norway PST anti-sabotage unit · Germany recruitment · Lukashenko decree · Japan Type-25 hypersonics, Hokkaido
+
+SAME RULES AS NB23
+- Official sources first (governments, armed forces, police, emergency services, official channels).
+- Monitoring/Telegram clips are OK if official ones don't exist — add the channel name so I can credit it.
+- No news-agency logos, no burned-in subtitles if possible. Long videos are fine, I cut.
+- Add a small txt: file name → post link.
+- Folder name in Drive: NB24 (keep it "Anyone with the link").
+
+────────────────────────────────────────
+PART 1 — STRIKES DEEP INSIDE RUSSIA (11–12 Dec)
+────────────────────────────────────────
+r1  Veliky Novgorod — explosions / fire at OKB-Planeta plant, night of 11–12 Dec (General Staff of Ukraine; monitoring channels OK with name, e.g. Exilenova+, ASTRA). 2–3 clips.
+r2  Novomoskovsk, Tula region — Azot chemical plant fire (monitoring channels with name). 1–2 clips.
+r3  Ukrainian long-range drones / missiles launching at night (Unmanned Systems Forces / Ukrainian MoD / General Staff official). 2–3 clips.
+r4  Iskander launch and Kinzhal / MiG-31K B-roll — what the factory's electronics go into (Russian Ministry of Defence official, labelled archive). 2 clips.
+r5  Occupied Zaporizhzhia / Crimea: empty night streets, Sevastopol air defence (Russian-installed authorities' or monitoring channels with name). 1–2 clips.
+r6  Kostyantynivka / Orikhiv front — Ukrainian brigades' official videos (3rd Assault, 93rd, etc. official channels). 2 clips.
+
+────────────────────────────────────────
+PART 2 — RUSSIA'S 105 SHAHEDS (night of 12–13 Dec)
+────────────────────────────────────────
+s1  Ukrainian air defence / mobile fire groups shooting down drones at night (Air Force of Ukraine / Ukrainian MoD official). 2–3 clips.
+s2  Jet-powered Shahed (Geran-3) footage or wreckage (Air Force of Ukraine / Ukrainian MoD / SBU official). 1–2 clips.
+s3  Damage + rescuers in Dnipropetrovsk / Kherson regions, 13 Dec (State Emergency Service DSNS / regional administrations official). 2–3 clips.
+
+────────────────────────────────────────
+PART 3 — SERBIA: PRVA ISKRA BLAST + ZASTAVA FIRE (12 Dec)
+────────────────────────────────────────
+e1  Prva Iskra, Barič — explosion, fire, smoke over the town (Serbian Ministry of Interior MUP / Ministry of Defence / Government of Serbia official; local station OK if no logo). 3–4 clips.
+e2  Damage in Barič — broken windows, emergency services, evacuations (MUP Srbije / Serbian government official). 2–3 clips.
+e3  Satellite image of the plant before/after (only if openly licensed or official). 1–2 images.
+e4  Zastava TERVO, Kragujevac — the fire (Serbian MoD / MUP official). 1–2 clips.
+e5  Acting Defence Minister Bratislav Gašić speaking about sabotage (Ministry of Defence of Serbia official). 1 clip.
+
+────────────────────────────────────────
+PART 4 — NORWAY, GERMANY, BELARUS
+────────────────────────────────────────
+n1  PST (Norwegian Police Security Service) press conference / Inger Haugland (PST official or regjeringen.no). 1–2 clips.
+n2  Norwegian critical sites B-roll — oil/gas platforms, ports, Arctic coast (Equinor / Norwegian Armed Forces Forsvaret official). 2–3 clips.
+n3  Bundeswehr recruits training / new units (Bundeswehr official YouTube). 2–3 clips.
+n4  Lukashenko signing / Belarus–Russia joint military logistics, exercises (president.gov.by or Belarus MoD official). 1–2 clips.
+
+────────────────────────────────────────
+PART 5 — JAPAN'S HYPERSONICS ON HOKKAIDO
+────────────────────────────────────────
+j1  Type-25 HVGP launcher / hypersonic glide vehicle test footage (Japan Ministry of Defense / ATLA / JGSDF official YouTube). 2–3 clips.
+j2  Camp Kamifurano, Hokkaido — launchers arriving / unit ceremony (JGSDF official). 1–2 clips.
+j3  Hokkaido coast and the Kuril Islands / Kunashir (Japan MoD or government official). 1–2 clips.
+j4  Russian Foreign Ministry briefing — Maria Zakharova on Japan's missiles (mid.ru official). 1 short clip.
+j5  Russian forces on the Kuril Islands — coastal missile systems Bastion/Bal (Russian MoD official, archive). 1–2 clips.
+
+────────────────────────────────────────
+STILLS / SCREENSHOTS (full-page PNG, real pages only — no composites)
+────────────────────────────────────────
+ ss_planeta.png    https://www.pravda.com.ua/eng/news/2026/12/12/8067447/
+ ss_planeta2.png   https://english.nv.ua/nation/ukraine-confirms-strike-on-novgorod-plant-making-electronics-for-iskanders-50667531.html
+ ss_shaheds.png    https://www.ukrinform.net/rubric-ato/4194676-air-defenses-down-80-drones-as-russia-attacks-ukraine-overnight.html
+ ss_serbia.png     https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations
+ ss_sabotage.png   https://www.kyivpost.com/post/92794
+ ss_norway.png     https://swedenherald.com/article/norways-security-service-establishes-anti-sabotage-unit
+ ss_japan.png      https://news.usni.org/2026/12/10/japan-deploys-long-range-hyper-velocity-weapon-near-russian-islands
+ ss_russiajp.png   https://thedefensepost.com/2026/12/09/russia-countermeasures-japan-missiles/
+ ss_belarus.png    https://charter97.org/en/news/2026/12/12/708660/
+ + General Staff of Ukraine post on the OKB-Planeta strike (Telegram/Facebook screenshot).
+ + Russian Foreign Ministry statement on Japan's missiles (mid.ru screenshot).
