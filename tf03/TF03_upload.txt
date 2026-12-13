@@ -1,0 +1,40 @@
+TERRAFILE 03 — UPLOAD KIT
+
+TITLE OPTIONS
+1. Europe's Biggest Nuclear Plant Is Hanging on One Wire
+2. Russia Took Europe's Biggest Nuclear Plant — Now It's Down to One Power Line
+3. 28 Blackouts Later: The Nuclear Plant Nobody Can Switch Back On
+4. Who Really Owns Europe's Largest Nuclear Plant? Russia, Ukraine or the US?
+
+THUMBNAILS (thumbtf03/)
+A — EUROPE'S BIGGEST NUCLEAR PLANT ON ONE WIRE (pairs with title 1)
+B — ONE WIRE LEFT (pairs with title 2)
+C — 28TH POWER CUT AT ZAPORIZHZHIA (pairs with title 3)
+D — WHO OWNS THIS REACTOR? (pairs with title 4)
+Photos: IAEA Imagebank (CC BY 2.0), real photos. "Altered or synthetic content" = No.
+
+DESCRIPTION
+At 5:28 in the morning on November 25th, the last power line feeding the Zaporizhzhia Nuclear Power Plant went dead. It was the 28th time since the war began that Europe's largest nuclear plant lost all off-site power, and its six reactors were kept cool by emergency diesel generators for ten days.
+
+Before the war, ten high-voltage lines connected this plant to the grid. Today it depends on one or two. In this video we look at how Zaporizhzhia ended up hanging on a single wire, why every repair now needs a local ceasefire negotiated by the IAEA, why Russia is issuing its own licences to restart the reactors, and what the United States has proposed, and why Moscow said no.
+
+CHAPTERS
+0:00 Ten days on diesel
+1:16 What this place is
+4:27 One wire left
+7:44 A ceasefire for one wire
+9:20 The first question
+10:50 Who owns it
+13:04 Washington
+14:26 The second question
+15:16 The other side
+
+Should Europe's largest nuclear plant go back to Ukraine, stay with Russia, or be handed to a neutral operator like the United States or the IAEA? And should anyone switch it on again before this war is over? Tell us in the comments.
+
+Subscribe to Terrafile and turn on notifications so you don't miss the next chapter.
+
+SOURCES (footage & documents)
+IAEA (updates, statements, Imagebank CC BY 2.0); Energoatom; Ukrenergo; Rosatom / Strana Rosatom TV; Zaporizhzhia NPP (Russian-installed management) statements via Interfax; The White House (19 March 2025 briefing); Office of the President of Ukraine; Reuters via Ukrainska Pravda; Kyiv Independent; General Staff of the Armed Forces of Ukraine; Air Command Center; Chornobyl NPP; Media Centre Enerhodar; Rosenergoatom. Monitoring footage: lachentyt, Yevhen Yevtushenko, Andriy Yermak (Telegram). Illustrative footage from other Ukrainian and Russian nuclear plants is labelled on screen. Satellite imagery: EOX Sentinel-2 cloudless.
+
+TAGS
+Zaporizhzhia, nuclear power plant, ZNPP, IAEA, Grossi, Ukraine, Russia, Rosatom, Energoatom, Enerhodar, war, ceasefire, Terrafile
