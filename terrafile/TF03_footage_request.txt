@@ -1,0 +1,69 @@
+TF03 — FOOTAGE FILE (line by line)
+Title (working): Europe's Biggest Nuclear Plant Is Hanging by One Wire
+Topic: Zaporizhzhia Nuclear Power Plant (ZNPP) — 28th blackout on 25 Nov, 10 days on diesel, 9th IAEA ceasefire, Russian licences, US proposal, who controls it after the war
+
+SAME RULES AS TF02
+- Official sources first (IAEA, Energoatom, Ukrainian government, Rosatom/ZNPP Russian management, White House, kremlin.ru).
+- Monitoring/Telegram clips are OK if official ones don't exist — add the channel name so I can credit it.
+- No news-agency logos, no burned-in subtitles if possible. Long videos are fine, I cut.
+- Screenshots must be REAL pages (no composites / no recreated layouts).
+- Add a small txt: file name → post link.
+- Drive folder: TF03 (keep it "Anyone with the link").
+
+────────────────────────────────────────
+COLD OPEN — THE LAST LINE GOES DEAD (25 Nov)
+────────────────────────────────────────
+c1  ZNPP exterior, six reactor buildings, cooling pond — aerial or wide shots (IAEA official YouTube / IAEA Imagebank, Energoatom, Rosatom/ZNPP Telegram). 4–6 clips.
+c2  Emergency diesel generators running, diesel tanks, control room / control panels (IAEA / Rosatom / ZNPP official). 3–4 clips.
+c3  High-voltage power lines, switchyard, substation at night or in winter (Energoatom / Ukrenergo official; generic Ukrenergo OK, labelled "illustrative"). 3–4 clips.
+c4  Enerhodar in winter — streets, apartment blocks, snow (Russian-installed Enerhodar admin / ZNPP Telegram OK with name). 2–3 clips.
+
+────────────────────────────────────────
+PART 1 — WHAT THE PLANT IS
+────────────────────────────────────────
+p1  Archive: ZNPP before the war — turbine hall, reactor hall, workers (Energoatom official YouTube). 3–4 clips.
+p2  4 March 2022 — the night battle at the plant, CCTV of the training-building fire (Energoatom / Government of Ukraine official release). 2–3 clips.
+p3  Russian military vehicles at the plant / Rosatom on site (Russian MoD or Rosatom official, archive). 2 clips.
+p4  IAEA mission arriving Sept 2022, Grossi and inspectors on site, team rotations (IAEA official). 3–4 clips.
+
+────────────────────────────────────────
+PART 2 — LINES CUT, KAKHOVKA DAM, COOLING
+────────────────────────────────────────
+k1  Kakhovka dam destruction, 6 June 2023 — water pouring through (Government of Ukraine / State Emergency Service / Ukrainian MoD official). 2–3 clips.
+k2  Drained Kakhovka reservoir / ZNPP cooling pond / sprinkler ponds / groundwater wells (IAEA official). 2–3 clips.
+k3  Dnipro River front line near Enerhodar / Nikopol across the river (Ukrainian MoD / brigades / Nikopol city admin official). 2–3 clips.
+k4  Repair crews fixing power lines under an IAEA-brokered ceasefire, any of the 9 truces (IAEA / Energoatom / Rosatom official). 2–3 clips.
+
+────────────────────────────────────────
+PART 3 — 25 NOV BLACKOUT, 10 DAYS ON DIESEL, 9TH CEASEFIRE (Nov–Dec 2026)
+────────────────────────────────────────
+b1  Rafael Grossi speaking about ZNPP off-site power, Nov–Dec 2026 (IAEA official YouTube / X). 1–2 clips.
+b2  Diesel fuel delivery / fuel trucks at the plant, early Dec (Rosatom / ZNPP Telegram). 1–2 clips.
+b3  Alexei Likhachev (Rosatom) speaking about ZNPP, Dec 2026 (Rosatom official). 1 clip.
+b4  ZNPP Russian management statement / spokeswoman Evgeniya Yashina (ZNPP Telegram / Max). 1 clip.
+b5  Ukrainian air defence vs drones at night (Air Force of Ukraine / General Staff official). 2 clips.
+b6  Other Ukrainian nuclear plants: Khmelnytskyi, South Ukraine, Chornobyl New Safe Confinement (Energoatom / ChNPP official). 1–2 clips each.
+
+────────────────────────────────────────
+PART 4 — WHO CONTROLS IT
+────────────────────────────────────────
+o1  Rosatom / Rostekhnadzor licence statements on ZNPP units 1–2 (Rosatom / Rostekhnadzor official). 1–2 clips.
+o2  Floating pumping station construction at ZNPP (Rosatom / ZNPP official). 1 clip.
+o3  White House briefing, March 2025 — Karoline Leavitt on the US running Ukraine's nuclear plants (White House official YouTube). 1 short clip.
+o4  Zelensky on the Zaporizhzhia plant and Enerhodar (president.gov.ua — CC BY-NC-ND, keep to 1 short clip). 1 clip.
+o5  Kremlin / Putin B-roll (kremlin.ru). 1–2 clips.
+o6  Energoatom officials (Petro Kotin / Pavlo Kovtoniuk) speaking about a restart (Energoatom official). 1 clip.
+
+────────────────────────────────────────
+STILLS / SCREENSHOTS (full-page PNG, real pages only)
+────────────────────────────────────────
+ ss_ans.png        https://www.ans.org/news/2026-12-02/article-8627/latest-localized-ceasefire-in-the-works-at-zaporizhzhia/
+ ss_nei.png        https://www.neimagazine.com/news/ceasefire-allows-znpp-repairs-2/
+ ss_iaea346.png    https://reliefweb.int/report/ukraine/update-346-iaea-director-general-statement-situation-ukraine
+ ss_licence.png    https://wnn.world-nuclear.org/articles/russian-regulator-issues-operating-licence-for-second-zaporizhzhia-unit
+ ss_gridlink.png   https://www.neimagazine.com/news/russia-weighs-grid-link-for-znpp/
+ ss_usrejected.png https://www.pravda.com.ua/eng/news/2026/02/07/8019825
+ ss_interfax.png   https://interfax.com/newsroom/top-stories/120250/
+ + IAEA official update on the 25 Nov loss of off-site power (iaea.org — screenshot).
+ + Energoatom statement on the 25 Nov blackout (Energoatom Telegram / website — screenshot).
+ + IAEA official photos of ZNPP (Flickr "IAEA Imagebank", CC BY-SA) — 4–6 photos.
