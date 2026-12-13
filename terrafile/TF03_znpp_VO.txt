@@ -60,6 +60,8 @@ Think about that. To repair the most important power line of Europe's biggest nu
 
 So for months, Zaporizhzhia has lived on a single three hundred and thirty kilovolt line.
 
+And even that line has needed rescuing again and again. In early March 2026, Ferosplavna-1 was reconnected after repairs carried out under the fifth local ceasefire the IAEA had negotiated. Five ceasefires, just to keep one wire alive. By the end of the year, that number would almost double.
+
 On November 8th, that line failed, and the plant lost all external power for the twenty-seventh time.
 
 And on November 25th, at five twenty-eight in the morning, it failed again.
@@ -71,6 +73,8 @@ What is not in dispute is what happened next.
 Four diesel generators started automatically. To stretch the fuel, two of them were switched off again. The heating was cut. The pumps that remove heat from the reactors were shut down, and only the pumps cooling the spent fuel pools of units one and six were kept running.
 
 The IAEA said water temperatures were rising, but still within normal limits.
+
+And all the while, the fighting never stopped. The agency's own inspectors on the site reported hearing military activity every single day in the last week of November, including what were described as attacks on civilian vehicles at the plant itself.
 
 Then the clock started.
 
@@ -86,6 +90,10 @@ Grossi did not celebrate. He said, "I can only express mounting concern with res
 
 Four days later, the plant's management said the same line had briefly disconnected again, for several hours.
 
+And outside the fence, life in Enerhodar was getting harder too. The plant's Russian spokeswoman, Evgeniya Yashina, said workers were going home to apartments with problems with heating, water and electricity, and blamed Ukrainian strikes on the city. The Russian-installed mayor said Ukrainian forces had tried several times to hit the city's heating system. Kyiv has not responded to those claims, and they have not been independently confirmed.
+
+But they show something important. The people who keep this plant safe are living in a city on the edge of a front line, through a winter without reliable heat.
+
 So that brings us back to our first question.
 
 How did the biggest nuclear power station in Europe end up hanging on a single wire?
@@ -95,6 +103,12 @@ Not through one dramatic attack, but through slow attrition.
 Ten lines became two. Two became one. Every repair needs a ceasefire. Every ceasefire needs both armies to agree. And every time the last line goes down, the safety of six reactors depends on diesel tanks, pumps, and luck.
 
 That is the uncomfortable truth about Zaporizhzhia. The danger today is not a sudden explosion. It is a long, grinding chain of small failures, any one of which could become the one that matters.
+
+And Zaporizhzhia is not the only nuclear site living with this risk.
+
+In just one week at the end of November, the IAEA recorded drones near all of Ukraine's other nuclear sites. Ten near the Khmelnytskyi plant. Twenty-six near the South Ukraine plant, one of them flying directly over it. And ninety-one around Chornobyl, some as close as a hundred metres to the facility where spent nuclear fuel is stored.
+
+Never before has a country had to keep several nuclear power plants running in the middle of a full-scale war. Zaporizhzhia is simply the one where the margin has become the thinnest.
 
 But there is a second reason this plant is so dangerous, and it has nothing to do with power lines.
 
@@ -111,6 +125,10 @@ Russia is not treating Zaporizhzhia as a temporary prize of war. It is treating 
 The plant's Russian-appointed director, Yuriy Chernichuk, has said it is technically possible to connect the plant to Russia's grid, and that preparatory work is underway. Rosatom has started building a floating pumping station to solve the water problem if the reactors ever run at full power again.
 
 At the same time, Likhachev has said the plant can only be restarted once there is no military threat. And Grossi has said there is a "common view" that restarting it in the current military situation would be inadvisable.
+
+Even the plant's own Russian director is cautious. He has questioned whether connecting it to Russia's grid makes sense right now, when the lines that already exist keep getting damaged.
+
+And Ukraine says a restart is not just dangerous, but impossible. Pavlo Kovtoniuk of Energoatom has argued that Russia simply does not have the equipment, or the water, to bring the reactors back to power safely. Rosatom disputes that.
 
 So the plant is in a strange position. Russia is preparing it to run. But almost nobody believes it can run safely while the war goes on.
 
