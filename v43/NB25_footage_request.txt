@@ -1,0 +1,58 @@
+NB25 — FOOTAGE FILE (line by line)
+Title: Record Russian Airlift Lands In Kaliningrad — Now NATO Jets Intercept
+Topic: Record Il-76 / An-124 airlift into Kaliningrad (9–12 Dec) · NATO fighters intercept two transports (9 Dec) · Putin "strengthen Kaliningrad" (10 Dec) · Putin–Trump call, "harshest measures" (11 Dec) · Sparta II hit in the Gulf of Finland + Kaliningrad sirens (21 Nov) · Zelensky: 40,000-strong army plan · Finland / Latvia / Estonia / Lithuania steps
+
+SAME RULES AS NB24
+- Official sources first (governments, armed forces, NATO, official channels).
+- Monitoring/Telegram clips are OK if official ones don't exist — add the channel name so I can credit it.
+- No news-agency logos, no burned-in subtitles if possible. Long videos are fine, I cut.
+- Add a small txt: file name → post link.
+- Folder name in Drive: NB25 (keep it "Anyone with the link").
+- Leaders (Putin, Zelensky, Trump): official sources only (kremlin.ru, president.gov.ua, White House). 1 short clip each, first mention only.
+
+────────────────────────────────────────
+PART 1 — THE AIRLIFT (9–12 Dec)
+────────────────────────────────────────
+a1  Il-76 heavy transports — landing, taxiing, loading troops/vehicles (Russian Ministry of Defence official; labelled archive is fine). 3–4 clips.
+a2  An-124 Ruslan — landing / cargo nose opening (Russian MoD official or Antonov/Volga-Dnepr archive). 1–2 clips.
+a3  Kaliningrad airfields — Khrabrovo / Chkalovsk (Russian MoD, Baltic Fleet official; monitoring channels with name). 1–2 clips.
+a4  NATO quick-reaction alert scramble — fighters taking off, intercepting/escorting a Russian aircraft over the Baltic (NATO AIRCOM / Baltic Air Policing official, Polish Air Force, Luftwaffe, RAF, Swedish/Finnish Air Force official). 3–4 clips. MOST IMPORTANT.
+a5  Flight-tracker style shot of planes over the Baltic — only if official / openly licensed; otherwise skip (I make the map myself).
+
+────────────────────────────────────────
+PART 2 — PUTIN'S VOW + WHY KALININGRAD FEELS THREATENED
+────────────────────────────────────────
+p1  Putin's annual press conference, 10 Dec 2026 (kremlin.ru) — the Kaliningrad line if possible. 1 short clip.
+p2  Kaliningrad city / Baltiysk naval base / Baltic Fleet ships (Russian MoD / Baltic Fleet official). 2–3 clips.
+p3  Iskander / S-400 / Bastion systems in Kaliningrad region (Russian MoD official, archive). 2 clips.
+p4  Sparta II burning / drifting in the Gulf of Finland, 21 Nov (Finnish Border Guard / Finnish Navy / Estonian Navy official; monitoring channels with name). 2–3 clips.
+p5  Air-raid sirens / air defence in Kaliningrad or Baltiysk, 21 Nov (monitoring channels with name). 1–2 clips.
+p6  Ukrainian naval drones at sea (Ukrainian Navy / GUR / SBU official, archive OK, labelled "illustrative"). 2 clips.
+p7  Cargo ships / ferries on the Baltic sea route to Kaliningrad (port of Ust-Luga / Baltiysk; official or openly licensed). 1–2 clips.
+
+────────────────────────────────────────
+PART 3 — 40,000-STRONG ARMY CLAIM + NATO'S BALTIC MOVES
+────────────────────────────────────────
+z1  Zelensky speaking about Kaliningrad, 10 Dec (president.gov.ua / official Telegram). 1 short clip.
+z2  Russian ground forces in Kaliningrad region — exercises, armour, troops (Russian MoD official, archive). 2–3 clips.
+f1  Finland's eastern border fortifications / drone "kill zone" trial sections (Finnish Defence Forces / Maavoimat official). 2–3 clips.
+f2  Latvian National Armed Forces exercises / reservists (Latvian Army official). 2 clips.
+f3  Narva border crossing — Estonia–Russia bridge, closed crossing (Estonian Police and Border Guard official). 1–2 clips.
+f4  Lithuania — border with Kaliningrad, troops / air defence (Lithuanian Armed Forces official). 1–2 clips.
+f5  NATO forces in the Baltic — eFP battlegroups, Baltic Air Policing jets (NATO official). 2 clips.
+
+────────────────────────────────────────
+STILLS / SCREENSHOTS (full-page PNG, real pages only — no composites)
+────────────────────────────────────────
+ ss_airlift.png     https://defence-blog.com/record-russian-airlift-hits-kaliningrad-days-after-putins-vow/
+ ss_policywire.png  https://policy-wire.com/russia-surges-military-transport-flights-to-kaliningrad-amid-plans-for-40000-strong-army/
+ ss_putin.png       https://www.thenationalnews.com/news/europe/2026/12/10/putin-bolsters-kaliningrad-defences-to-confront-uk-and-france/
+ ss_harshest.png    https://censor.net/en/news/4038307/putin-complained-to-trump-about-ukrainian-strikes-on-civilian-sites-in-russia-and-mentioned
+ ss_harshest_ru.png https://360.ru/news/vlast/putin-predupredil-o-samyh-zhestkih-merah-v-sluchae-ugroz-kaliningradu/
+ ss_40000.png       https://112.ua/en/rosia-narosue-vijskovu-prisutnist-u-kaliningradskij-oblasti-nova-armia-ponad-40-tisac-vijskovih-204299
+ ss_isolating.png   https://united24media.com/world/from-fortress-to-liability-how-ukrainian-strikes-on-the-russian-baltic-fleet-are-isolating-kaliningrad-24925
+ ss_baltic.png      https://baltic-monitor.com/en/
+ ss_isw.png         https://www.kyivpost.com/post/92865
+ + Coffe Report X post on the Kaliningrad airlift ("does not necessarily indicate a military buildup").
+ + Rundradion / Bartłomiej Wypartowicz X post with the flight count.
+ + Zelensky's official post about the Kaliningrad army (president.gov.ua or Telegram).
