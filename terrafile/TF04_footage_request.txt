@@ -1,0 +1,73 @@
+TF04 — FOOTAGE FILE (line by line)
+Title (working): Russia Told NATO To Leave Eastern Europe — NATO Is Doing The Opposite
+Topic: Russia's Vienna demand (Zhdanova, 6 Dec 2026) · Romania + Rutte reject it (7 Dec) · 2021 Russian ultimatum → 2022 invasion · US troops in Poland/Romania/Lithuania · German brigade in Lithuania (Rūdninkai) · Suwałki Gap · 9 NATO battlegroups · Eastern Sentry · Nawrocki: permanent US base "very close" (13 Dec) · 1997 NATO–Russia Founding Act · UK Chief of Defence Staff Knighton lecture (14 Dec)
+
+SAME RULES AS BEFORE
+- Official sources first (governments, armed forces, NATO, official channels).
+- Monitoring/Telegram clips are OK if official ones don't exist — add the channel name so I can credit it.
+- No news-agency logos, no burned-in subtitles if possible. Long videos are fine, I cut.
+- Leaders: official sources only, 1 short clip each, first mention only.
+- Add a small txt: file name → post link.
+- Folder name in Drive: TF04 (keep it "Anyone with the link").
+- Video is ~18:30 long, so please send PLENTY of B-roll (more clips than for NB).
+
+────────────────────────────────────────
+PART 1 — THE DEMAND (Vienna, 6–7 Dec)
+────────────────────────────────────────
+v1  Vienna — OSCE / Hofburg exterior and meeting rooms, Forum for Security Co-operation (OSCE official). 2–3 clips.
+v2  Yulia Zhdanova speaking (Russian MFA / Russian mission to OSCE official). 1 short clip.
+v3  Romanian Foreign Minister Dan Neculaescu (Romanian MFA official). 1 short clip.
+v4  Mark Rutte press remarks, Dec 2026 (NATO official). 1 short clip.
+v5  Abu Dhabi talks / US–Russia–Ukraine delegations (official sources, labelled). 1–2 clips.
+
+────────────────────────────────────────
+PART 2 — THE LAST TIME (Dec 2021 → Feb 2022)
+────────────────────────────────────────
+h1  Dec 2021–Jan 2022 archive: Russian troop build-up near Ukraine (Russian MoD archive), Geneva / Brussels talks Jan 2022 (NATO / US State Dept official). 3–4 clips.
+h2  24 Feb 2022 invasion archive (Ukrainian MoD / General Staff / State Emergency Service official). 2–3 clips.
+h3  Cold War end archive: Soviet troops leaving East Germany / Poland / Baltics 1990–1994 (public-domain or openly licensed archive). 2–3 clips.
+h4  NATO enlargement ceremonies 1999 / 2004 (NATO archive). 1–2 clips.
+h5  NATO–Russia Founding Act signing, Paris, May 1997 (NATO archive). 1 clip.
+
+────────────────────────────────────────
+PART 3 — US TROOPS ON THE EASTERN FLANK
+────────────────────────────────────────
+u1  US troops in Poland — exercises, armour, Patriot (US Army Europe and Africa / DVIDS). 4–5 clips.
+u2  US troops in Romania — Mihail Kogălniceanu base, 101st Airborne (DVIDS). 2–3 clips.
+u3  US armoured battalion / 1st Infantry Division in Lithuania, Nov 2026 (DVIDS / Lithuanian Armed Forces). 2 clips.
+u4  Aegis Ashore Deveselu, Romania (US Navy / DVIDS). 1–2 clips.
+u5  Karol Nawrocki speaking (president.pl official). 1 short clip.
+u6  Romanian President Nicușor Dan (presidency.ro official). 1 short clip.
+
+────────────────────────────────────────
+PART 4 — NATO DIGGING IN
+────────────────────────────────────────
+g1  German brigade Lithuania — Rūdninkai base construction, Bundeswehr troops in Lithuania, Pistorius visit (Bundeswehr / Lithuanian MoD official). 4–5 clips.
+g2  Suwałki Gap area — Polish/Lithuanian border, exercises there (Polish Armed Forces / Lithuanian Armed Forces official). 2 clips.
+g3  NATO battlegroups — Estonia, Latvia, Poland, Romania, Bulgaria, Slovakia, Hungary, Finland (NATO / national armed forces official). 6–8 clips (1 per country if possible).
+g4  Eastern Sentry — fighter jets, air defence, frigates on eastern flank (NATO AIRCOM / MARCOM official). 3 clips.
+g5  Russian cruise missiles over Poland, 20 Nov / Polish air defence response (Polish Armed Forces Operational Command official). 1–2 clips.
+g6  Donald Tusk short clip (Polish government official). 1 clip.
+
+────────────────────────────────────────
+PART 5 — THE OTHER SIDE + WHAT NEXT
+────────────────────────────────────────
+r1  Putin / Lavrov on NATO expansion (kremlin.ru / mid.ru official). 1 short clip each.
+r2  Russian forces — western military district exercises, Kaliningrad, Belarus border (Russian MoD official, archive). 3–4 clips.
+r3  Sir Richard Knighton RUSI lecture, 14 Dec 2026 (UK MoD / RUSI official). 1 short clip.
+r4  Russian hybrid attacks — drone debris in Romania/Poland, sabotage aftermath (official police / armed forces sources). 2–3 clips.
+r5  Pentagon exterior / US troops redeploying home (DoD / DVIDS). 2 clips.
+
+────────────────────────────────────────
+STILLS / SCREENSHOTS (full-page PNG, real pages only — no composites)
+────────────────────────────────────────
+ ss_aljazeera.png    https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture
+ ss_demand.png       https://tldrdailynews.com/news/world/geopolitics/russia-publicly-demands-nato-troop-withdrawal-from-eastern-europe-zuo6ggrfz5
+ ss_base.png         https://britbrief.co.uk/politics/defence/poland-us-very-close-to-permanent-base-amid-russia-tensions.html
+ ss_romaniapay.png   https://theprint.in/world/romania-president-offers-to-pay-to-keep-us-troops-in-country-amid-russia-drone-incursions-ft-report/3096736/
+ ss_lithuania.png    https://www.lanacion.com.ar/usa/germany-prepares-to-deploy-almost-5000-troops-in-lithuania-next-year-nid01122026/
+ ss_knighton.png     https://www.deccanherald.com/world/russia/russia-to-intensify-ukraine-attacks-and-hybrid-warfare-in-2027-uk-military-chief-to-warn-4253163
+ ss_nato_flank.png   https://www.nato.int/en/what-we-do/deterrence-and-defence/strengthening-natos-eastern-flank
+ + Russian MFA / Sputnik page with Zhdanova's quote (real page screenshot).
+ + NATO–Russia Founding Act 1997 text page (nato.int) — the "substantial combat forces" paragraph.
+ + Russia's Dec 2021 draft treaty page (mid.ru) — the "after 27 May 1997" article.
