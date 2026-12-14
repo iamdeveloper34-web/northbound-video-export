@@ -16,7 +16,7 @@ try:
 except Exception: pass
 END={};USE={};END2={};LATE=[False]
 BAD=set()
-POOL=[k for k in LEN if re.match(r'[a-z]+',k).group(0) in ('eb','is')]
+POOL=[k for k in LEN if re.match(r'[a-z]+',k).group(0) in ('il','ld','lb','bp','bk','km','kt','kr','is','sa','bs','qe','qn')]
 FAMS=lambda k:re.match(r'[a-z]+',k).group(0)
 FAM=lambda c:'|'.join(sorted([k for k in LEN if re.match(r'[a-z]+',k).group(0)==re.match(r'[a-z]+',c).group(0)],key=lambda k:-LEN[k]))
 def pick(ph,cands):
@@ -35,7 +35,7 @@ def pick(ph,cands):
 def q(p): return "'"+p.replace("'","\\'")+"'"
 WH=",{sx:[[0,'whoosh_long',-20]]}"
 CAP={}
-CAPS={'vn': 'Veliky Novgorod, 11 Dec 2026 · Exilenova+ (Telegram)', 'vf': 'Veliky Novgorod, 11 Dec 2026 · Exilenova+ (Telegram)', 'vp': 'Veliky Novgorod, 11 Dec 2026 · Exilenova+ (Telegram)', 'dc': 'Long-range drone launch · 1st Separate Center, Unmanned Systems Forces', 'ydr': 'Long-range drone unit, 2026 · Unmanned Systems Forces of Ukraine', 'is': 'Iskander launch (archive, 2016) · Russian Ministry of Defence', 'kz': 'MiG-31K with Kinzhal (archive, 2022) · Russian Ministry of Defence', 'sv': 'Sevastopol, 10 Dec 2026 · Mikhail Razvozhayev (Telegram)', 'zp': 'Occupied Zaporizhzhia region (illustrative) · Russian-installed administration', 'ko': 'Kostyantynivka direction, Dec 2026 · 93rd Mechanized Brigade', 'sm': 'Mobile fire group, 10 Dec 2026 · State Border Guard Service of Ukraine', 'sn': 'Night drone interception, Dec 2026 · 68th Jaeger Brigade', 'sp': 'MANPADS crew, Dec 2026 · 121st Territorial Defence Brigade', 'sj': 'Jet-powered Shahed intercepted, 23 Nov 2026 · 208th Anti-Aircraft Missile Brigade', 'sd': 'Dnipro, 13 Dec 2026 · Dnipro Operatyvnyi (Facebook)', 'sk': 'Kherson, 11 Dec 2026 · Suspilne Kherson', 'yna': 'Ukrainian air defence, 2026 · General Staff of the Armed Forces of Ukraine', 'eb': 'Barič, Serbia, 12 Dec 2026 · Ministry of Interior of Serbia', 'ec': 'Barič, Serbia, night of 12 Dec 2026 · Ministry of Interior of Serbia', 'ed': 'Barič, Serbia, 12 Dec 2026 · vlad089dronpro (YouTube)', 'ea': 'Barič, Serbia, 12 Dec 2026 · Milovan Miletić (YouTube)', 'zt': 'Zastava TERVO, Kragujevac, 12 Dec 2026 · RTV', 'zf': 'Zastava TERVO, Kragujevac, 12 Dec 2026 · RTV', 'eq': 'Troll A platform, Norway, 2026 · Equinor', 'es': 'Johan Sverdrup field, Norway, 2026 · Equinor', 'em': 'Melkøya LNG, Hammerfest, Norway, 2026 · Equinor', 'bw': 'Bundeswehr recruits, 2026 · Bundeswehr', 'bx': 'Bundeswehr recruits, 2026 · Bundeswehr', 'bv': 'Bundeswehr recruits, 2026 · Bundeswehr', 'by': 'Belarus–Russia exercises, May 2026 · VoenTV Belarus', 'bz': 'Center-2026 exercises, Belarus · VoenTV Belarus', 'jt': 'Type-25 hypersonic glide missile test (2025) · ATLA, Japan Ministry of Defense', 'jp': 'Type-25 hypersonic glide missile test (2024) · Japan Ministry of Defense', 'jh': 'Camp Kamifurano, Hokkaido, Dec 2026 · HTB Hokkaido News', 'jn': 'Kuril Islands, archive photo · Government of Japan', 'jc': 'Rausu, Hokkaido, facing Kunashir · Japan Ministry of the Environment', 'zk': 'Maria Zakharova, 9 Dec 2026 · Russian Foreign Ministry', 'ba': 'Bastion coastal missiles, Kuril Islands (archive, 2021) · Russian Ministry of Defence', 'bb': 'Bastion coastal missiles, Pacific Fleet (archive, 2021) · Russian Ministry of Defence', 'pu': 'Human Rights Council meeting, 11 Dec 2026 · kremlin.ru'}
+CAPS={'il': 'Il-76 landing (archive, 2019) · Russian Ministry of Defence', 'ld': 'Il-76 loading airborne vehicles (archive, 2020) · Russian Ministry of Defence', 'lb': 'Il-76 loading BMD-4M (archive, 2020) · Russian Ministry of Defence', 'sn': 'Il-76 winter landing (archive, 2021) · Russian Ministry of Defence', 'an': 'An-124 loading vehicles (archive, 2022) · Russian Ministry of Defence', 'ar': 'An-124 arrival, Moscow region (archive, 2022) · Russian Ministry of Defence', 'ba': 'Baltic Fleet naval aviation (archive, 2018) · Russian Ministry of Defence', 'kh': 'Khrabrovo airport, Kaliningrad, Oct 2026 · Aviahub (YouTube)', 'qs': 'QRA scramble, Baltic Air Policing (archive, 2021) · Bundeswehr', 'qn': 'Baltic Air Policing (archive, 2024) · NATO Allied Air Command', 'qa': 'Baltic Air Policing (archive, 2021) · NATO', 'qe': 'Eurofighters, Baltic Air Policing (archive, 2015) · Bundeswehr', 'pu': "Putin's year-end press conference, 10 Dec 2026 · kremlin.ru", 'bp': 'Navy Day, Baltiysk (archive, 2020) · Russian Ministry of Defence', 'bk': 'Baltic Fleet exercise (archive, 2019) · Russian Ministry of Defence', 'bs': 'Baltic Fleet ships (archive, 2022) · Russian Ministry of Defence', 'is': 'Iskander-M, Kaliningrad region (archive, 2020) · Russian Ministry of Defence', 'sa': 'S-400, Kaliningrad region (archive, 2020) · Russian Ministry of Defence', 'sp': 'Sparta II on fire, Gulf of Finland, 21 Nov 2026 · Exilenova+ (Telegram)', 'sf': 'Sparta II firefighting, 21–22 Nov 2026 · Exilenova+ (Telegram)', 'sr': 'Kaliningrad, night of 21 Nov 2026 · ASTRA (Telegram)', 'nd': 'Magura V5 naval drone (illustrative, 2024) · Defence Intelligence of Ukraine', 'sb': 'Sea Baby naval drone (illustrative, 2025) · Security Service of Ukraine', 'fr': 'Rail ferry, Ust-Luga–Baltiysk line (2023) · Rosmorport', 'ze': 'Volodymyr Zelensky, 10 Dec 2026 · Office of the President of Ukraine', 'km': 'Marines exercise, Kaliningrad region (archive, 2020) · Russian Ministry of Defence', 'kt': 'T-72B3 tanks, Kaliningrad region (archive, 2019) · Russian Ministry of Defence', 'kr': 'Motor rifle exercise, Kaliningrad region (archive, 2020) · Russian Ministry of Defence', 'ff': 'Fortification tests, Finland (2025) · Finnish Defence Forces', 'fo': 'New field fortifications, Finland (2025) · Finnish Defence Forces', 'fb': 'Border troops exercise, Kainuu, Oct 2026 · Finnish Border Guard', 'lz': 'Latvian National Guard, Aug 2026 · Latvian Army', 'ep': 'Eastern border surveillance, May 2026 · Estonian Police and Border Guard', 'ef': 'Border protection, Sep 2026 · Estonian Police and Border Guard', 'lt': 'NASAMS (archive, 2023) · Lithuanian Armed Forces', 'eg': 'NATO battlegroup in Estonia, Apr 2026 · NATO'}
 def cap(k):
   if k in CAPS: return CAPS[k]
   return CAPS[re.match(r'[a-z]+',k).group(0)]
@@ -98,7 +98,7 @@ for e in ENT:
 def spdur(n):
   i=tp[n];j=next((tp[m] for m in range(n+1,len(ENT)) if tp[m] is not None),None)
   if i is None: return 4
-  return (TM[j] if j is not None else 656.67)-TM[i]
+  return (TM[j] if j is not None else 664.53)-TM[i]
 for n,e in enumerate(ENT):
   if e[0]=='B': DUR[e[1]]=spdur(n)
 for n,e in enumerate(ENT):
@@ -106,14 +106,17 @@ for n,e in enumerate(ENT):
   if e[0]!='B': OUT.append(e[2]);continue
   _,ph,c,extra,wh=e;d=DUR.get(ph,4);c0=c.split('|')[0];L=LEN.get(c0,0)-END.get(c0,0.1)
   i=pos[n];j=next((pos[m] for m in range(n+1,len(ENT)) if pos[m] is not None),len(SCRIPT))
-  if d>min(max(L,3.0),3.6)+0.1 and d>3.6 and i is not None and j is not None and j-i>=6:
+  if d>3.35 and i is not None and j is not None and j-i>=4:
     import math
-    n_=max(2,min((j-i)//3,math.ceil(d/3.1)));parts=[]
+    n_=max(2,min((j-i)//2,math.ceil(d/3.0)));parts=[]
+    t0_=TM[tp[n]] if tp[n] is not None else None
     for q_ in range(1,n_):
-      mid=i+(j-i)*q_//n_;parts.append(' '.join(SCRIPT[mid:mid+4]).replace('"',''))
-    DUR[ph]=d/n_+0.3
+      if t0_ is None: mid=i+(j-i)*q_//n_;parts.append(' '.join(SCRIPT[mid:mid+3]).replace('"',''));continue
+      want=t0_+d*q_/n_;k_=min(range(tp[n]+1,min(len(TM),tp[n]+60)),key=lambda z:abs(TM[z]-want))
+      parts.append(' '.join(TT[k_:k_+3]))
+    DUR[ph]=d/n_+0.2
     emitB(ph,c,extra,wh)
-    for p2 in parts: DUR[p2]=d/n_+0.3;emitB(p2,FAM(c0) if c0 else '',None,False)
+    for p2 in parts: DUR[p2]=d/n_+0.2;emitB(p2,FAM(c0) if c0 else '',None,False)
   else: emitB(ph,c,extra,wh)
 print('unused maps',list(MAPS.keys()))
 V='Object.assign(V,{'+','.join("%s:['foot/nb25/%s.mp4',%s]"%(k,k,q(c)) for k,c in CAP.items())+'});\n'
