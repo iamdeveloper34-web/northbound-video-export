@@ -16,7 +16,7 @@ try:
 except Exception: pass
 END={};USE={};END2={};LATE=[False]
 BAD=set()
-POOL=[k for k in LEN if re.match(r'[a-z]+',k).group(0) in ('zr','zs')]
+POOL=[k for k in LEN if re.match(r'[a-z]+',k).group(0) in ('ub','uc','lv','gx','sw','dz','aw','km','hb','hn')]
 FAMS=lambda k:re.match(r'[a-z]+',k).group(0)
 FAM=lambda c:'|'.join(sorted([k for k in LEN if re.match(r'[a-z]+',k).group(0)==re.match(r'[a-z]+',c).group(0)],key=lambda k:-LEN[k]))
 def pick(ph,cands):
@@ -31,16 +31,11 @@ def pick(ph,cands):
     if k not in LEN: continue
     e=END2.get(k,0.1)
     if LEN[k]-e>=d+0.05: END2[k]=e+d+0.2;return k,round(e,2)
-  NEU=('zw','lw','dw','gw','pe','zr','zq','zs','zc','pg','pf','uv','uq','ut','um','dg','gq','dk','dq','cr','cq','ln','lq','ls','lp','ht','hq')
-  for E in (END,END2):
-    for k in sorted([k for k in LEN if re.match(r'[a-z]+',k).group(0) in NEU],key=lambda k:-(LEN[k]-E.get(k,0.1))):
-      e=E.get(k,0.1)
-      if LEN[k]-e>=d+0.05: E[k]=e+d+0.2;return k,round(e,2)
   print('NOCLIP',ph,file=sys.stderr);k=max([k for k in POOL],key=lambda k:LEN[k]-USE.get(k,0)*99);USE[k]=USE.get(k,0)+1;return k,0.1
 def q(p): return "'"+p.replace("'","\\'")+"'"
 WH=",{sx:[[0,'whoosh_long',-20]]}"
 CAP={}
-CAPS={'lv':'Karoline Leavitt, 19 Mar 2025 · The White House','zk':'Volodymyr Zelensky, 26 Apr 2026 · Office of the President of Ukraine','zx':'Zaporizhzhia NPP, 2026 · Rosatom TV','zw':'Zaporizhzhia NPP (2024) · Rosatom','lw':'Power line crews, Ukraine (illustrative) · Ukrenergo','dw':'Diesel generator hall, Kalinin NPP (illustrative) · Rosenergoatom','gw':'Emergency diesel generators, South Ukraine NPP (illustrative) · Energoatom','pe':'Zaporizhzhia NPP, 1 Sep 2022 · IAEA','ey':'Enerhodar, winter 2018 (archive) · Media Centre Enerhodar','kw':'Flooding after Kakhovka dam breach, June 2023 · lachentyt (Telegram)','zq':'Zaporizhzhia NPP (2024) · Rosatom','lq':'750 kV line, Ukraine (illustrative) · Ukrenergo','cq':'NPP control room simulator, Khmelnytskyi (illustrative) · Energoatom','dq':'Diesel generator hall, Kalinin NPP (illustrative) · Rosenergoatom','gq':'South Ukraine NPP (illustrative) · Energoatom','cv':'Chornobyl New Safe Confinement (archive, 2025) · Chornobyl NPP','ex':'Enerhodar, winter 2021 (archive) · ANDRUHA SMILE (YouTube)','hq':'Zaporizhzhia NPP · Energoatom','uq':'ZNPP Unit 1 turbine hall, 2015 (archive) · Vira Vovchuk (YouTube)','aq':'Ukrainian air defence at night, Feb 2026 · General Staff of Ukraine','zr': 'Zaporizhzhia NPP (2024) · Rosatom', 'ze': 'Zaporizhzhia NPP, 1 Sep 2022 · IAEA', 'zd': 'Zaporizhzhia NPP, 1 Sep 2022 · IAEA', 'zs': 'Zaporizhzhia NPP, Feb 2024 · IAEA', 'zc': 'Zaporizhzhia NPP cooling tower, Sep 2024 · IAEA', 'pg': 'Zaporizhzhia NPP, June 2023 · IAEA', 'pf': 'IAEA team at Zaporizhzhia NPP (archive) · IAEA', 'dg': 'Emergency diesel generators, South Ukraine NPP (illustrative) · Energoatom', 'dk': 'Diesel generator hall, Kalinin NPP (illustrative) · Rosenergoatom', 'cr': 'NPP control room simulator, Khmelnytskyi (illustrative) · Energoatom', 'ln': '750 kV line, Ukraine (illustrative) · Ukrenergo', 'ls': 'Substation repairs, Nov 2024 (illustrative) · Ukrenergo', 'lp': 'Ukrainian grid (illustrative) · Ukrenergo', 'ld': 'Damaged substation, Sumy region, 2022 (illustrative) · Ukrenergo', 'ew': 'Enerhodar, winter 2021 (archive) · ANDRUHA SMILE (YouTube)', 'es': 'Enerhodar, winter 2018 (archive) · Media Centre Enerhodar', 'kd': 'Kakhovka dam, June 2023 · lachentyt (Telegram)', 'kf': 'Flooding after Kakhovka dam breach, June 2023 · lachentyt (Telegram)', 'kr': 'Drained Kakhovka reservoir, Aug 2023 · Andriy Yermak (Telegram)', 'ks': 'ZNPP cooling pond, June 2023 · Planet Labs via lachentyt', 'kn': 'ZNPP seen from Nikopol, Aug 2024 · Yevhen Yevtushenko (Telegram)', 'kv': 'Nikopol, shelling from across the river, July 2022 · Yevhen Yevtushenko (Telegram)', 'hs': 'Enerhodar & ZNPP, March 2022 · Energoatom', 'hb': 'Enerhodar & ZNPP, 2022 · Energoatom', 'hg': 'Zaporizhzhia NPP · Energoatom', 'ht': 'Zaporizhzhia NPP · Energoatom', 'hc': 'Power line works · Energoatom', 'ut': 'ZNPP turbine hall, 2019 (archive) · UTEM', 'um': 'ZNPP, 2018 (archive) · Media Centre Enerhodar', 'uv': 'ZNPP Unit 1 turbine hall, 2015 (archive) · Vira Vovchuk (YouTube)', 'gr': 'Rafael Grossi, Vienna, 18 Nov 2026 · IAEA', 'ad': 'Ukrainian air defence at night, Feb 2026 · General Staff of Ukraine', 'an': 'NASAMS air defence, Nov 2026 · Air Command Center', 'ch': 'Chornobyl New Safe Confinement (archive, 2025) · Chornobyl NPP', 'lk': 'Alexei Likhachev, Dec 2026 · Rosatom TV', 'zl': 'Volodymyr Zelensky (2025) · Energoatom', 'cn': 'Yuriy Chernichuk, ZNPP director (2024) · Rosatom'}
+CAPS={'os': 'OSCE Permanent Council, Vienna, Sep 2026 (generic) · OSCE PA', 'oh': 'OSCE headquarters, Vienna (generic) · OSCE', 'ru': 'Mark Rutte, Brussels, 1 Dec 2026 · NATO', 'ab': 'US–Russia–Ukraine talks, Abu Dhabi, 10 Nov 2026 · Akhbar Al Emarat', 'hb': 'Russian troops arrive in Belarus, 19 Jan 2022 (archive) · Russian MoD', 'hn': 'Russian units redeploy to Belarus, 29 Jan 2022 (archive) · Russian MoD', 'hs': 'Jens Stoltenberg, Brussels, 12 Jan 2022 (archive) · NATO', 'hr': 'Sergei Ryabkov briefing, Geneva, 10 Jan 2022 (archive) · Russian MFA', 'he': 'Czech Republic, Hungary & Poland join NATO, 12 Mar 1999 (archive) · Truman Library', 'hf': 'NATO–Russia Founding Act signing, Paris, 27 May 1997 (archive) · Clinton Library', 'pu': 'Vladimir Putin, Kremlin, 1 Dec 2021 (archive) · kremlin.ru', 'la': 'Sergei Lavrov, Doha, 5 Dec 2026 · Russian MFA', 'za': 'Putin at Zapad-2025, 16 Sep 2025 · Kremlin', 'zb': 'Zapad-2025 exercise, Belarus, 15 Sep 2025 · VoenTV (Belarus MoD)', 'km': 'Baltic Fleet marines, Kaliningrad, Apr 2020 (archive) · Russian MoD', 'kp': 'Baltic Fleet training, Kaliningrad region, 2017 (archive) · Russian MoD', 'hy': 'Rail sabotage site, Mika, Poland, 17 Nov 2025 · naTemat.pl', 'pg': 'The Pentagon, 2023 (archive) · DVIDS/DoD', 'rh': 'US unit welcome-home, Fort Riley, Oct 2026 (routine rotation) · DVIDS', 'ua': 'Operation Winter Falcon, Drawsko, Poland, Jan 2026 · DVIDS/US Army', 'ub': 'NATO battlegroup Poland live-fire, Jul 2025 · NATO via DVIDS', 'uc': 'US tanks, Bemowo Piskie, Poland, Jul 2025 · DVIDS/US Army', 'ud': 'Forward Land Forces, Bemowo Piskie, Nov 2025 · DVIDS/US Army', 'pt': 'Patriot training, Poland, 2016 (archive) · NATO via DVIDS', 'ma': '101st Airborne, MK Air Base, Romania, May 2025 · DVIDS/US Army', 'mr': '101st Airborne, MK Air Base, Romania, 2024 · DVIDS/US Army', 'ml': 'Counter-drone training, MK Air Base, Romania, Mar 2025 · DVIDS/US Army', 'lp': 'US troops, Pabradė, Lithuania, 16 Nov 2026 · DVIDS/V Corps', 'lv': 'US troops, Vilnius parade, 23 Nov 2026 · DVIDS/V Corps', 'ae': 'Aegis Ashore, Deveselu, Romania, 2016 (archive) · DVIDS/US Navy', 'ac': 'Aegis Ashore control centre, Deveselu, 2016 (archive) · DVIDS/US Navy', 'na': 'Karol Nawrocki, Ankara, 8 Jul 2026 · president.pl', 'nd': 'Nicușor Dan, 11 Mar 2026 · presidency.ro', 'gc': 'Brigade base construction, Rūdninkai, Lithuania, 2026 · Lithuanian MoD', 'gb': 'German brigade in Lithuania, 2026 · Bundeswehr', 'gx': 'German brigade exercise, Lithuania, Jun 2026 · Bundeswehr', 'gp': 'Boris Pistorius visits Rūdninkai, 1 Dec 2026 · BTB-concept', 'sw': 'Exercise Brave Griffin near Suwałki Gap, May 2026 · Lithuanian MoD', 'dz': 'Exercise Dzielny Dzik, Orzysz, Poland, 2026 · Polska Zbrojna', 'bb': 'NATO battlegroup Bulgaria, 2025 · NATO', 'be': 'NATO battlegroup Estonia, 2025 · NATO', 'bh': 'NATO battlegroup Hungary, 2025 · NATO', 'bl': 'NATO brigade Latvia, 2025 · NATO', 'bp': 'NATO battlegroup Poland, 2026 · NATO', 'br': 'NATO battlegroup Romania, 2026 · NATO', 'bs': 'NATO battlegroup Slovakia, 2026 · NATO', 'es': 'Eastern Sentry, Sep 2025 · NATO SHAPE', 'aw': 'NATO AWACS patrol, Eastern Sentry, Sep 2025 · NATO via DVIDS', 'fn': 'Finnish Navy ships, Baltic, 2024 (illustrative) · Finnish Defence Forces', 'pm': 'Polish Patriot battery, 2022 (illustrative archive) · Polish MoD', 'tu': 'Donald Tusk, Warsaw, Mar 2025 · KPRM'}
 def cap(k):
   if k in CAPS: return CAPS[k]
   return CAPS[re.match(r'[a-z]+',k).group(0)]
@@ -103,7 +98,7 @@ for e in ENT:
 def spdur(n):
   i=tp[n];j=next((tp[m] for m in range(n+1,len(ENT)) if tp[m] is not None),None)
   if i is None: return 4
-  return (TM[j] if j is not None else 1090.93)-TM[i]
+  return (TM[j] if j is not None else 1110.78)-TM[i]
 for n,e in enumerate(ENT):
   if e[0]=='B': DUR[e[1]]=spdur(n)
 for n,e in enumerate(ENT):
@@ -114,11 +109,14 @@ for n,e in enumerate(ENT):
   if d>3.35 and i is not None and j is not None and j-i>=4:
     import math
     n_=max(2,min((j-i)//2,math.ceil(d/3.0)));parts=[]
+    t0_=TM[tp[n]] if tp[n] is not None else None
     for q_ in range(1,n_):
-      mid=i+(j-i)*q_//n_;parts.append(' '.join(SCRIPT[mid:mid+4]).replace('"',''))
-    DUR[ph]=d/n_+0.3
+      if t0_ is None: mid=i+(j-i)*q_//n_;parts.append(' '.join(SCRIPT[mid:mid+3]).replace('"',''));continue
+      want=t0_+d*q_/n_;k_=min(range(tp[n]+1,min(len(TM),tp[n]+60)),key=lambda z:abs(TM[z]-want))
+      parts.append(' '.join(TT[k_:k_+3]))
+    DUR[ph]=d/n_+0.2
     emitB(ph,c,extra,wh)
-    for p2 in parts: DUR[p2]=d/n_+0.3;emitB(p2,FAM(c0) if c0 else '',None,False)
+    for p2 in parts: DUR[p2]=d/n_+0.2;emitB(p2,FAM(c0) if c0 else '',None,False)
   else: emitB(ph,c,extra,wh)
 print('unused maps',list(MAPS.keys()))
 V='Object.assign(V,{'+','.join("%s:['foot/tf04/%s.mp4',%s]"%(k,k,q(c)) for k,c in CAP.items())+'});\n'
