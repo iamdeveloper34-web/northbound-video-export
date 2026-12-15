@@ -1,0 +1,44 @@
+NORTHBOUND 26 — UPLOAD KIT
+
+TITLE — Option 1 (my judgment, 69 chars):
+Russia Rebuilds A WWII Base Between Finland And Estonia — Now Helipads
+
+TITLE — Option 2 (lessons formula, 70 chars):
+Russia Rebuilds A WWII Naval Base Near Finland — Now Helipads Are Ready
+
+THUMBNAIL TEXT — Option 1 (my judgment):
+30 KM FROM FINLAND!
+
+THUMBNAIL TEXT — Option 2 (lessons file, suspense line):
+...THEN SATELLITES SAW THIS!
+
+DESCRIPTION:
+Satellites caught Russia rebuilding a World War Two naval base on an island in the Gulf of Finland, about 30 km from Finland's waters. In June, the site was an empty field. By November: new military buildings, rebuilt piers and two brand-new helipads.
+
+The island is Moshchny, known in Finland as Lavansaari. It was Finnish until the Winter War of 1939, and it sits right on the only sea road to St Petersburg, Kronstadt and Russia's big Baltic oil ports, a road that now runs between two NATO countries.
+
+We look at what the satellite images show, why this one island matters so much to Moscow, and the bigger Russian build-up Reuters found at five more sites near Finland and Norway. We also cover the other side: why some Finnish analysts are not alarmed, and what Finland is already doing.
+
+Which signal do you think comes first? Tell us in the comments.
+
+CHAPTERS:
+0:00 Satellites caught it
+1:02 The island
+3:53 Why this island
+6:00 The bigger build-up
+7:52 The other side
+9:23 What happens next
+
+SOURCES:
+Postimees / The Baltic Sentinel, 11 Dec 2026 (satellite images)
+Helsingin Sanomat, 13 Dec 2026
+Kyiv Post, 14 Dec 2026
+The Insider, 14 Dec 2026
+Meduza, 14 Dec 2026
+Reuters (via The Straits Times), 4 Dec 2026
+Defense One, 11 Jul 2018 (Gogland drill)
+Footage: Russian Ministry of Defence, Finnish Defence Forces, Finnish Border Guard, NATO, NATO MARCOM, ESA, Transneft TV, Ust-Luga Company, Visit Finland, Visit Kotka-Hamina, City of Helsinki, Riigikogu, SA-kuva (Finnish Defence Forces archive), CSDF, Serebryany Osetr, Shanghai Eye.
+Maps: Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2020).
+
+HASHTAGS:
+#Russia #Finland #NATO #Estonia #GulfOfFinland #BalticSea #Northbound
