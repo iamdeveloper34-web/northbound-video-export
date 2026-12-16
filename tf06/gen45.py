@@ -18,7 +18,7 @@ try:
 except Exception: pass
 END={};USE={};END2={};LATE=[False]
 BAD=set()
-POOL=[k for k in LEN if re.match(r'[a-z]+',k).group(0) in ('nb','dw','dr','dx','dg','dl')]
+POOL=[k for k in LEN if re.match(r'[a-z]+',k).group(0) in ('bx','bh','ob','od','bt','mn','lv','ee','ra')]
 FAMS=lambda k:re.match(r'[a-z]+',k).group(0)
 FAM=lambda c:'|'.join(sorted([k for k in LEN if re.match(r'[a-z]+',k).group(0)==re.match(r'[a-z]+',c).group(0)],key=lambda k:-LEN[k]))
 def pick(ph,cands):
