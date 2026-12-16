@@ -1,0 +1,46 @@
+NORTHBOUND 27 — UPLOAD KIT
+
+TITLE — Option 1 (my judgment, 70 chars):
+Serbia's TNT Factory Blew Up — Now Europe Has Just One Left, In Poland
+
+TITLE — Option 2 (lessons formula, 66 chars):
+14 Dead At Serbia's TNT Plant — Now Poland Guards Europe's Last One
+
+THUMBNAIL TEXT — Option 1 (my judgment):
+EUROPE'S LAST TNT PLANT
+
+THUMBNAIL TEXT — Option 2 (lessons file, short emotional line):
+ONE PLANT LEFT!
+
+DESCRIPTION:
+Just before 4 a.m. on December 12, the Prva Iskra explosives plant near Belgrade went up in a chain of blasts strong enough to register as a magnitude 2.8 tremor. Fourteen people are dead, more than 1,700 were injured, and 6,000 residents were forced from their homes. Serbia has not ruled out sabotage, and its organized crime prosecutors are leading the investigation.
+
+Prva Iskra was one of the last plants in Europe that still makes TNT. According to the Wall Street Journal, that leaves Poland's Nitro-Chem in Bydgoszcz as Europe's only major TNT producer outside Russia, and Poland's government is now tightening security at its explosives plants.
+
+We look at what happened inside the plant, why Russia is under suspicion (and what is still unproven), and why one factory in Poland now matters for every artillery shell Europe and Ukraine need. No one has proven Russia was behind this blast, and Moscow rejects all accusations of sabotage in Europe.
+
+Who do you think the next headline comes from: Belgrade's investigators or Bydgoszcz? Tell us in the comments.
+
+CHAPTERS:
+0:00 One TNT plant left
+2:09 Inside the blast
+4:07 The Russia question
+6:59 Poland's last plant
+9:12 Closing the loops
+10:05 What happens next
+
+SOURCES:
+AP / PBS NewsHour, 13 Dec 2026 (security at military sites, Cupic quote)
+Al Jazeera, 12–14 Dec 2026
+Reuters via Al-Monitor, 14 Dec 2026 (TNT supply, Nitro-Chem capacity, SWEBAL)
+Militarnyi / Wall Street Journal, Dec 2026 (Nitro-Chem only major producer outside Russia)
+Reuters via ThePrint, 8 Dec 2026 (Serbia indicts seven over Russian explosives and drones)
+Kyiv Independent, 30 Sep 2026 (Zakharova statement)
+blue News / dpa, 14 Dec 2026 (Kosiniak-Kamysz, Balczun)
+Super Express Bydgoszcz, 14 Dec 2026 (residents near Nitro-Chem)
+European Pravda / Kyiv Independent, Nov–Dec 2026 (Estonia sabotage, border closure)
+Footage: Serbian Interior Ministry (MUP), Serbian Ministry of Defence, National Assembly of Serbia, Russian MFA, Chancellery of the Prime Minister of Poland, PGZ / Nitro-Chem, Polish Armed Forces, 26th Artillery Brigade (Armed Forces of Ukraine), NATO, DVIDS, City of Bydgoszcz, Threod Systems, ZMT, AP, Insajder, Blic, Kontakt Plus, Masina, Beograd24, SNS, natocvideo.cz, FACE TV, and eyewitness/drone videos (BuleTutorijali, Milovan Miletic, vlad089dronpro, Kreni-Promeni, Beli Bombarder).
+Maps: Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data).
+
+HASHTAGS:
+#Serbia #Poland #NATO #Russia #TNT #Sabotage #Northbound
