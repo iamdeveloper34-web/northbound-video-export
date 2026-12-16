@@ -1,17 +1,21 @@
 TERRAFILE 06 — UPLOAD KIT
 
-TITLE — Option 1 (my judgment, script ki first line):
-Putin's Navy Left The Mediterranean… Now NATO Is Boarding His Tankers
+TITLE — Option 1 (my judgment):
+Europe Is Boarding Russia's Oil Tankers… And Moscow Can't Stop It
+Russia's Navy Vanished From The Mediterranean — Europe Moved In
 
-TITLE — Option 2 (lessons/competitor style: question + "without a shot" hook):
-NATO Found A Way To Beat Putin's Navy… Without Firing A Shot?
+TITLE — Option 2 (lessons style: question, Putin central):
+Why Can't Putin's Navy Protect His Own Oil Tankers Anymore?   ← best with thumbnail "EUROPE BOARDS PUTIN'S TANKERS"
+Putin's Navy Can't Guard His Oil Anymore — So Europe Is Boarding It
 
 DESCRIPTION:
-For two months this summer, there was not a single Russian warship in the Mediterranean. No battle drove them out — the Russian navy simply could not afford to be there. Now Europe is boarding the shadow-fleet tankers that carry Russia's oil: Spanish special forces on the Soufia 1 in the Arabian Sea, a 30-country agreement in Paris, and a Royal Navy relay that shadowed a Russian convoy all the way to Tartus.
+Europe is now boarding the tankers that carry Russia's oil — and Russia's navy is not there to stop it. For two months this summer, not a single Russian warship was in the Mediterranean.
 
-Two questions: why can't Russia protect its own tankers? And what happens on the day a European navy tries to board one while a Russian frigate is watching? We look at Syria, the missing support ships, the Black Sea losses, the Kuznetsov and the Pyotr Velikiy — and the other side: Russia's submarines, Kalibr missiles and a shadow fleet that is still sailing.
+On 1 December, Spanish special forces fast-roped from a helicopter onto the Soufia 1 in the Arabian Sea. Three days later in Paris, thirty countries agreed to board and inspect far more of these ships. In the Channel, Royal Navy ships took turns shadowing Russian warships escorting tankers home.
 
-Can a navy that has to guard oil tankers still call itself a global navy? Tell us in the comments.
+So why can't Putin's navy protect its own oil? We look at the loss of Syria, the missing support ships, the Black Sea losses, the Admiral Kuznetsov and the Pyotr Velikiy, and the 600+ shadow-fleet tankers that a few dozen large warships cannot guard. Then the other side: Russia's submarines, Kalibr missiles, and what could happen the day a European navy boards a tanker while a Russian frigate is watching.
+
+Question for you: can a navy that has to escort its own oil tankers still call itself a global navy? Tell us in the comments, and subscribe to Terrafile for the next deep dive.
 
 CHAPTERS:
 0:00 The Soufia 1 boarding
@@ -36,7 +40,7 @@ Footage: Russian Ministry of Defence, Kremlin, EU NAVFOR Atalanta, EU NAVFOR Med
 Maps: Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2020).
 
 HASHTAGS:
-#Russia #NATO #ShadowFleet #RussianNavy #Mediterranean #Terrafile
+#Russia #ShadowFleet #RussianNavy #NATO #Putin #Terrafile
 
 SETTINGS:
-Category: Education · Altered or synthetic content: No (unless the thumbnail uses an AI image → Yes)
+Category: Education · Altered or synthetic content: YES (AI thumbnail image with a real person)
