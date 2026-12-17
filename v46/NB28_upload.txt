@@ -1,6 +1,10 @@
 NORTHBOUND 28 — UPLOAD KIT
 
-TITLE — Option 1 (my judgment; script's first line shortened to fit 70 chars):
+NEW TITLE (18 Dec, low CTR fix):
+(1) Is Russia Preparing Its People For A Nuclear Strike On Ukraine?   (63) — pair with thumbnb28b/A_HD "NUKE UKRAINE?"
+(2) Russia Is Testing Support For Nuking Ukraine — Now Poland Digs In   (65) — pair with thumbnb28c/A_HD "POLAND PREPARES FOR WAR"
+
+OLD TITLE — Option 1 (my judgment; script's first line shortened to fit 70 chars):
 Russia Is Polling Its People On Nukes — Now Poland Is Building Bunkers   (70)
 
 TITLE — Option 2 (lessons style: shock fact + "Now", one story):
@@ -10,14 +14,21 @@ THUMBNAIL TEXT
 A (my judgment): RUSSIA'S NUCLEAR POLL
 B (lessons style, question hook): NUKE UKRAINE? RUSSIA ASKS
 
-DESCRIPTION:
-Russia's main state-run pollster is quietly asking Russians whether nuclear weapons could be used to win the war in Ukraine — and whether "Russia can win a nuclear war if it is well-prepared." The Moscow Times has seen the screenshots; three outside experts say they look real. VTsIOM has not commented.
+DESCRIPTION (updated 18 Dec — matches the new title + Tusk/bunker thumbnail):
+Russia's state pollster is asking Russians if nuclear weapons could win the war in Ukraine. Poland isn't waiting to find out.
 
-In the same week, Dmitry Medvedev told European MPs a massive conventional attack could bring a nuclear response, Putin said the Sarmat missile is on combat duty, and a senior Duma defence official said Russia is "obliged" to use tactical nuclear weapons if necessary. Meanwhile Poland opened a new shelter in Malbork, near Kaliningrad, and is putting billions into bunkers, while Finland builds a drone shield along its border.
+In the same week, Moscow's main state-run pollster, VTsIOM, began asking whether Russia "can win a nuclear war if it is well-prepared". The Moscow Times has seen the screenshots; three outside experts say they look real. Dmitry Medvedev told European MPs a massive attack could bring a nuclear response, Putin said the Sarmat missile is on combat duty, and a senior Duma defence official said Russia is "obliged" to use tactical nuclear weapons if necessary.
 
-We look at what the poll actually asks, what experts think it is for, the number from 2024 most reports leave out — and the other side: no sign of a decision to use nuclear weapons, a mixed Sarmat test record, and Russia's announced holiday pause in strikes.
+Poland's answer: a new shelter in Malbork near Kaliningrad, a PLN 17 billion shelter network, 85,000 shelters being marked and a safety handbook delivered to every home. Finland is building a drone shield on its border.
 
-Is this a real step toward nuclear use, or pressure aimed at Europe? Tell us in the comments.
+In this video:
+• The exact questions Russians were asked — and who is asking
+• Why Moscow would test public support for a nuclear strike now
+• The 2024 number most reports leave out
+• How Poland is preparing — shelters, bunkers and the handbook
+• The other side: no sign of a decision to use nuclear weapons, a mixed Sarmat test record, and Russia's holiday pause in strikes
+
+Is Russia preparing its people for a nuclear strike — or is this pressure aimed at Europe? Tell us in the comments.
 
 CHAPTERS:
 0:00 The question put to Russians
@@ -42,7 +53,7 @@ Footage: Russian Ministry of Defence, Kremlin (CC BY 4.0), United Russia, Pavel 
 Maps: Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2020).
 
 HASHTAGS:
-#Russia #NuclearWeapons #Poland #NATO #Putin #Northbound
+#Russia #Poland #NuclearWeapons #Ukraine #Putin #Tusk #Northbound
 
 PIN COMMENT:
 Quick poll — reply with 1 or 2:
