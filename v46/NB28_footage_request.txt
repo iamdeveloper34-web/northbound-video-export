@@ -1,0 +1,68 @@
+NB28 — FOOTAGE FILE (line by line)
+Title: Russia Is Asking Its People About Nuking Ukraine — Now Poland Is Building Bunkers
+Video length: ~10:56
+Drive folder name: NB28 (keep it "Anyone with the link")
+
+SAME RULES AS BEFORE
+- Official sources first: kremlin.ru, Russian MoD (mil.ru), State Duma (duma.gov.ru), Russian Security Council, Polish MSWiA / MON / Polish Army, Finnish Border Guard (Rajavartiolaitos), Estonian Defence Forces, NATO, DVIDS.
+- Monitoring / Telegram / OSINT clips OK if nothing official exists — add the channel name so I can credit it.
+- No news-channel footage (BBC, Sky, CNN, Reuters etc.) unless there is no other option; no logos, no burned-in subtitles.
+- Leaders / officials: official sources only, 1 short clip each, first mention only.
+- Add a small txt: file name → post link (+ date of the footage). Mark ARCHIVE clips.
+- NOTE: I already have Russian MoD ships, NATO jets, Baltic, Finland/Estonia border, Narva, Kaliningrad airlift (NB25), Polish missile-crash site (NB04) — no need to send those again.
+
+────────────────────────────────────────
+HOOK (0:00–1:08)
+────────────────────────────────────────
+h1  SCREENSHOT of the Moscow Times article (16 Dec 2026) "Exclusive: State-Run Pollster Starts Asking Russians About Using Nuclear Weapons in Ukraine" — headline + the photo/screenshot of the questionnaire if visible. Full-page PNG, no cropping. 1–2 images.
+h2  Ordinary Russians on the street / Moscow metro / people on phones, winter (archive, any official or CC source). 3–4 clips.
+h3  Malbork, Poland: new 180-person bunker opening with interior minister Marcin Kierwiński, Dec 2026 (MSWiA / gov.pl / Polish Police official). 2–3 clips or photos.
+h4  Malbork Castle exterior / Malbork town, winter (CC / archive) — to show the place. 1–2 clips.
+h5  Russian nuclear missile launch / Yars or Sarmat launch (Russian MoD, archive). 2 clips.
+
+────────────────────────────────────────
+PART 1 — THE QUESTIONS (1:08–2:39)
+────────────────────────────────────────
+p1  VTsIOM building / VTsIOM logo on a wall / VTsIOM presentation (official vciom.ru video or photo). 1–2.
+p2  Someone filling in an online survey / phone call poll / call centre (generic archive, no logos). 2–3 clips.
+p3  Saint Petersburg street, winter (archive). 1–2 clips.
+
+────────────────────────────────────────
+PART 2 — WHY ASK THIS NOW (2:39–4:20)
+────────────────────────────────────────
+w1  Russian state TV studio / talk show set (archive, only if no burned-in logo; otherwise skip). 1–2.
+w2  Russian tactical missile systems: Iskander launch, Kinzhal on MiG-31 (Russian MoD). 3 clips.
+w3  Russian army exercises with nuclear-capable systems (non-strategic nuclear drills, 2024 / 2025 / 2026, Russian MoD). 2 clips.
+
+────────────────────────────────────────
+PART 3 — ONE WEEK (4:20–6:02)
+────────────────────────────────────────
+k1  Putin signing / announcing the updated nuclear doctrine, Nov 2024 (kremlin.ru, ARCHIVE). 1 clip.
+k2  Dmitry Medvedev meeting European parliamentarians, Moscow, 11 Dec 2026 (Russian Security Council / official). 1 clip.
+k3  Putin interview with Pavel Zarubin, 13 Dec 2026, on Sarmat (kremlin.ru). 1 clip, 3–5 s.
+k4  Sarmat: May 2026 test launch + silo / transporter footage (Russian MoD). 2–3 clips.
+k5  Aleksey Zhuravlev, State Duma defence committee (duma.gov.ru official, any recent session). 1 clip.
+
+────────────────────────────────────────
+PART 4 — THE NUMBER / EUROPE DIGS IN (6:02–8:53)
+────────────────────────────────────────
+e1  Polish shelters: bunker interiors, blast doors, shelter signs being installed (MSWiA / Polish cities official). 3–4 clips.
+e2  Poland's safety handbook ("Poradnik bezpieczeństwa") delivered to homes, 2026 (gov.pl official). 1–2 clips.
+e3  Warsaw metro as shelter / civil-defence drill in Poland (official). 1–2 clips.
+e4  Finnish Border Guard counter-drone systems, patrol vehicles/boats, Maj. Gen. Jari Tolppanen (Rajavartiolaitos official). 2–3 clips.
+e5  Estonian defence line / border fortifications (Estonian Defence Forces / ERR-free official). 1–2 clips.
+
+────────────────────────────────────────
+PART 5 — THE OTHER SIDE / WHAT TO WATCH (8:53–10:56)
+────────────────────────────────────────
+o1  Sarmat failed test site / silo satellite image (only if an official or CC image exists; else skip).
+o2  Kremlin exterior, night (archive). 1–2 clips.
+o3  Ukrainian city in winter / Christmas lights in Kyiv 2026 (official Ukrainian sources). 1–2 clips.
+o4  Polish and Finnish soldiers on the eastern border, winter (official). 2 clips.
+
+PHOTOS (owner/Muse — I won't download faces myself)
+- Greg Yudin (sociologist) — 1 photo, if a free one exists; else skip.
+- Margarita Zavadskaya (FIIA) — 1 photo from FIIA site, if allowed; else skip.
+- Marcin Kierwiński — 1 photo (gov.pl).
+
+THUMBNAIL idea (for the AI image): Putin in front, a Russian ICBM launch behind him, and a Polish bunker door / shelter sign on the other side. Text later.
