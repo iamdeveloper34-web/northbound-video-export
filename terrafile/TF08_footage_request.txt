@@ -1,0 +1,75 @@
+TF08 — FOOTAGE FILE (line by line)
+Title: Russia Threatened Britain… So Britain Answered With Storm Shadows
+Video length: ~16:15 + 5 original clips
+Drive folder name: TF08 (keep it "Anyone with the link")
+
+SAME RULES AS BEFORE
+- Official sources first: No 10 Downing Street / UK Government (gov.uk, YouTube "UK Prime Minister"), UK MoD, Royal Air Force, RUSI, kremlin.ru, Russian MoD (mil.ru), Ukrainian General Staff / Air Force / president.gov.ua, MBDA, French MoD.
+- Monitoring / Telegram / OSINT clips OK if nothing official exists — add the channel name so I can credit it.
+- No news-channel footage (BBC, Sky, CNN, Reuters etc.) unless there is no other option; no logos, no burned-in subtitles.
+- Add a small txt: file name → post link (+ date of the footage). Mark ARCHIVE clips.
+
+────────────────────────────────────────
+⭐ ORIGINAL-AUDIO CLIPS (the VO stops and the person speaks — MOST IMPORTANT)
+Send each as a clean clip WITH its original sound, 1–2 s extra before and after the line. No subtitles/logos if possible.
+────────────────────────────────────────
+CLIP1  Andy Burnham, Downing Street, 7 Dec 2026 — with Zelensky — the line:
+       "We are announcing today that we will be making available more Storm Shadow missiles for your brave defence."   (No 10 / UK PM official)
+CLIP2  Zelensky in the cockpit of the Tutor training aircraft, RAF Brize Norton, 6 Dec 2026 — 3–4 s with natural sound (president.gov.ua / RAF / UK MoD official)
+CLIP3  Andy Burnham, G20 opening session, Doral (Miami), 14 Dec 2026 — the line:
+       "There is one person who could end the killing now and bring about a permanent ceasefire, and that is President Putin."   (No 10 / G20 official feed)
+CLIP4  Vladimir Putin, G20 video address, 14 Dec 2026 — the line (English interpretation is fine): "…it's not an invasion of Russian troops."   (kremlin.ru / G20 feed)
+CLIP5  Air Chief Marshal Sir Richard Knighton, RUSI annual lecture, London, 14 Dec 2026 — 4–6 s on Russia intensifying in 2027 / "sub-threshold" activity (RUSI / UK MoD official)
+
+────────────────────────────────────────
+HOOK (0:00–1:31)
+────────────────────────────────────────
+h1  Bryansk strike on Kremniy El plant, night of 10 Mar 2026 — explosions/smoke (Ukrainian General Staff video, or monitoring Exilenova+/Astra). 2–3 clips.
+h2  Storm Shadow / SCALP missile: launch from Su-24, missile in flight, missile on aircraft (Ukrainian Air Force / MBDA / UK MoD). 3–4 clips.
+h3  Burnham and Zelensky arriving at 10 Downing Street, 7 Dec 2026 (No 10 official). 2 clips.
+
+────────────────────────────────────────
+PART 1 — THE LADDER (1:31–5:59)
+────────────────────────────────────────
+s1  Russian Foreign Ministry building / Zakharova briefing (Aug 2026, MFA official). 1–2 clips.
+s2  Russia summons British and French ambassadors, Mar 2026 (any official/monitoring). 1 clip.
+s3  Storm Shadow first delivery 2023 (ARCHIVE, UK MoD). 1 clip.
+s4  MBDA factory / Storm Shadow production line (MBDA official, ARCHIVE OK). 2 clips.
+s5  Burnham in Kyiv, 24 Aug 2026 (Ukraine's Independence Day) (No 10 / president.gov.ua). 1–2 clips.
+s6  Peskov speaking, Aug 2026 (Kremlin pool, 1 clip, first mention only).
+s7  Medvedev, Dec 2026 (official, 1 clip) — only if a clean one exists.
+s8  Zelensky arrives at RAF Brize Norton, Wes Streeting greets him, Ukrainian pilots, Tutor aircraft, 6 Dec 2026 (RAF / UK MoD / president.gov.ua). 3–4 clips.
+s9  Crimea Platform parliamentary summit, London, 7 Dec 2026 (official). 1–2 clips.
+s10 G20 summit Doral, 14 Dec 2026: venue, leaders' table, Putin on a screen (G20 / White House / No 10). 2–3 clips.
+
+────────────────────────────────────────
+PART 2 — WHY BRITAIN KEEPS GOING (5:59–8:48)
+────────────────────────────────────────
+w1  RUSI building / Knighton lecture wide shots (RUSI). 1–2 clips.
+w2  Zircon hypersonic missile launch (Russian MoD, ARCHIVE). 2 clips.
+w3  Iskander / ballistic missile launch (Russian MoD, ARCHIVE). 1–2 clips.
+w4  British defence factory / workers / trucks (illustrative, UK MoD or company official). 2 clips.
+w5  City of London / financial district (illustrative, CC). 1–2 clips.
+
+────────────────────────────────────────
+PART 3 — WHAT THE MISSILE DOES (8:48–12:09)
+────────────────────────────────────────
+m1  Storm Shadow / SCALP test footage: low flight, terrain following, impact on hardened target (MBDA / French or UK MoD official). 3–4 clips.
+m2  Su-24 bomber with Storm Shadow under the wing (Ukrainian Air Force). 2 clips.
+m3  Oryol Proton-Electrotex strike aftermath, 23 Oct 2026 (General Staff / monitoring). 1–2 clips.
+m4  Yelets Energia plant strike, 25 Oct 2026 — fire/smoke (Ukrainian Air Force / General Staff / Exilenova+). 2 clips.
+m5  Russian glide bombs (KAB/FAB with UMPK) on Su-34 (Russian MoD, ARCHIVE). 2 clips.
+m6  Russian air defence (S-400 / Pantsir) deployed (Russian MoD, ARCHIVE). 1–2 clips.
+
+────────────────────────────────────────
+PART 4 — THE REAL GIFT / OTHER SIDE / WATCH (12:09–16:15)
+────────────────────────────────────────
+o1  Operation Interflex training in the UK (UK MoD / British Army). 2–3 clips.
+o2  Ukrainian pilots training / F-16 in Ukraine (Ukrainian Air Force). 2 clips.
+o3  Russian MoD announcement of holiday ceasefires, 14 Dec 2026 (mil.ru), or Kremlin at night (ARCHIVE). 1–2 clips.
+o4  Ukrainian cities in winter / Christmas 2026 (official). 1–2 clips.
+
+PHOTOS (owner/Muse — I won't download faces myself)
+- Andy Burnham, Wes Streeting, Richard Knighton, Maria Zakharova, Dmitry Peskov — 1 official photo each if no clip.
+
+THUMBNAIL idea (AI image): Burnham (or Union Jack) in front, Storm Shadow missile launching from a jet, Putin small/angry on the other side. Text later.
