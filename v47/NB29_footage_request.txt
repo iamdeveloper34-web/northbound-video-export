@@ -1,0 +1,74 @@
+NB29 — FOOTAGE FILE (line by line)
+Title: Putin Is Up To Something Big — Russia Is Building Bases For New Units
+Video length: ~10:01
+Drive folder name: NB29 (keep it "Anyone with the link")
+
+SAME RULES AS BEFORE
+- Official sources first: kremlin.ru, Russian MoD (mil.ru / Zvezda), Lithuanian MFA / Lithuanian Armed Forces, Finnish Defence Forces, NATO (nato.int / NATO multimedia), Bundeswehr, Ukrainian president.gov.ua.
+- Monitoring / Telegram / OSINT clips OK if nothing official exists — add the channel name so I can credit it.
+- No news-channel footage (BBC, Sky, CNN, Reuters TV etc.) unless there is no other option; no logos, no burned-in subtitles.
+- Satellite images: ONLY real ones with their credit (Planet Labs / Airbus via Reuters etc.). No AI "satellite" pictures.
+- Add a small txt: file name → post link (+ date of the footage). Mark ARCHIVE clips.
+
+────────────────────────────────────────
+HOOK (0:00–0:57)
+────────────────────────────────────────
+h1  Putin at the Defence Ministry board meeting, 17 Dec 2026 — speaking, the hall, commanders listening (kremlin.ru / Russian MoD). 3–4 clips.
+h2  Andrei Belousov speaking at the same meeting, 17 Dec 2026 (kremlin.ru / MoD). 2 clips.
+h3  Russian troops / armoured column moving, winter (Russian MoD, ARCHIVE OK). 2 clips.
+
+────────────────────────────────────────
+PART 1 — WHAT HAPPENED IN THE ROOM (0:57–3:01)
+────────────────────────────────────────
+s1  Wide shots of the National Defence Control Centre hall in Moscow, Gerasimov at the table (kremlin.ru, 17 Dec 2026). 2 clips.
+s2  NATO multinational brigade / eFP troops in Lithuania, Latvia, Estonia, Poland (NATO multimedia, 2026). 2–3 clips.
+s3  German 45th Armoured Brigade in Lithuania (Bundeswehr / Lithuanian Armed Forces). 1–2 clips.
+s4  Kaliningrad: Baltic Fleet ships at Baltiysk, Iskander, S-400, city of Kaliningrad (Russian MoD, ARCHIVE OK). 3 clips.
+s5  Arctic: Russian Northern Fleet, troops in snow, Arctic base (Russian MoD, ARCHIVE). 2 clips.
+
+────────────────────────────────────────
+PART 2 — THE BUILDING HAS STARTED (3:01–4:30)
+────────────────────────────────────────
+b1  Reuters / Planet Labs / Airbus satellite images of the 5 sites, 4 Dec 2026: Novaya Vilga (Petrozavodsk) cleared forest, Kamenka training ground, Petrozavodsk storage base. Screenshots of the real images with their credit. 3–4 images.
+b2  Finnish border: border fence, Finnish border guard patrol, Finnish troops (Finnish Defence Forces / Raja). 2–3 clips.
+b3  Russian barracks construction / new military town (Russian MoD, ARCHIVE OK). 1–2 clips.
+
+────────────────────────────────────────
+PART 3 — THE MONEY + EXERCISES (4:30–5:51)
+────────────────────────────────────────
+m1  Russian defence factory / tank or missile production line (Rostec / Uralvagonzavod / MoD, ARCHIVE OK). 2–3 clips.
+m2  Russia–Belarus joint exercise (Zapad / joint drills, Belarus MoD / Russian MoD, ARCHIVE). 2 clips.
+m3  Russian strategic nuclear forces: Yars / Sarmat launcher on the move or launch (Russian MoD, ARCHIVE). 2 clips.
+
+────────────────────────────────────────
+PART 4 — KALININGRAD & THE TWIST (5:51–7:33)
+────────────────────────────────────────
+k1  Kęstutis Budrys (Lithuanian Foreign Minister) speaking, Dec 2026 (Lithuanian MFA / LRT pool). 1 clip — first mention only. + 1 clean photo.
+k2  Zelensky speaking about Kaliningrad / 40,000 troops, Dec 2026 (president.gov.ua). 1 clip.
+k3  Lithuania–Kaliningrad border: fence, border guards, road crossing (Lithuanian State Border Guard). 2 clips.
+k4  Russian soldiers at the front in Ukraine (Russian MoD or Ukrainian General Staff drone view, ARCHIVE OK). 2 clips.
+k5  European intelligence / sabotage illustration: damaged rail line, arson site, Baltic cable ship (official police / navy footage, 2025–2026). 2 clips.
+
+────────────────────────────────────────
+PART 5 — THE OTHER SIDE (7:33–8:50)
+────────────────────────────────────────
+o1  Finland and Sweden flags raised at NATO HQ (NATO, ARCHIVE 2023/2024). 1–2 clips.
+o2  Mark Rutte speaking, Dec 2026 (NATO). 1 clip — first mention only.
+o3  Putin news conference, 10 Dec 2026 (kremlin.ru). 1–2 clips.
+o4  Putin speech, Feb 2022 (ARCHIVE, kremlin.ru). 1 clip.
+o5  Zelensky and Rutte at NATO HQ Brussels, 17 Dec 2026 (NATO / president.gov.ua). 2 clips.
+o6  Patriot air defence launcher (ARCHIVE, US Army / Ukrainian AF). 1 clip.
+
+────────────────────────────────────────
+PART 6 — THREE SIGNALS + END (8:50–10:01)
+────────────────────────────────────────
+e1  Suwałki Gap: road/landscape near the Poland–Lithuania border (Polish / Lithuanian army, or drone footage). 1–2 clips.
+e2  Belarus troops on exercise (Belarus MoD, ARCHIVE). 1 clip.
+e3  Ukrainian front line, winter (Ukrainian General Staff, ARCHIVE). 1 clip.
+
+────────────────────────────────────────
+THUMBNAIL
+────────────────────────────────────────
+Option 1 (my judgment): Putin at the board meeting (real photo, kremlin.ru) + map of Russia's border with NATO, text "PUTIN ORDERS NEW BASES"
+Option 2 (lessons file): Putin + Russian troops in snow, text "PUTIN'S NEXT MOVE"
+(If AI image is used → tell me, so "Altered or synthetic content" = Yes.)
