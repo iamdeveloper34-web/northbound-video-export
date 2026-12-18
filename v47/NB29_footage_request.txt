@@ -11,6 +11,18 @@ SAME RULES AS BEFORE
 - Add a small txt: file name → post link (+ date of the footage). Mark ARCHIVE clips.
 
 ────────────────────────────────────────
+⭐ ORIGINAL-AUDIO CLIPS (VO stops, the person speaks — same as TF08)
+Send each as a clean clip WITH original sound, 1–2 s extra before and after. No subtitles/logos if possible (I add my own English subtitle).
+────────────────────────────────────────
+CLIP1  Putin, Defence Ministry board, 17 Dec 2026 (Russian audio) — the line meaning:
+       "We are forced to respond somehow, to deploy troops in areas where we face threats."   (kremlin.ru) — HOOK, 0:05
+CLIP2  Putin, same meeting — the line meaning:
+       "Russia has no intention of attacking anyone, but it is prepared to repel any aggression."   (kremlin.ru) — ~2:50
+CLIP3  Kęstutis Budrys, Lithuanian Foreign Minister, 17 Dec 2026 — the part where he says Russia is preparing facilities in Kaliningrad but lacks the forces to deploy there (English if available; Lithuanian MFA / LRT pool) — ~6:20
+CLIP4  Mark Rutte, Dec 2026 — 3–5 s saying NATO has no offensive intentions / no deal on NATO troops in Eastern Europe (NATO official, English) — ~7:55
+CLIP5  Putin, news conference 10 Dec 2026 — the line meaning "We do not plan and have never planned" to attack Europe (kremlin.ru) — ~8:05
+
+────────────────────────────────────────
 HOOK (0:00–0:57)
 ────────────────────────────────────────
 h1  Putin at the Defence Ministry board meeting, 17 Dec 2026 — speaking, the hall, commanders listening (kremlin.ru / Russian MoD). 3–4 clips.
