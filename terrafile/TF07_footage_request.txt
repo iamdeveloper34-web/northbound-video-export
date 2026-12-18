@@ -1,0 +1,82 @@
+TF07 — FOOTAGE FILE (line by line)
+Title: Russia Is Reinforcing Kaliningrad… NATO Is Racing To Hold A 65km Gap
+Video length: ~17:10 (VO 16:59 + ending)
+Drive folder name: TF07 (keep it "Anyone with the link")
+
+SAME RULES AS BEFORE
+- Official sources first: kremlin.ru, Russian MoD (mil.ru / Zvezda), president.gov.ua, Lithuanian Armed Forces / Lithuanian MoD / LRT, Polish MoD (Wojsko Polskie), Bundeswehr, NATO (nato.int), U.S. Army (DVIDS), Belarus MoD.
+- Monitoring / Telegram / OSINT clips OK if nothing official exists — add the channel name so I can credit it.
+- No news-channel footage (BBC, Sky, CNN, Reuters TV etc.) unless there is no other option; no logos, no burned-in subtitles.
+- Maps and satellite: only real images with credit. No AI "satellite" pictures.
+- Add a small txt: file name → post link (+ date of the footage). Mark ARCHIVE clips.
+
+────────────────────────────────────────
+⭐ ORIGINAL-AUDIO CLIPS (VO stops, the person speaks — same as TF08 / NB29)
+Send each as a clean clip WITH original sound, 1–2 s extra before and after. No subtitles/logos if possible (I add my own English subtitle).
+────────────────────────────────────────
+CLIP1  Putin, end-of-year news conference, 10 Dec 2026 — his answer on strengthening Kaliningrad's defence / "no one would even consider plans to annex it" (Russian, kremlin.ru) — ~0:22
+CLIP2  Zelensky, 10 Dec 2026 — the part about ~3,000 troops now and a plan for 40,000+ in Kaliningrad (president.gov.ua; English or Ukrainian) — ~0:35
+CLIP3  Putin, same news conference, 10 Dec 2026 — "we have no plans, and never had plans, to attack Europe" (Russian, kremlin.ru) — ~8:25
+CLIP4  Deividas Matulionis, Lithuanian president's national security adviser, after the State Defence Council, 14 Dec 2026 — the line about the 40,000: "Those numbers are not there, in fact…" (LRT / lrp.lt, Lithuanian or English) — ~6:22
+CLIP5  Boris Pistorius at the Rūdninkai base site, Lithuania, 1 Dec 2026 — 4–6 s about the German brigade (Bundeswehr / BMVg; German) — ~11:35
+
+────────────────────────────────────────
+HOOK (0:00–1:54)
+────────────────────────────────────────
+h1  Putin's news conference hall, 10 Dec 2026, wide shots (kremlin.ru). 2 clips.
+h2  Il-76 / An-124 transport planes landing at Chkalovsk or Khrabrovo, Kaliningrad, Dec 2026 (OSINT / monitoring; credit). 2–3 clips.
+h3  Suwałki Gap landscape: Via Baltica road, farmland, lakes, forest near the Poland–Lithuania border (Polish / Lithuanian army, drone footage). 2–3 clips.
+
+────────────────────────────────────────
+PART 1 — THE FORTRESS (1:54–3:38)
+────────────────────────────────────────
+f1  Kaliningrad city / Königsberg cathedral, aerial (ARCHIVE, official tourism or CC). 1–2 clips.
+f2  Baltic Fleet at Baltiysk: ships, naval parade (Russian MoD, ARCHIVE). 2 clips.
+f3  Iskander in Kaliningrad, S-400, Bastion launch (Russian MoD, ARCHIVE). 3 clips.
+f4  Kaliningrad transit train through Lithuania, 2022 rail dispute (ARCHIVE, Lithuanian Railways / official). 1–2 clips.
+
+────────────────────────────────────────
+PART 2 — WHERE ARE THE SOLDIERS? (3:38–7:47)
+────────────────────────────────────────
+s1  Russian 11th Army Corps / Kaliningrad units on exercise (Russian MoD, ARCHIVE). 2 clips.
+s2  Russian troops in Sumy / Kharkiv area, northern front (Russian MoD or Ukrainian General Staff drone view, 2026). 2–3 clips.
+s3  Self-propelled howitzer firing, drone crews launching (Russian MoD, ARCHIVE OK). 2 clips.
+s4  Lithuanian State Defence Council meeting, 14 Dec 2026 (lrp.lt). 1 clip.
+s5  Robertas Kaunas, Lithuanian defence minister (Lithuanian MoD), 1 clip — first mention only.
+s6  Vilnius air alert / shelter, May 2026 (official / LRT). 1 clip.
+
+────────────────────────────────────────
+PART 3 — PRESSURE, NOT INVASION? (7:47–8:59)
+────────────────────────────────────────
+p1  Russian state TV studio / Kremlin exterior (ARCHIVE, illustrative). 1–2 clips.
+p2  Crimea 2014 troops (ARCHIVE). 1 clip.
+
+────────────────────────────────────────
+PART 4 — THE 65 KM GAP (8:59–11:20)
+────────────────────────────────────────
+g1  Via Baltica traffic, military convoy through the Suwałki area (Polish army / NATO). 2 clips.
+g2  Belarus: Oreshnik system / Iskander in Belarus, Belarus–Russia nuclear drill May 2026 (Belarus MoD / Russian MoD). 2–3 clips.
+g3  Belarus exercises near Polish / Lithuanian border, Sep 2026 (Belarus MoD). 2 clips.
+
+────────────────────────────────────────
+PART 5 — NATO'S ANSWER (11:20–15:50)
+────────────────────────────────────────
+n1  German 45th Armoured Brigade: soldiers, Leopard 2 tanks in Lithuania, Rūdninkai construction site (Bundeswehr). 3–4 clips.
+n2  U.S. troops in Lithuania, 1st Infantry Division armoured battalion, Nov 2026 (DVIDS). 2 clips.
+n3  Poland East Shield: anti-tank ditches, dragon's teeth, bunkers, towers (Polish MoD). 3 clips.
+n4  German engineers with Polish sappers, Suwałki area (Bundeswehr / Polish MoD). 1–2 clips.
+n5  Baltic Defence Line: bunkers in Estonia / Latvia / Lithuania (official). 2 clips.
+
+────────────────────────────────────────
+PART 6 — OTHER SIDE + SIGNALS + END (15:50–17:10)
+────────────────────────────────────────
+e1  Russian troops in Ukraine, winter (ARCHIVE). 1 clip.
+e2  Belarus troops (ARCHIVE). 1 clip.
+e3  Sunset over Suwałki fields / Lithuanian border (any official / CC). 1 clip.
+
+────────────────────────────────────────
+THUMBNAIL
+────────────────────────────────────────
+Option 1 (my judgment): Putin + map of Kaliningrad and the gap in red, text "THE 65KM GAP"
+Option 2 (lessons file, 2–3 word emotional line): Putin + German Leopard tank, text "NATO RACES EAST"
+(If AI image is used → tell me, so "Altered or synthetic content" = Yes.)
