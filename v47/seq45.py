@@ -106,7 +106,7 @@ B('Second, they see no signs yet that Russia is preparing a conventional militar
 B('Not yet.','kx4')
 # ---- PART 5 ----
 P('nt|lv|ua|bw|zn|pa|pr|pd')
-B('Because there is another side to this,','nt1',T('4 · THE OTHER SIDE'),True)
+B('Because there is another side to this,','ua3',T('4 · THE OTHER SIDE'),True)
 B('From Moscow\'s point of view, NATO is the one that moved.','ua2')
 M('Finland and Sweden joined.')
 M('New brigades are going to Lithuania.')
