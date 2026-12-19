@@ -1,0 +1,92 @@
+TF09 — FOOTAGE FILE (line by line)
+Title: Europe Locked Russia's Sanctions Until 2029… Putin Just Lost His Veto Card
+Video length: ~17:30
+Drive folder name: TF09 (keep it "Anyone with the link")
+
+SAME RULES AS BEFORE
+- Official sources first: EU audiovisual service (audiovisual.ec.europa.eu / EbS), Council of the EU (consilium / newsroom), president.gov.ua, NATO (nato.int multimedia), White House (whitehouse.gov / YouTube), kremlin.ru, Russian MoD, Ukrainian General Staff / ZSU, DVIDS.
+- Monitoring / Telegram / OSINT clips OK if nothing official exists — add the channel name so I can credit it.
+- No news-channel footage (BBC, Sky, CNN, Reuters TV etc.) unless there is no other option; no logos, no burned-in subtitles.
+- Maps and satellite: only real images with credit. No AI "satellite" pictures.
+- Add a small txt: file name → post link (+ date of the footage). Mark ARCHIVE clips.
+
+────────────────────────────────────────
+⭐ ORIGINAL-AUDIO CLIPS (VO stops, the person speaks — same as TF07 / NB29)
+Send each as a clean clip WITH original sound, 1–2 s extra before and after. No subtitles/logos if possible (I add my own English subtitle).
+────────────────────────────────────────
+CLIP1  Donald Trump, closing news conference of the G20, Trump National Doral Miami, 15 Dec 2026 — "I believe that Putin wants to make a deal. I don't believe that Zelensky wants to make a deal." (White House) — ~0:15
+CLIP2  Kaja Kallas, doorstep / press conference after the Foreign Affairs Council, Brussels, 14 Dec 2026 — "This package will hurt Moscow. Most importantly, it extends our economic sanctions from six months until three years." (EU audiovisual service / EEAS) — ~1:20
+CLIP3  Ursula von der Leyen with Zelensky and Costa, Brussels, 17 Dec 2026 — "Today, we are disbursing three billion euros, to keep the Ukrainian state running in this time of war. We are also signing the EU-Ukraine Defence Industrial Partnership." (EU audiovisual service) — ~2:45
+CLIP4 (optional)  Zelensky arriving at the European Council, 17 Dec 2026 — the one-word answer "Peace." to reporters (EU audiovisual / president.gov.ua) — ~2:05
+If any clip has no clean official version, skip it — the line stays in the VO.
+
+────────────────────────────────────────
+HOOK (0:00–1:55)
+────────────────────────────────────────
+h1  G20 summit at Trump National Doral Miami, 14–15 Dec 2026: venue, plenary, Trump at the podium (White House / G20 host pool). 2–3 clips.
+h2  Lavrov at the G20 in Miami, 14–15 Dec 2026 (Russian MFA). 1 clip.
+h3  Putin's video address to the G20, Dec 2026 (kremlin.ru). 1 clip.
+h4  Kyiv after the Russian ballistic missile strike during the G20, 15 Dec 2026 (Ukrainian State Emergency Service / Kyiv city administration). 2 clips.
+h5  Zelensky arriving in Brussels, 17 Dec 2026 (president.gov.ua / EU audiovisual). 2 clips.
+h6  EU flags, Berlaymont / Council building, Brussels, Dec 2026 (EU audiovisual). 2 clips.
+
+────────────────────────────────────────
+PART 1 — 48 HOURS: MIAMI TO BRUSSELS (1:55–6:00)
+────────────────────────────────────────
+b1  Zelensky with von der Leyen and Costa, signing of the Defence Industrial Partnership MoU, 17 Dec 2026 (EU audiovisual). 3 clips.
+b2  Zelensky at the European Council meeting with EU leaders, 16–17 Dec 2026 (EU audiovisual / president.gov.ua). 2 clips.
+b3  Ukrainian defence industry: drone production, interceptor drones, missile workshops (Ukrainian MoD / Brave1 / ZSU). 3 clips.
+b4  Ukraine–EU Intergovernmental Conference opening clusters 4 and 5, Brussels, 18 Dec 2026 (EU audiovisual / Council). 2 clips.
+b5  Zelensky and Rutte at NATO HQ, 17 Dec 2026 — NATO multimedia B-roll (nato.int, "NATO Secretary General meets the President of Ukraine"). 2–3 clips.
+b6  Patriot launchers / PURL deliveries (DVIDS / ZSU, ARCHIVE OK). 2 clips.
+
+────────────────────────────────────────
+PART 2 — INSIDE THE 22nd PACKAGE (6:00–8:10)
+────────────────────────────────────────
+s1  Foreign Affairs Council, Brussels, 14 Dec 2026: ministers arriving, round table (Council of the EU). 2 clips.
+s2  Shadow-fleet tankers in the Baltic Sea / Gulf of Finland; Finnish or Estonian coast guard / navy shadowing tankers (Finnish Border Guard, Estonian Navy, Danish Defence; ARCHIVE OK). 3–4 clips.
+s3  Russian banks / Moscow City business district (ARCHIVE, illustrative). 2 clips.
+s4  Russian soldiers (ARCHIVE, Russian MoD) — for the visa ban line. 1–2 clips.
+s5  Belarus–EU border crossing (ARCHIVE, Polish / Lithuanian border guard). 1 clip.
+
+────────────────────────────────────────
+PART 3 — WHY THREE YEARS MATTERS (8:10–10:35)
+────────────────────────────────────────
+o1  Viktor Orbán at EU summits (ARCHIVE, EU audiovisual). 2 clips.
+o2  Druzhba pipeline / Százhalombatta refinery (ARCHIVE, MOL / official). 1–2 clips.
+o3  Hungarian election night, 12 Apr 2026; Péter Magyar sworn in, May 2026 (Hungarian parliament / official). 2 clips.
+o4  Péter Magyar in Brussels with von der Leyen, 29 Apr 2026 (EU audiovisual). 1 clip.
+o5  European Council summit, June 2026 (EU audiovisual). 1 clip.
+
+────────────────────────────────────────
+PART 4 — DOES IT HURT? (10:35–12:30)
+────────────────────────────────────────
+r1  Russian oil: tankers loading at Primorsk / Ust-Luga, oil fields (ARCHIVE, Rosneft / Transneft official). 2–3 clips.
+r2  Ryazan refinery strike, night of 17 Dec 2026 (Ukrainian General Staff / monitoring; credit). 2 clips.
+r3  Perm Lukoil refinery strike, 14 Dec 2026 (monitoring; credit). 1–2 clips.
+r4  Russian Finance Ministry building / Moscow street life (ARCHIVE, illustrative). 1 clip.
+
+────────────────────────────────────────
+PART 5 — PUTIN'S COUNTER-MOVE (12:30–14:20)
+────────────────────────────────────────
+p1  Prisoner swap at the Belarus–Ukraine border, 15–16 Dec 2026 — Ukrainian POWs returning with flags (president.gov.ua / Coordination HQ for POWs). 3 clips.
+p2  Russian POWs returning, Homel region (Russian MoD). 1 clip.
+p3  Witkoff and Kushner at the swap site, 16 Dec 2026 (White House / State Dept). 1 clip.
+p4  Russian MoD announcement of the holiday ceasefires, Dec 2026 (Russian MoD). 1 clip.
+p5  Front line, winter, Ukrainian troops (ZSU, Dec 2026). 2 clips.
+
+────────────────────────────────────────
+OTHER SIDE + ANSWERS + SIGNALS + ENDING (14:20–17:30)
+────────────────────────────────────────
+x1  Peskov briefing (ARCHIVE OK, kremlin.ru). 1 clip.
+x2  Kremlin exterior (ARCHIVE). 1 clip.
+x3  EU Council building, Brussels, winter (EU audiovisual). 1 clip.
+x4  Baltic Sea naval patrol: Finnish / Estonian / NATO ships (NATO MARCOM / navies). 2 clips.
+x5  Zelensky and EU leaders, family photo, 17 Dec 2026 (EU audiovisual). 1 clip.
+
+PHOTOS (optional)
+- Official photos from the 17 Dec signing (EU audiovisual), Rutte–Zelensky (nato.int), prisoner swap (president.gov.ua).
+
+THUMBNAIL (AI image OK — tick "Altered or synthetic content" = Yes)
+- Option 1: Putin with a big padlock / chain over the EU flag, text "LOCKED TILL 2029"
+- Option 2: Trump and Putin on one side, von der Leyen + Zelensky on the other, text "EUROPE SAID NO"
