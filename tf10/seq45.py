@@ -147,7 +147,7 @@ B('And it adds something darker.','pm1')
 B('Now here\'s the question.','pm5')
 B('Is Putin running the lie','pm2')
 # ---- PART 6: THE NUMBERS ----
-P('pm|bo|bp|ap|bc')
+P('pm|bo|bp|bc|pg')
 B('Fast forward to this month.','pm3',T('6 · 8,350 vs ~100'),True)
 B('On December ninth, Gerasimov sat with Putin again,','pm4')
 B('Ukraine\'s mapping project DeepState compared that map with its own.','pm5')
@@ -158,6 +158,7 @@ B('As noted by the Supreme Commander-in-Chief,','ce1',SB('"As noted by the Supre
 M('That\'s the claim.')
 B('By that count, the official figure','bp2')
 B('And the man who led Ukraine\'s air assault forces has a name for it.','ap1',QK('MAJ. GEN. OLEH APOSTOL · AIR ASSAULT FORCES'))
+B('Major General Oleh Apostol told the French newspaper','pm8')
 B('But here\'s the twist that turns this from a scandal into a weapon.','bg1')
 # ---- PART 7: LIES AS A WEAPON ----
 P('bg|ds|fp|wr|nk|wf')
