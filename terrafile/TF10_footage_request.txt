@@ -1,0 +1,118 @@
+TF10 — FOOTAGE FILE (line by line)
+Title: Putin Said 2,000 Ukrainians Were Trapped… The Trap Was For Russia
+Video length: ~17:30
+Drive folder name: TF10 (keep it "Anyone with the link")
+
+OWNER NOTE FOR THIS ONE: MORE FOOTAGE, LESS REPEAT.
+- Target: at least 60–80 different clips (5–20 s each). The same shot should never be needed more than twice.
+- REAL battle footage first: the 475th regiment's own videos, drone POV, helmet cam, phone videos. Watermarks are OK this time if there is no clean version (write the channel name).
+- Archive is OK only for background (label it ARCHIVE + year).
+
+SAME RULES AS BEFORE
+- Official sources first: 475th Separate Assault Regiment CODE 9.2 (Telegram / YouTube / Facebook), Phalanx (Falanha) Multidomain Operations Center, Ukrainian Ground Forces, Air Assault Forces, General Staff ZSU, president.gov.ua, Kharkiv Regional Administration (Syniehubov), DSNS Kharkiv, kremlin.ru, Russian MoD (Minoborony / Zvezda), DVIDS.
+- Monitoring / Telegram / OSINT clips OK — add the channel name so I can credit it.
+- No news-channel footage (BBC, CNN, Sky, Reuters TV…). If BBC Ukraine has the only Flint interview, send the regiment's own version instead.
+- Maps: only real screenshots (DeepState, ISW). No AI "maps" or AI "satellite" images.
+- Add a small txt: file name → post link (+ date of the footage). Mark ARCHIVE clips.
+
+────────────────────────────────────────
+⭐ ORIGINAL-AUDIO CLIPS (VO stops, the person speaks — same as TF09 / NB30)
+Send each as a clean clip WITH original sound, 1–2 s extra before and after. No subtitles/logos if possible (I add my own English subtitle).
+────────────────────────────────────────
+CLIP1  Vladimir Putin, visit to the reserve command post of the Joint Group of Forces, 16 Oct 2026 — the line about encircling "about two thousand people… on an area of 460 square kilometres… an unusual event" (kremlin.ru video of the visit) — VO ~0:30
+CLIP2  Valery Gerasimov reporting to Putin at the same visit, 16 Oct 2026 — the line that the encirclement in northern Kharkiv region is complete / 461 sq km / 28 settlements (kremlin.ru / Russian MoD) — VO ~0:20
+CLIP3  Lt. Col. Oleksandr Nastenko "Flint", 475th Assault Regiment — "We decided not to engage them head-on, but to outflank them" and/or "The situation was dire… advance reconnaissance groups had already entered Prykolotne" (475th regiment video chronicle, 20 Nov 2026; Ukrainian) — VO ~4:00–5:00
+CLIP4  Andrei Belousov, Defence Ministry board, Moscow, 17 Dec 2026 — the line with "more than 8,350 square kilometres" (kremlin.ru) — VO ~12:30
+CLIP5 (optional)  Volodymyr Zelensky on the Russian maps at the Abu Dhabi talks, ~11–12 Nov 2026 — "the Russians think… they have occupied half of…" (president.gov.ua evening address) — VO ~10:30
+If any clip has no clean official version, skip it — the line stays in the VO.
+
+────────────────────────────────────────
+PART 0 — COLD OPEN (0:00–1:30)  ⚡ fast cuts, 1–2 s each
+────────────────────────────────────────
+o1  Putin + Gerasimov at the command post, 16 Oct 2026 — wide, screens, map wall (kremlin.ru) — 3–4 different angles
+o2  Russian MoD "Bear Corner" briefing video / map from September 2026 (Minoborony, TASS) — the real map they showed
+o3  475th regiment: tanks firing in Vilkhuvatka (their Nov 20 video) — 2–3 shots
+o4  Drone POV: FPV / bomber drone hitting Russian vehicle or position in the Velykyi Burluk area (475th, Phalanx) — 3–4 shots
+o5  "Stargate" evacuation drone carrying a wounded soldier (any official Ukrainian video) — 1–2 shots
+o6  Abu Dhabi talks Nov 10–11, 2026: table / delegations / Medinsky (UAE MFA, president.gov.ua, Kremlin pool) — 2 shots
+
+────────────────────────────────────────
+PART 1 — THE LIE STARTS: BISHKEK (1:30–3:00)
+────────────────────────────────────────
+a1  Putin at the press conference in Bishkek, 1 Sep 2026 (kremlin.ru) — 2–3 shots (no audio needed)
+a2  Russian MoD daily briefing videos, Sep 3–15, 2026, Kharkiv / Velykyi Burluk direction — Russian artillery, Uragan, assault groups (Minoborony) — 5–6 shots, label "Russian MoD claim"
+a3  Kharkiv region border area: villages Vasylivka / Dovzhanka / Blahodatne / Velykyi Burluk — any real drone video (Ukrainian units, Kharkiv OVA) — 3 shots
+a4  ISW map screenshot of northern Kharkiv, Sep 7, 2026 (real screenshot from understandingwar.org) — 1
+a5  DeepState map screenshot of the same area, Sept and Nov 2026 — 2
+
+────────────────────────────────────────
+PART 2 — "BEAR CORNER": RUSSIA'S PLAN (3:00–5:00)
+────────────────────────────────────────
+b1  Russian troops crossing / fighting near Artilne, summer 2026 (Russian MoD or Ukrainian drone footage) — 3 shots
+b2  Russian assault groups, motorcycles / quad bikes / infiltration in Kharkiv region 2026 (Ukrainian drone footage of them being hit) — 4–5 shots
+b3  Vovchansk ruins, 2026 (Ukrainian units, DSNS, Kharkiv OVA) — 3 shots
+b4  475th regiment CODE 9.2: Flint / command post / drone operators at screens (regiment video) — 3–4 shots
+b5  Ukrainian reinforcements moving in, Sept 2026 (Ground Forces / 475th) — 2–3 shots
+
+────────────────────────────────────────
+PART 3 — THE BAIT AND THE DEEP STRIKE (5:00–8:30)  ⚡ most action here
+────────────────────────────────────────
+c1  Tanks on the main road into Vilkhuvatka, firing and withdrawing (475th video) — ALL angles you can find, incl. the drone view of their own tank — 4–6 shots
+c2  Fire Point / long-range drones launching and hitting Russian reserves (475th, Phalanx, Fire Point official) — 3–4 shots
+c3  Drones dropping mines on roads / mined road / vehicle hitting a mine (475th, Phalanx, any official Ukrainian unit) — 4–5 shots
+c4  Radio repeaters / mesh network / antenna masts set up by Ukrainian troops (any official Ukrainian video) — 2 shots
+c5  Interceptor drones (Ukrainian) taking off / hitting Russian drones — 3 shots
+c6  "Vampire" heavy bomber drone night strikes (official Ukrainian) — 3 shots
+c7  "Stargate" evacuation drone — loading, flying, landing — 3–4 shots
+c8  Bradleys + tanks clearing a village edge, Kharkiv 2026 (475th / Ground Forces) — 3–4 shots
+c9  Destroyed Russian equipment in the area (475th / Ukrainian units) — 3–4 shots
+
+────────────────────────────────────────
+PART 4 — THE SECRET COMES OUT (8:30–10:00)
+────────────────────────────────────────
+d1  475th regiment video chronicle, 20 Nov 2026 — flag raising in liberated villages, soldiers walking into villages — 4–5 shots
+d2  Ukrainian soldiers with flag in Vilkhuvatka / Prykolotne / Dovzhanka — 2–3 shots
+d3  "Vivaldi" and "Whale" operations footage (official Ukrainian, late 2026) — 2 shots each
+d4  Ukrainian General Staff / Syrskyi or Drapatyi briefing about the three operations (official) — 1–2 shots
+
+────────────────────────────────────────
+PART 5 — THE FAKE MAP GOES TO ABU DHABI (10:00–11:30)
+────────────────────────────────────────
+e1  Abu Dhabi talks, 10–11 Nov 2026 — delegations, Medinsky arriving, US team, Grynkewich if visible (official sources only) — 4 shots
+e2  Zelensky evening address about the Russian maps (president.gov.ua) — 2 shots
+e3  Ukrainian troops filming themselves in places Russia claimed (video Zelensky referred to, or the 7th Air Assault Corps video in Tersyanka) — 3–4 shots
+
+────────────────────────────────────────
+PART 6 — THE NUMBERS: 8,350 vs ~100 (11:30–13:00)
+────────────────────────────────────────
+f1  Putin + Gerasimov with the map, 9 Dec 2026 (kremlin.ru) — 3 shots, incl. the map close-up
+f2  DeepState comparison of the Russian MoD map vs real front (real screenshot, Dec 15–16) — 1–2
+f3  Defence Ministry board, 17 Dec 2026: hall, Belousov at podium, Putin (kremlin.ru) — 3 shots (NOT the same as NB30 clips if possible)
+f4  ISW map / chart of 2026 gains (real screenshot) — 1
+f5  Maj. Gen. Oleh Apostol (Air Assault Forces official video) — 1–2 shots
+
+────────────────────────────────────────
+PART 7 — LIES AS A WEAPON (13:00–14:30)
+────────────────────────────────────────
+g1  79th Air Assault Brigade footage, Dec 2026 — positions, artillery landing behind them, drone views (official brigade channel) — 4 shots
+g2  Russian artillery / KAB glide bombs hitting empty fields (Ukrainian drone footage) — 3 shots
+g3  Russian commanders at map tables (Russian MoD) — 2 shots
+
+────────────────────────────────────────
+PART 8 — WHAT NEXT (14:30–16:30)
+────────────────────────────────────────
+h1  North of Kharkiv city: Hoptivka, Dec 2026 (Ukrainian units / Kharkiv OVA) — 2–3 shots
+h2  Winter front, frozen fields, drones over snow, Kharkiv region Dec 2026 — 4 shots
+h3  Russian MoD claim video for the Vovchansk area village, 20 Dec 2026 (label "Russian claim, unconfirmed") — 1–2 shots
+h4  Kharkiv city after strikes, Dec 2026 (DSNS Kharkiv) — 2 shots
+
+────────────────────────────────────────
+PART 9 — CLOSE (16:30–17:30)
+────────────────────────────────────────
+i1  Best 6–8 shots from above again (I will reuse at most once each)
+i2  Thumbnail images (AI OK; Altered content = Yes): Putin + Gerasimov looking at a map, Ukrainian tanks/drones, red "trap" feel. Two options please.
+
+────────────────────────────────────────
+NOT FOUND / CHECK NOTES FOR MUSE
+- Exact T-80 / Abrams claim: some channels say one T-80 and one Abrams were the bait. Send the source if the regiment shows it; if not, I keep it as "two tanks".
+- If CLIP1/CLIP2 are only on Russian TV with logos, try kremlin.ru video download first.
