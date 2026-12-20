@@ -1,22 +1,33 @@
 TERRAFILE EP10 — UPLOAD KIT
 
+FINAL TITLE (owner-chosen style, 58):
+Russia Is Losing In Kharkiv And It Could Cost Putin The War
+
 TITLE — option 1 (my judgment, 65):
 Putin Said 2,000 Ukrainians Were Trapped… The Trap Was For Russia
 
 TITLE — option 2 (lessons file, "— Now" formula, 65):
 Putin's Generals Faked A Win In Kharkiv — Now Ukraine Is Using It
 
+THUMBNAIL — owner's AI thumbnail: "THE TRAP REVERSED" (altered content = YES)
 THUMBNAIL — option 1 (my judgment): thumbtf10/option1_HD.jpg  "THE TRAP WAS FOR RUSSIA"
 THUMBNAIL — option 2 (lessons: short emotional line, "?" on the unproven part): thumbtf10/option2_HD.jpg  "PUTIN'S GENERALS LIED?"
 Both use Muse's AI images (cropped; their baked-in text hidden under our banner).
 → YouTube "Altered or synthetic content" = YES (AI images of Putin / Gerasimov).
 
 DESCRIPTION:
-On 16 October, Russia's top general told Putin that 2,000 Ukrainian soldiers had been encircled and destroyed in the Kharkiv region. Six days earlier, according to Ukraine's 475th Assault Regiment, a Ukrainian ring had already closed around the Russian wedge.
+Putin was told 2,000 Ukrainian soldiers were trapped in Kharkiv. His top general reported them destroyed. But according to Ukraine's 475th Assault Regiment, the ring had already closed six days earlier — around the Russians.
 
-This is the story of Operation Bear Trap: two tanks used as bait, drones laying mines up to 30 km inside Russia, a flying evacuation drone called "Stargate", and a flank attack while Moscow watched the front. Then we follow the same fake map from Putin's desk to the peace talks in Abu Dhabi, and into Russia's own artillery plans.
+In this video, we follow Operation Bear Trap from start to finish:
+🔹 Russia's "Bear Corner" pincer plan and Putin's 2,000-trapped claim, in his own words
+🔹 How two Ukrainian tanks were used as bait to pull Russian reserves into the open
+🔹 The drones that laid mines on Russian supply roads up to 30 km inside Russia
+🔹 "Stargate", the flying evacuation drone that pulled wounded soldiers out of the kill zone
+🔹 Why the Institute for the Study of War found no evidence of the Russian "pocket"
+🔹 How the same fake map reached the Abu Dhabi peace talks — and why Belousov's 8,352 km² claim is about 75 times what ISW can confirm
+🔹 Why Ukrainian commanders say Russia's false maps are now a weapon for Ukraine
 
-We separate what is confirmed from what is claimed. Russian loss figures come from the Ukrainian side and can't be independently checked. Scenarios at the end are analysis, not predictions.
+We separate what is confirmed from what is claimed. Russian loss figures come from the Ukrainian side and can't be independently checked. The scenarios at the end are analysis, not predictions.
 
 Chapters:
 0:00 Putin's "2,000 trapped"
@@ -37,10 +48,10 @@ Do you think Putin knows the real map, or does he believe his generals? Tell us 
 
 Subscribe to Terrafile, so you know what changed, and what it means for you.
 
-#Ukraine #Russia #Kharkiv #BearTrap #Putin #Gerasimov #ISW #UkraineWar
+#Ukraine #Russia #Putin #Kharkiv #BearTrap #UkraineWar #Gerasimov #ISW #Geopolitics
 
 TAGS:
-operation bear trap, kharkiv, velykyi burluk, putin 2000 encircled, gerasimov, putin generals lie, russian fake map, abu dhabi peace talks, belousov 8352, isw, 475th assault regiment, code 9.2, stargate drone, abrams t-80, ukraine war news, terrafile
+Ukraine war, Russia Ukraine war, Putin, Gerasimov, Operation Bear Trap, Bear Trap Kharkiv, Kharkiv counteroffensive, Kharkiv region, Code 9.2, 475th assault regiment, Abrams tank Ukraine, T-80, Vilkhuvatka, Velykyi Burluk, Prykolotne, fake encirclement, Putin 2000 encircled, ISW, Fire Point drone, StarGate drone, drone evacuation, Abu Dhabi peace talks, Zelensky, Medinsky, Belousov, Ukraine news today, Ukraine liberates villages, Ukraine war analysis, military news, geopolitics
 
 PINNED COMMENT (neutral poll):
 Do you think Putin knows the real front line? Reply 1 = he knows, 2 = his generals are fooling him.
