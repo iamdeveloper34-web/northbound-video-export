@@ -1,0 +1,70 @@
+NB30 — FOOTAGE FILE (line by line)
+Title: Crimean Bridge Hit Twice in 48 Hours, NATO F-16 Shoots Down Drone — Russia Unveils 1,000km Missile
+Video length: ~11 min
+Drive folder name: NB30 (keep it "Anyone with the link")
+
+SAME RULES AS BEFORE
+- Official sources first: Romanian MApN (@MApNRomania / mapn.ro), Romanian Presidency (presidency.ro), Romanian Naval Authority / ISU Tulcea, Ukrainian General Staff / ZSU / SBU, Russian MoD (mil.ru / Zvezda), kremlin.ru, Aksyonov's Telegram, DVIDS / NATO.
+- Monitoring / Telegram / OSINT clips OK (Crimean Wind, ASTRA, Exilenova+, etc.) — add the channel name so I can credit it.
+- No news-channel footage with logos or burned-in subtitles unless there is no other option.
+- Maps and satellite: only real images with credit (Vantor/Maxar, Planet, ICEYE, Copernicus). No AI "satellite" pictures.
+- Add a small txt: file name → post link (+ date of the footage). Mark ARCHIVE clips.
+
+────────────────────────────────────────
+⭐ ORIGINAL-AUDIO CLIPS (VO stops, the person speaks — same as NB29 / TF09)
+Send each as a clean clip WITH original sound, 1–2 s extra before and after. I add my own English subtitle.
+────────────────────────────────────────
+CLIP1  Nicușor Dan, security briefing / statement, 19 Dec 2026 — the part where he says there is "no doubt" the drones were Russian and came from Crimea (Romanian; presidency.ro / Romanian TV pool) — script ~2:55
+CLIP2  Andrei Belousov, expanded MoD board meeting, 17 Dec 2026 — the line announcing serial production of the "Kamerton" missile system (Russian; Russian MoD / kremlin.ru) — script ~6:30
+CLIP3  Sergey Aksyonov video on the bridge attack, 18 or 20 Dec 2026, if he spoke on camera (Russian; his Telegram) — script ~1:45 / ~2:15
+CLIP4 (optional)  Marat Khusnullin saying the bridge has "no critical damage", 18 Dec 2026 (Russian; government / TASS pool) — script ~1:40
+If any clip has no clean official version, skip it — the line stays in the VO.
+
+────────────────────────────────────────
+HOOK (0:00–1:00)
+────────────────────────────────────────
+h1  Crimean Bridge strike, night of 18 Dec 2026 — explosions / fire on the rail span (monitoring: Crimean Wind, ASTRA). 2–3 clips.
+h2  Romanian F-16s at Borcea / Fetești (MApN, ARCHIVE OK). 2 clips.
+h3  Burning ship off Sulina, 18 Dec 2026 — Oris Sofi / GMA Sultan / Queen B II (Romanian Naval Authority / ISU / monitoring). 2–3 clips.
+h4  Russian missile launch (ARCHIVE, Russian MoD — Iskander launch is fine, marked illustrative). 1–2 clips.
+
+────────────────────────────────────────
+PART 1 — KERCH STRAIT (1:00–3:30)
+────────────────────────────────────────
+k1  Crimean Bridge road span collapse, 17 Nov 2026 (SBU video). 1–2 clips.
+k2  Satellite image of the damaged bridge (Vantor, 19 Nov 2026 + any new one after 18 Dec). Photos.
+k3  Trains / rail deck of the bridge (ARCHIVE OK). 1–2 clips.
+k4  Kerch night of 20 Dec 2026 — explosions, air defence firing, gunfire (monitoring, Crimean Wind). 2–3 clips.
+k5  Morning photo of the rail arch still standing, 20 Dec (Crimean Wind). Photo.
+k6  Ilsky refinery fire, Krasnodar Krai, night of 18–19 Dec 2026 (monitoring / General Staff). 2 clips.
+k7  Primorsko-Akhtarsk Shahed base strike, 19 Dec (General Staff / monitoring). 1 clip.
+k8  Morozov plant, Leningrad region, 1 Dec 2026 strike (monitoring) + Iskander / Yars ARCHIVE (Russian MoD). 2–3 clips.
+
+────────────────────────────────────────
+PART 2 — BLACK SEA / ROMANIA (3:30–6:00)
+────────────────────────────────────────
+r1  Sulina port and Danube mouth (ARCHIVE / drone footage). 1–2 clips.
+r2  The three ships burning / rescue vessels, 18 Dec 2026 (Romanian Naval Authority / ISU Tulcea / Romanian Coast Guard). 3 clips.
+r3  Nicușor Dan at the briefing, 19 Dec (presidency.ro) — muted B-roll. 1–2 clips.
+r4  Romanian F-16 takeoff / air policing (MApN, NATO AIRCOM; ARCHIVE OK). 2–3 clips.
+r5  RO-Alert / MApN post screenshots of 19 Dec shootdown — send the real post link, I'll build it (no fake screenshot).
+
+────────────────────────────────────────
+PART 3 — KAMERTON + RUSSIAN STRIKES (6:00–8:30)
+────────────────────────────────────────
+m1  Belousov at the MoD board meeting, 17 Dec 2026 (Russian MoD / kremlin.ru) — B-roll. 2 clips.
+m2  Novator / Russian missile production (ARCHIVE, Russian MoD / Almaz-Antey). 1–2 clips.
+m3  Russian drone + missile attack on Ukraine, night of 18–19 Dec 2026 (Ukrainian Air Force / SES). 2 clips.
+m4  Geran-4 jet drone (monitoring, clearly labelled) and NASAMS / AN/MPQ-64 radar (ARCHIVE, Norwegian MoD / Raytheon / DVIDS). 2–3 clips.
+m5  Ukrainian troops, Lyman direction, Dec 2026 (ZSU brigade channels). 2 clips.
+
+────────────────────────────────────────
+SIGNALS + ENDING (8:30–11:00)
+────────────────────────────────────────
+x1  Crimean Bridge wide shots (ARCHIVE). 1–2 clips.
+x2  NATO jets over the Black Sea / Eastern Sentry (NATO / DVIDS). 2 clips.
+x3  Russian missile factory / launcher (ARCHIVE, illustrative). 1 clip.
+
+THUMBNAIL (AI image OK — "Altered or synthetic content" = Yes)
+- Option 1: Crimean Bridge on fire at night + F-16, text "CRIMEA CUT OFF?"
+- Option 2: Putin + missile launch, text "1,000 KM MISSILE"
