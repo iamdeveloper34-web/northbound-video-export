@@ -1,0 +1,75 @@
+NB31 — FOOTAGE FILE (line by line)
+Script: "Massive Europe Explosives Blast Tied to Russia — As Ukraine Launches Operation Griffin's Claws"
+VO length: ~9–10 min
+Drive folder name: NB31 (keep it "Anyone with the link")
+
+NEW RULE FROM NB30 (owner approved 21 Dec): MORE REAL FOOTAGE, LESS ARCHIVE.
+- NB30's AVD dropped exactly where archive bridge footage repeated (min 2–4).
+- So this time: 4–5 REAL eyewitness clips for EVERY major event (phone, CCTV, dashcam, drone POV, helmet cam).
+- Watermarked eyewitness clips are OK if there is no clean version — write the channel name.
+- If you can't find enough real footage for a section, write it in the NOT FOUND list so I can shorten that section or carry it with maps.
+
+SAME RULES AS BEFORE
+- Official sources first (Serbian government / Interior Ministry / President's office, Eurojust, kremlin.ru, Russian MoD, Ukrainian General Staff, Unmanned Systems Forces / Magyar's channel, DSNS, Zaporizhzhia OVA).
+- Monitoring / Telegram / OSINT clips OK — add the channel name for credit.
+- No news-channel footage (BBC, CNN, Sky, Reuters TV, N1, RTS…) — if the only copy is on a TV channel, look for the original uploader.
+- No AI maps or AI satellite images. Real satellite images only (Maxar/Vantor/Planet via the outlet that published them).
+- Add a small txt: file name → post link + date of the footage.
+
+────────────────────────────────────────
+⭐ ORIGINAL-AUDIO CLIPS (VO stops, the person speaks)
+Clean clip WITH original sound, 1–2 s extra before and after. I add our own English subtitle.
+────────────────────────────────────────
+CLIP1  Robert "Magyar" Brovdi, Unmanned Systems Forces — any video of him naming / explaining "Griffin's Claws" or the goal "to demilitarize Crimea" (his own Telegram/YouTube, USF official; NOT the Kyiv Independent text interview) — VO "unveiled Operation Griffin's Claws"
+CLIP2  Russian ambassador in Belgrade, Alexander Botsan-Kharchenko — calling the US assessment "an absolute lie" (video from the embassy / Serbian state agency Tanjug / Russian MFA) — VO "Moscow furiously rejected it…"
+CLIP3  Serbian President Aleksandar Vučić (or Justice Minister / chief prosecutor) — the line agreeing to international help / Eurojust, or "all options are on the table" (predsednik.rs / official channel) — VO "Serbia agreed to internationalize the inquiry"
+CLIP4 (optional)  Sergey Aksyonov — announcing power restrictions in Crimea, 20 Dec 2026 (his official Telegram video) — VO "confirmed by Russian-installed officials…"
+If any clip has no clean official version, skip it — the line stays in the VO.
+
+────────────────────────────────────────
+⭐ REAL EXACT-MOMENT FOOTAGE (most important this time)
+────────────────────────────────────────
+SERBIA — PRVA ISKRA, BARIČ, 12 DEC 2026 (03:38–03:55)
+r1  CCTV / phone videos of the blasts — the flashes, the mushroom cloud, the shockwave (as many angles as possible, 5–8 clips)
+r2  The CCTV clip that shows the "elongated object" crossing the sky before the blast (jfeed / Serbian outlets showed it — find the original uploader)
+r3  Shockwave reaching homes: windows breaking, car alarms, dashcam (2–4 clips)
+r4  Morning after: fires in the ruins, drone view of the destroyed plant (Serbian Interior Ministry MUP, Obrenovac municipality, residents) — 4–5 clips
+r5  Damaged houses, injured people helped, evacuations (6,000 residents moved) — 3–4 clips
+r6  Eurojust / international investigators arriving in Belgrade, 21 Dec (Serbian Prosecution, Eurojust official) — 1–2 clips
+r7  Prva Iskra plant before (archive, official company/government video) — 1 clip, label ARCHIVE
+
+CRIMEA — NIGHT OF 19–20 DEC + BLACKOUT
+r8  Kerch strike videos, night of 19–20 Dec: air defence fire, explosions, flashes near the bridge (Crimean Wind, ASTRA, local residents) — 5–6 NEW clips (not the ones from NB30)
+r9  Satellite image of the deformed rail arch, 20 Dec (the OSINT post Euromaidan/Kyiv Post used) — 1–2 images
+r10 Crimea blackout on 20 Dec: dark streets in Sevastopol / Simferopol / Kerch, people with flashlights, generators, queues — 5–6 clips
+r11 Trains stopped / turned back at Taman, empty station Kerch-Yuzhnaya, 20–21 Dec — 2–3 clips
+r12 Sevastopol fuel rationing (40-litre limit), queues at petrol stations, 19–21 Dec — 3–4 clips
+r13 R-280 highway: drone strikes on Russian trucks/fuel tankers near Mariupol / Berdiansk / Melitopol (USF, Magyar's Birds, monitoring) — 5–6 clips
+r14 Strikes on Crimean substations ("Crimea Switch-Off") — drone video of hits on power sites — 3–4 clips
+r15 Strikes on S-400 / Pantsir in Crimea (USF / General Staff videos) — 3–4 clips
+r16 FP-5 Flamingo and Neptune launches (official Ukrainian video; label ARCHIVE if not from 20 Dec) — 2–3 clips
+
+UKRAINE — RUSSIAN DRONE WAVES 20–21 DEC
+r17 Zaporizhzhia, 21 Dec morning strike near the sidewalk — aftermath (DSNS, Zaporizhzhia OVA / Fedorov) — 3–4 clips
+r18 Jet-powered Shahed (Geran-3) in flight / being shot down at night (Ukrainian Air Force, mobile fire groups) — 3–4 clips
+r19 Ukrainian interceptor drones hitting Shaheds (official) — 2–3 clips
+r20 Kostyantynivka, Dec 2026 — Ukrainian units' drone footage (official brigade) — 2 clips
+
+────────────────────────────────────────
+OTHER B-ROLL (smaller amounts)
+────────────────────────────────────────
+o1  Serbian artillery makers Krušik and Sloboda — factory / shells (official company or Serbian MoD video; ARCHIVE label) — 2 clips
+o2  Russian embassy Belgrade exterior / Serbian–Russian flags (official) — 1 clip
+o3  GRU headquarters Moscow (archive, label ARCHIVE) — 1 clip
+o4  Magyar / USF command post, operators at screens (USF official) — 3 clips
+o5  Crimean Bridge road span collapse, 17 Nov 2026 (official SBU / General Staff video) — 1–2 clips only
+
+────────────────────────────────────────
+THUMBNAIL
+────────────────────────────────────────
+Two AI images please (Altered content = Yes):
+ 1) The Serbian blast at night (mushroom cloud) + Putin face on the side
+ 2) Crimea dark at night + burning trucks on a highway, Putin/Magyar not needed
+Do NOT bake text into the image this time (our banner covers the bottom).
+
+NOT FOUND list: write which r-numbers had little or no real footage.
