@@ -1,0 +1,64 @@
+TF11 — FOOTAGE FILE
+Title: "Putin Sent Freed POWs Back to Die — 401 Are Now Dead or Missing"
+VO ~15 min (+ ~1 min of original clips)
+Drive folder name: TF11 (keep it "Anyone with the link")
+
+RULES (same as NB31)
+- REAL footage first. 4–5 real clips per major event. Watermarked eyewitness/official clips are OK if there is no clean version — write the channel name in the file name.
+- Official sources first: Ukraine Coordination HQ for POWs, HUR (gur.gov.ua / I Want to Live "Хочу жить" Telegram & YouTube), Ukrainian President's Office, Khartiia Corps (13th NG brigade) official channels, Russian MoD (exchange videos), German government (bundesregierung.de / Merz), G20 official.
+- No TV news channel footage. If the only copy is on a TV channel, find the original uploader.
+- Add a small txt: file name → link + date.
+- NOT FOUND list at the end: write which numbers had little or no footage.
+
+────────────────────────────────────────
+⭐ ORIGINAL-AUDIO CLIPS (VO stops, the person speaks)
+Clean clip WITH original sound, 1–2 s extra before and after. We add our own English subtitle.
+────────────────────────────────────────
+CLIP1  HUR / Andriy Yusov or other HUR spokesperson speaking about returned Russian POWs being sent back to the front / the 401 list (Dec 2026; if none, any 2025–26 HUR video on this topic, write the date)
+CLIP2  Marina Frolova (or another Russian POW wife/mother) video appeal to Putin "not to send former POWs back to the war zone" (Telegram, 2025) — original uploader, not a TV channel
+CLIP3  "I Want to Live" / HUR interview with a Russian soldier captured for the SECOND time (Russian), describing no rest and being sent straight back (best: Dmitry Ivanov or Shagaa Saktaagai, 2025)
+CLIP4  Khartiia official video: Russian soldier captured in the Kupiansk gas pipe (30 Nov 2026) talking about mice / water / comrades who starved
+CLIP5  Friedrich Merz at the G20, Doral (Miami), 14 Dec 2026: "How many more Russian soldiers do you plan to sacrifice in this war?" (Bundesregierung / G20 official / Merz's own channel; German or English both OK)
+Optional CLIP6  Lavrov at the G20 table / leaving (no speech needed) — for the "did not answer" line
+
+────────────────────────────────────────
+⭐ REAL EXACT-MOMENT FOOTAGE (most important)
+────────────────────────────────────────
+THE EXCHANGE, 15–16 DEC 2026
+r1  Buses at the Belarus–Ukraine border, men getting off, crying, hugging (Ukrainian Coordination HQ, President's Office) — 5–6 clips
+r2  Russian side of the same exchange: Russian MoD video of returned Russian soldiers (buses, plane, "Thank you" chants) — 3–4 clips
+r3  Ukrainian families waiting with photos and flags, 15–16 Dec — 3 clips
+r4  Earlier big swaps for variety (May–June 2025, label ARCHIVE + date) — 2–3 clips
+
+MOSRENTGEN / RUSSIAN SIDE
+r5  Mosrentgen area / military hospital or base near Moscow where returnees are taken (Russian MoD footage, any date, ARCHIVE label) — 2 clips
+r6  Russian military trucks moving troops toward Donetsk (any official Russian MoD convoy footage, ARCHIVE) — 2 clips
+
+THE LIST / I WANT TO LIVE
+r7  Screenshots or screen-recording of the I Want to Live list of 401 names (official Telegram/site), 17 Dec 2026 — 2–3 (crop personal photos if any)
+r8  I Want to Live call-centre / hotline operators, HUR official video — 2 clips
+r9  Russian POWs in Ukrainian camps (official Coordination HQ / HUR videos) — 3 clips
+
+THE PIPE, KUPIANSK
+r10 Khartiia video 30 Nov 2026: storming the barricade in the pipe, prisoners coming out — 4–5 clips
+r11 Operation Veles (Oct 2026): soldiers moving inside the 1.2 m pipe, scooters in the pipe, exits — 4 clips
+r12 Drone video of pipe exits / Kupiansk area, Achilles regiment strike on the pipeline — 2–3 clips
+
+G20, DORAL, 14 DEC 2026
+r13 G20 plenary room, leaders at the table, Putin on the video screen — 3 clips
+r14 Merz arriving / press conference in Doral — 2 clips
+r15 Lavrov at the G20 — 1–2 clips
+
+FRONT LINE (for "back to the front" lines)
+r16 Russian infantry assaults being hit by drones, Dec 2026 (official Ukrainian units) — 4–5 clips
+r17 Captured Russian soldiers surrendering to drones / on camera, 2026 — 3 clips
+
+────────────────────────────────────────
+THUMBNAIL
+────────────────────────────────────────
+Two AI images please (Altered content = Yes), no text baked in:
+ 1) Russian soldiers in grey prison jackets stepping off a bus at night, a dark front line behind them, Putin's face on the side
+ 2) Close-up of a Russian soldier's face half in shadow inside a dark pipe, Putin small on the side
+Thumbnail text will be: "SENT BACK TO DIE"
+
+NOT FOUND list: write which numbers had little or no real footage.
