@@ -1,7 +1,9 @@
-# 🔒 LOCKED: Terrafile map style (owner, 24 Dec 2026)
+# 🔒 LOCKED: map style for Terrafile AND Northbound (owner, 24 Dec 2026)
 
 Approved sample: `TF_map_sample_LOCK.mp4` (27 s, TF12 lines). Owner: "isko .md main saved krein".
-**Use on every Terrafile map from now on. Terrafile only; Northbound keeps its own style.** Where older notes (channel-style-guide.md, TF handoff §10) differ on maps, this file wins.
+**Use on every map of both channels from now on.** Owner, later the same day: "nb ke liye bhi yahi style hoga", with real PNGs for aircraft, drones and equipment on both channels; Claude does the animation.
+Where older notes differ on maps (channel-style-guide.md, TF handoff §10, northbound-style-guide.md "Locked visual style" 1–5, northbound-locked-rules.md B.4), this file wins. Everything else in the Northbound rules (script, cards, mix, titles) stays as it is.
+Only the map look is shared. Topic, script, footage, music and links stay separate (nb-tf-separation-locked.md), and **each channel uses its own PNG files**.
 
 ## 1. Map look
 - Real satellite map, seen from above (camera pitch about 80°, almost flat). Natural colours: real green/brown land, relief light and shadow on mountains, real sea depth.
@@ -22,11 +24,13 @@ Approved sample: `TF_map_sample_LOCK.mp4` (27 s, TF12 lines). Owner: "isko .md m
 - Big number on the map in the same Oswald style (e.g. "≈ 250 JETS"), counting up.
 
 ## 4. Explanation by animation
-- 3D jets with shadows; they bank and fly real curved paths.
+- **Aircraft, drones, missiles, ships, launchers and radars are real photo cut-outs (PNG), not 3D models.** The 3D jets in the approved sample were stand-ins.
+- The PNGs come from the owner/Muse. **Every footage request (FT) file gets a PNG section** listing each object, the view needed and the source to use (see section 7).
+- Claude makes all the movement: flight paths, banking, shadows, trails, missile launches, drone swarms, blasts, sensor cones.
 - A number is shown as real objects (250 jets take off from the countries and form up).
 - Unknown object: red disc with "?" and a red trail; the border line glows red and a ring spreads when it is crossed.
 - Sensor cone, red lock brackets on the target, light-blue data line between aircraft, glowing missile trail, blast with a small camera shake.
-- Aircraft scenes may tilt the camera (about 40–55°) so the jets read as 3D. All other maps stay nearly flat.
+- Aircraft scenes may tilt the camera (about 40–55°) so the aircraft stand out. All other maps stay nearly flat.
 - Compared countries rise one by one when the voice names them.
 
 ## 5. Camera
@@ -36,6 +40,13 @@ Approved sample: `TF_map_sample_LOCK.mp4` (27 s, TF12 lines). Owner: "isko .md m
 - Code: repo `northbound-video-export`, folder `terrafile/mapkit/` (README inside). Scenes are in `main_lock.js`.
 - Other regions need new satellite layers (`data2.py`) and borders; other countries need a flag image and an entry in `KEYS`.
 - Show the owner a short sample before any full re-render.
+
+## 7. PNG request (goes in every FT file)
+- For each object: name and exact type, view, source link, licence or credit.
+- **View from above** for flights on the map; **side or three-quarter view** for close shots and tags. A photo cannot turn around in the animation, so the right view matters.
+- At least 1,500 px wide, whole object visible, nothing cropped. A normal photo is fine: Claude removes the background.
+- Sources: DVIDS, defence ministries, Wikimedia Commons with a licence that allows commercial use. No Google Images, no news agencies, no watermarks.
+- If a PNG is missing, say so before building; do not swap in a different type of aircraft.
 
 ## Status
 - TF12 has **not** been re-rendered in this style yet; waiting for the owner's yes. The current TF12 file uses 2020 imagery (non-commercial licence) and should not be uploaded.

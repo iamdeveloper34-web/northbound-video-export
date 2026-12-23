@@ -1,0 +1,28 @@
+TF12 - PNG LIST FOR THE MAPS (24 Dec 2026)
+Upload to Drive in a folder named: TF12_PNG
+
+RULES
+- A normal photo is fine. The background will be removed later.
+- Whole object visible, nothing cut off, sharp, at least 1500 px wide.
+- "TOP" = seen from above. "SIDE" = seen from the side or slightly in front.
+- Sources: DVIDS, air force / defence ministry sites, Wikimedia Commons (licence must allow commercial use).
+- No Google Images, no AP / Reuters / Getty / AFP, no watermark.
+- Send the source link with every file.
+
+FILES
+p01_f35_top        F-35A, TOP view (clean, no weapons under the wings)
+p02_f35_side       F-35A, SIDE view (Norwegian, Danish or US)
+p03_gripen_top     Saab Gripen (E if possible, otherwise C), TOP view
+p04_gripen_side    Saab Gripen E, SIDE view, with missiles if possible
+p05_hornet_top     Finnish F/A-18 Hornet, TOP view
+p06_su30_top       Russian Su-30SM, TOP view
+p07_su30_side      Russian Su-30SM, SIDE view
+p08_mig31_top      Russian MiG-31, TOP view (SIDE if TOP is not found)
+p09_tu160_top      Russian Tu-160 bomber, TOP view
+p10_meteor         Meteor missile, SIDE view (Saab or MBDA photo: check that reuse is allowed)
+p11_submarine      Russian Northern Fleet submarine on the surface, SIDE view
+p12_radar          Air surveillance radar, SIDE view
+p13_drone          Long-range drone, TOP view
+
+If TOP is not found for an aircraft, send the best SIDE photo and write "NO TOP" next to it.
+Most important first: p01, p03, p05, p06, p09, p10.
