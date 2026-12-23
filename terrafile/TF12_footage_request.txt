@@ -1,0 +1,89 @@
+TF12 — FOOTAGE FILE
+Title 1: "Putin Pushed Them Into NATO... Now They're Uniting 250 Fighter Jets"
+Title 2: "4 Countries Are Building One 250-Jet Air Force Against Russia"
+VO ~17.5 min
+Drive folder name: TF12 (keep it "Anyone with the link")
+
+RULES
+- TF footage only. Do NOT reuse any clip that was in a Northbound (NB) video.
+- REAL footage first. 4-5 real clips per major event. Official sources first: Finnish Air Force (Ilmavoimat), Swedish Armed Forces (Forsvarsmakten), Norwegian Armed Forces (Forsvaret), Danish Defence (Forsvaret.dk), NATO, DVIDS, Saab, Russian MoD.
+- No TV news channel footage. No burned-in captions or logos if a clean copy exists.
+- Add a small txt: file name -> link + date.
+- NOT FOUND list at the end.
+
+----------------------------------------
+ORIGINAL-AUDIO CLIPS (the person speaks, VO stops)
+Clean clip WITH original sound, 1-2 s extra before and after. Keep foreign-language clips to 6-8 s.
+----------------------------------------
+CLIP1  Finnish Air Force commander Timo Herranen, press briefing, 23 Dec 2026 (the object came from the east / order to fire)
+CLIP2  Finnish President Alexander Stubb speaking about the 23 Dec shootdown, IF he said it on video ("War is being waged close to our borders..."). It was a written post; if there is no video, VO reads it.
+CLIP3  Vladimir Putin, CSTO summit, Kremlin, 16 May 2022: Finland/Sweden, "expansion of military infrastructure ... will provoke our response" (kremlin.ru video)
+CLIP4  Mette Frederiksen, 2025: "Buy, buy, buy" (Danish government press conference)
+CLIP5  Jonas Wikman, Swedish Air Force commander, or Robert Krznaric / Nordic Division officer, English, on the Nordic air forces working together (2025-26, official channel)
+
+----------------------------------------
+REAL EXACT-MOMENT FOOTAGE (most important)
+----------------------------------------
+FINLAND, 23 DEC 2026
+r1  Finnish Air Force photo/video from the jet: smoke and fire in the snowy forest, Havukkamaki near Pihtipudas - everything available
+r2  Police and military at the search area near Pihtipudas, 23-24 Dec - 2-3 clips
+r3  Finnish F/A-18 Hornets taking off / flying in winter - 5-6 clips (write the date)
+r4  Finland-Russia border: fence, snow, border guard patrols - 3 clips
+r5  Kouvola drone crash site, 29 March 2026 (official photo/video) - 1-2
+
+NORDIC AIR POWER
+r6  Danish F-35s and Swedish Gripens over Copenhagen, 14 Dec 2026 - 2-3 clips
+r7  Lulea / F 21 air base: Gripens in snow, taxi, take-off, pilots - 5 clips
+r8  Norwegian F-35s: Evenes and Orland, scramble, night take-off - 5 clips
+r9  Danish F-35s at Skrydstrup - 3 clips
+r10 F-35 and Gripen flying in the same formation (any Nordic exercise 2024-26) - 3-4 clips
+r11 Bodo air operations centre: outside, inside, screens - 3 clips
+r12 Signing of the Nordic air commanders' letter, Ramstein, 16 March 2023 - photo or video
+
+HIGHWAY LANDINGS
+r13 Two Norwegian F-35As landing on the road at Tervo, Finland, 21 Sept 2023 - 3 clips
+r14 Finnish Hornets on a highway (Baana / Imminent Field 26) - 3-4 clips
+r15 Swedish Gripen on a road base, fast refuel and rearm - 3 clips
+
+SEPTEMBER 2026
+r16 First Finnish F-35s landing at Rovaniemi, 18 Sept 2026 (JF-510, JF-512) - 4 clips
+r17 Finnish-Swedish joint mission, Gulf of Finland, 24 Sept 2026: photos/video of the Tu-134, MiG-31, Su-30 - everything available
+
+HOW IT BEGAN
+r18 Finland's flag raised at NATO HQ, 4 April 2023 - 2 clips
+r19 Sweden's flag raised at NATO HQ, 11 March 2024 - 1-2 clips
+r20 Russian armour moving into Ukraine, Feb 2022 (ARCHIVE + date) - 2 clips
+r21 Putin, Dec 2023 interview or other official event (kremlin.ru, no speech needed) - 1-2 clips
+
+RUSSIA'S NORTH
+r22 Northern Fleet submarines, Kola (Russian MoD, date) - 3 clips
+r23 Tu-160 / MiG-31 flight over the Barents and Norwegian Seas, June 2026 (Russian MoD) - 3-4 clips
+r24 Norwegian F-35 next to a Russian bomber (Forsvaret) - 2-3 clips or photos
+r25 Satellite images: Severomorsk-3 new shelters (Aug 2026), Olenya - 2 (source + date)
+
+MONEY, LIMITS, AMERICA
+r26 F-35 production line / maintenance / spare parts (Lockheed Martin or DVIDS) - 4 clips
+r27 Gripen E production, Linkoping (Saab) - 3 clips
+r28 Danish F-35s or Danish soldiers in Greenland, Jan 2026 - 3 clips
+r29 Greenland agreement signing, New York, 22 Sept 2026 - 1-2 clips
+r30 Meteor missile launch from a Gripen (Saab / MBDA) - 2 clips
+r31 SAMP/T launch or battery - 2 clips
+r32 Finnish F-35 pilots training in the US (DVIDS) - 2 clips
+
+----------------------------------------
+THUMBNAIL (two options)
+----------------------------------------
+Option 1 (my judgment)   text: "250 JETS. ONE FORCE."
+Option 2 (lessons file)  text: "BIGGER THAN BRITAIN"
+Background: F-35 and Gripen side by side over snow, four Nordic flags, Putin on the side. No text baked in. AI image -> Altered content = Yes.
+
+----------------------------------------
+PRONUNCIATION LIST (test in ElevenLabs before recording; script keeps the real spelling)
+----------------------------------------
+Pihtipudas = PIH-tee-poo-das | Havukkamaki is not in the VO
+Kouvola = KOH-voh-la | Rovaniemi = ROH-va-nee-eh-mee
+Herranen = HEHR-ra-nen | Salonius-Pasternak = sa-LOH-nee-us PAS-ter-nak | Yle = OO-leh
+Kristersson = KRIS-ter-shon | Krznaric = krrz-NAH-rich (check) | Wikman = VEEK-man
+Lulea = LOO-leh-oh | Bodo = BOO-duh | Gripen = GREE-pen
+Olenya = ol-YEN-ya | Tu-160 = "T-U one-sixty"
+Frederiksen = FRED-rik-sen | Jarlov = YAR-lov | Sandvik = SAND-veek
