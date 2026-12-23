@@ -6,7 +6,7 @@ Approved sample: `TF_map_sample_LOCK.mp4` (27 s, TF12 lines). Owner: "isko .md m
 ## 1. Map look
 - Real satellite map, seen from above (camera pitch about 80°, almost flat). Natural colours: real green/brown land, relief light and shadow on mountains, real sea depth.
 - No glowing blue coastline, no blue colour grade, no neon.
-- Country being discussed is filled with **its flag**, exactly inside its border, slightly raised, thin white border, soft shadow. The ground shows through the flag (about 80%; Russia about 70%).
+- Country being discussed is filled with **its flag**, exactly inside its border, slightly raised, thin white border, soft shadow. Flag opacity about 80–85% (Russia about 65–70%), so the real ground shows through.
 - Russia's flag is fitted to its western part, so white, blue and red are all visible.
 - Countries not being discussed stay plain satellite with faint borders.
 - Imagery: Sentinel-2 cloudless **2016 layer only** (CC BY 4.0). The 2018+ layers are non-commercial: do not use them. Small faint credit bottom right.
