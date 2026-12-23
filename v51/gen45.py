@@ -17,11 +17,13 @@ try:
   for a,b,k,ph,c in json.load(open('tl.json'))['SH']: DUR[ph]=b-a
 except Exception: pass
 END={};USE={};END2={};LATE=[False]
-BAD={'eb1','eb4','pg3','ob6','nc7','ne2','ld1','zs2','tr1','mv1','mo1','cx1','cx2','cx3','cx4','fv5','fv6','pz3','cz6','vn4','kw4','ta1','pg2','da1','sa4','sa5','ma9','nc3','fv3'}
+BAD={'ld2','nd2','nc2','nc4','eb1','eb4','pg3','ob6','nc7','ne2','ld1','zs2','tr1','mv1','mo1','cx1','cx2','cx3','cx4','fv5','fv6','pz3','cz6','vn4','kw4','ta1','pg2','da1','sa4','sa5','ma9','nc3','fv3'}
 POOL=[k for k in LEN if re.match(r'[a-z]+',k).group(0) in ('xb','xc','kr','kq','rs','rp','ty','f','dc','dz')]
 FAMS=lambda k:re.match(r'[a-z]+',k).group(0)
 FAM=lambda c:'|'.join(sorted([k for k in LEN if re.match(r'[a-z]+',k).group(0)==re.match(r'[a-z]+',c).group(0)],key=lambda k:-LEN[k]))
 def pick(ph,cands):
+  if cands.endswith('!'):
+    k=cands[:-1];return k,0.1
   d=DUR.get(ph,4)+0.12
   rest=sorted([k for k in POOL],key=lambda k:-(LEN[k]-END.get(k,0.1)))
   fam=FAM(cands.split('|')[0]).split('|') if cands.split('|')[0] in LEN else []
@@ -106,7 +108,9 @@ for n,e in enumerate(ENT):
 for n,e in enumerate(ENT):
   if e[0]=='P': POOL[:]=[k for k in LEN if FAMS(k) in e[2].split('|')];continue
   if e[0]!='B': OUT.append(e[2]);continue
-  _,ph,c,extra,wh=e;d=DUR.get(ph,4);c0=c.split('|')[0];L=LEN.get(c0,0)-END.get(c0,0.1)
+  _,ph,c,extra,wh=e;d=DUR.get(ph,4)
+  if c.endswith('!'): emitB(ph,c,extra,wh);continue
+  c0=c.split('|')[0];L=LEN.get(c0,0)-END.get(c0,0.1)
   i=pos[n];j=next((pos[m] for m in range(n+1,len(ENT)) if pos[m] is not None),len(SCRIPT))
   if d>3.35 and c0[:2] not in ('ca','cb','cc','na') and i is not None and j is not None and j-i>=4:
     import math
