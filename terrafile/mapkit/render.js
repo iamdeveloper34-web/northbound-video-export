@@ -1,0 +1,9 @@
+const http=require('http'),fs=require('fs'),path=require('path'),{spawn}=require('child_process');const {chromium}=require('/opt/npm-tools/node_modules/playwright/index.js');
+const mime={'.html':'text/html','.js':'application/javascript','.woff2':'font/woff2','.json':'application/json','.png':'image/png','.jpg':'image/jpeg'};
+const srv=http.createServer((q,r)=>{const f=path.join(__dirname,decodeURIComponent(q.url.split('?')[0]));fs.readFile(f,(e,d)=>{if(e){r.writeHead(404);return r.end();}r.writeHead(200,{'Content-Type':mime[path.extname(f)]||'application/octet-stream'});r.end(d);});});
+(async()=>{await new Promise(r=>srv.listen(0,r));const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const pg=await b.newPage({viewport:{width:1920,height:1080}});pg.on('pageerror',e=>console.log('ERR',e.message,e.stack&&e.stack.split('\n')[1]));pg.on('console',m=>m.text().includes('GL Driver')||console.log('PAGE',m.text()));
+await pg.goto(`http://127.0.0.1:${srv.address().port}/lock.html`);await pg.waitForFunction(()=>window.isReady,null,{timeout:180000});const A=process.argv.slice(2);
+const fr=t=>pg.evaluate(t=>{renderFrame(t);return document.getElementById('c').toDataURL('image/jpeg',.95).slice(23);},t);
+if(A[0]==='s'){for(const t of A.slice(1).map(Number)){const T=Date.now();fs.writeFileSync(`t/L${String(t).padStart(6,'0')}.jpg`,Buffer.from(await fr(t),'base64'));console.log(t,Date.now()-T);}}
+else{const [a,z,o]=[+A[1],+A[2],A[3]];const ff=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-framerate','30','-c:v','mjpeg','-i','-','-c:v','libx264','-preset','medium','-crf','15','-pix_fmt','yuv420p',o],{stdio:['pipe','inherit','inherit']});for(let n=a;n<z;n++){if(!ff.stdin.write(Buffer.from(await fr(n/30),'base64')))await new Promise(r=>ff.stdin.once('drain',r));}ff.stdin.end();await new Promise(r=>ff.on('close',r));}
+await b.close();srv.close();})();
