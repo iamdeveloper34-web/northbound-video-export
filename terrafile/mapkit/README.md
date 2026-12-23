@@ -1,5 +1,5 @@
 # Terrafile map kit (locked style, 24 Dec 2026)
-Style rules: project doc `claude/terrafile-map-style-locked.md`. The look is used on both channels; PNGs, footage and music stay separate. Aircraft are to be real photo PNGs, the 3D jets here are stand-ins.
+Style rules: project doc `claude/terrafile-map-style-locked.md`. The look is used on both channels; PNGs, footage and music stay separate. Aircraft are photo-real PNGs, they are AI-made cut-outs in a/top_*.png (cutout.py removes the background, cutout_prep.py finishes them).
 
 1. `python3 sdf.py` once (makes the ~195 MB border files `a/sd*.bin`, not in git).
 2. Stills: `node render.js s 1.2 5.4 9.5` -> `t/L*.jpg`

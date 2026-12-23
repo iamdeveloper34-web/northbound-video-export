@@ -1,28 +1,17 @@
-TF12 - PNG LIST FOR THE MAPS (24 Dec 2026)
-Upload to Drive in a folder named: TF12_PNG
+TF12 - PNG LIST FOR THE MAPS (updated 24 Dec 2026: AI images)
+Folder in Drive: TF12_PNG
 
-RULES
-- A normal photo is fine. The background will be removed later.
-- Whole object visible, nothing cut off, sharp, at least 1500 px wide.
-- "TOP" = seen from above. "SIDE" = seen from the side or slightly in front.
-- Sources: DVIDS, air force / defence ministry sites, Wikimedia Commons (licence must allow commercial use).
-- No Google Images, no AP / Reuters / Getty / AFP, no watermark.
-- Send the source link with every file.
+RECEIVED AND GOOD (AI): p01 F-35, p03 Gripen, p05 Hornet, p06 Su-30, p08 MiG-31, p09 Tu-160 (all from above),
+p02, p04, p07 (side views), p10 Meteor, p11 submarine, p12 radar.
+Fixed here: US stars removed from the F-35 (the jets are Nordic), extra middle wings removed from the Meteor.
 
-FILES
-p01_f35_top        F-35A, TOP view (clean, no weapons under the wings)
-p02_f35_side       F-35A, SIDE view (Norwegian, Danish or US)
-p03_gripen_top     Saab Gripen (E if possible, otherwise C), TOP view
-p04_gripen_side    Saab Gripen E, SIDE view, with missiles if possible
-p05_hornet_top     Finnish F/A-18 Hornet, TOP view
-p06_su30_top       Russian Su-30SM, TOP view
-p07_su30_side      Russian Su-30SM, SIDE view
-p08_mig31_top      Russian MiG-31, TOP view (SIDE if TOP is not found)
-p09_tu160_top      Russian Tu-160 bomber, TOP view
-p10_meteor         Meteor missile, SIDE view (Saab or MBDA photo: check that reuse is allowed)
-p11_submarine      Russian Northern Fleet submarine on the surface, SIDE view
-p12_radar          Air surveillance radar, SIDE view
-p13_drone          Long-range drone, TOP view
+ONE FILE TO MAKE AGAIN
+p13b_ukraine_drone   (p13 shows a big armed drone with its wheels down; the video talks about Ukrainian long-range attack drones)
+AI prompt:
+"Photorealistic Ukrainian An-196 Liutyi long-range one-way attack drone, seen exactly from directly above (top-down orthographic view), nose pointing up, whole drone visible and centred, small drone about 4.4 m long with 6.7 m wingspan, long straight low wings, twin tail booms joined by the tail at the back, rear engine with a three-blade pusher propeller between the booms, plain grey paint, no weapons under the wings, no markings, in flight, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 4:5 portrait, at least 2000 px high."
 
-If TOP is not found for an aircraft, send the best SIDE photo and write "NO TOP" next to it.
-Most important first: p01, p03, p05, p06, p09, p10.
+BASE PROMPT FOR ANY AIRCRAFT (change the parts in brackets)
+"Photorealistic [exact type and variant], seen exactly from directly above (top-down orthographic view), nose pointing up, whole aircraft visible and centred, in flight with landing gear up, accurate real-world shape and proportions, [country] air force markings, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 4:5 portrait, at least 2000 px high."
+
+UPLOAD: YouTube "Altered or synthetic content" = Yes.
+Description line: "Aircraft images on the maps are AI-made illustrations."
