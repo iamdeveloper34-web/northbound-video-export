@@ -17,7 +17,7 @@ def cap_of(k):
     p=re.match(r'[a-z]+',k)[0];return CP[p]
 CR={'ky':(.945,.4,.95),'ar':(.88,.4,.4),'as':(.88,.4,.4),'tb':(.965,.5,0),'tr1':(.88,1,1),'bi3':(.915,.5,0),'bt1':(.95,1,1),'bt3':(.95,1,1),'pu3':(.94,.4,0)}
 CROP=lambda k:CR.get(k) or CR.get(k[:2]) or (1,.5,.5)
-NF={}
+NF={'co6':2.2}   # usable length where the clip ends with another scene
 def dur(k):
     if k not in NF:NF[k]=int(cv2.VideoCapture(FT+k+'.mp4').get(7))/30
     return NF[k]
