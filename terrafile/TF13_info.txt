@@ -1,0 +1,78 @@
+TF13 - TITLES, THUMBNAIL, PRONUNCIATION, SOURCES
+(Terrafile only)
+
+TITLES
+1 (my judgment)   Russia Warned Germany… Then Berlin Approved €20 Billion In Weapons
+2 (lessons file)  Russia Warned Germany… Now Both Armies Are Calling 18-Year-Olds
+
+THUMBNAIL TEXT
+1 (my judgment)   8 DAYS LATER
+2 (lessons file)  WHO WILL FIGHT?
+Picture idea: Leopard 2A8 tank large on one side, an empty army helmet on the other. No real private person's face.
+
+PRONUNCIATION (the script itself has the real spellings)
+Kirill Tretyakov    kee-REEL tret-yah-KOFF
+Kamensk             KAH-mensk
+Buryatia            boor-YAH-tee-uh
+Golo Kirsch         GOH-loh KEERSH
+Kiel                KEEL
+Boris Pistorius     BOH-ris pis-TOH-ree-oos
+Dmitry Peskov       DMEE-tree pes-KOFF
+Sergey Nechayev     sair-GAY neh-CHAH-yeff
+Taurus              TOW-rus (TOW as in "now")
+Leopard Two A-eight LEP-erd two A-eight
+Carsten Breuer      KAR-sten BROY-er
+Der Spiegel         dair SHPEE-gul
+Mediazona           meh-dee-ah-ZOH-nah
+Meduza              meh-DOO-zah
+Andrei Belousov     an-DRAY beh-loh-OO-soff
+Janis Kluge         YAH-nis KLOO-guh
+Samara              sah-MAH-rah
+Ulyanovsk           ool-YAH-noffsk
+Stary Oskol         STAH-ree oss-KOLL
+Martin Jäger        MAR-tin YAY-ger
+WDR / BND           say each letter
+
+SOURCES
+16 Dec budget committee, 15 projects, about €20.7bn
+  https://www.bmvg.de/de/beschaffung-25-millionen-euro-vorlagen/ruestung-weltraumsicherheit-kampfpanzer-raketenartillerie-6181118
+Amounts, €60.5bn in 2026, rockets €7.4bn, satellites early 2030s
+  https://defencematters.eu/germany-orders-75-leopard-2a8-tanks-rocket-artillery/
+75 Leopards delivered 2031-2033
+  https://www.ukrinform.net/rubric-economy/4197858-bundeswehr-orders-75-leopard-2-a8-tanks-in-additional-2b-deal.html
+First Leopards 2027, first 123 by 2030, first newly built in over 30 years
+  https://www.armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/leopard-2a8-mbt-main-battle-tank-technical-data
+Peskov, 8 Dec          https://tass.com/politics/2231263
+Nechayev, 17 Dec       https://tass.com/politics/2236557
+WDR report, BND        https://nationalsecuritynews.com/2026/12/germany-to-expand-intelligence-support-for-ukrainian-strikes-inside-russia/
+Bundesrat, 18 Dec      https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html
+Embassy in Kyiv, Pistorius in Russian
+  https://meduza.io/en/news/2026/12/03/german-defense-minister-pistorius-addresses-putin-in-russian-calls-drone-crash-near-germany-s-embassy-in-kyiv-a-provocation
+More IRIS-T missiles
+  https://meduza.io/en/news/2026/12/04/germany-will-send-ukraine-more-iris-t-air-defense-missiles-after-a-russian-drone-came-down-near-its-embassy-in-kyiv
+Russian embassy's denial, orchestra member killed
+  https://factioz.com/news/berlin-summons-russian-envoy-and-pledges-more-missiles-to-ukraine
+Kirill Tretyakov; 200+ soldiers aged 18
+  https://www.themoscowtimes.com/2026/10/26/still-just-a-child-the-russian-teenagers-fighting-and-dying-in-ukraine-a94045
+Golo Kirsch, student strike
+  https://www.aa.com.tr/en/europe/german-students-take-to-the-streets-against-compulsory-military-service-plans/4069445
+Questionnaire figures, army strength, Pistorius
+  https://sfg.media/en/a/germany-young-people-unwilling-military-service-der-spiegel/
+Pay €2,600 a month
+  https://uk.news.yahoo.com/germany-introduce-voluntary-military-154900667.html
+Breuer, 2029
+  https://www.pravda.com.ua/eng/news/2026/05/15/8034766/
+Belousov, 400,000 contracts; Kluge, 327,000
+  https://en.reflect.ee/article/belousov-russia-recruited-over-400000-contract-soldiers-into-the-army-in-2026-nu-cff8f4
+Regional budgets, bonuses, Buryatia
+  https://meduza.io/en/feature/2026/12/07/russia-s-regions-keep-raising-and-slashing-bonuses-for-signing-up-to-fight-in-ukraine-meduza-investigates-the-recruitment-quotas-and-budget-crises-driving-the-chaos
+68,104 losses in November (Ukrainian claim, unverified)
+  https://nationalsecurityjournal.org/putin-just-shocked-the-world-ukraine-says-his-army-took-a-record-68104-casualties-in-one-month-as-it-runs-out-of-recruits/
+Putin's decree, 18 Dec
+  https://clashreport.com/defense/articles/putin-s-paper-army-five-2026-troop-decrees-vs-frontline-reality-61pny165f6g
+Estonian intelligence report 2026
+  https://valisluureamet.ee/en.html
+
+CHECK AGAIN ON UPLOAD DAY
+- Taurus Neo production "around 2029" comes from a December 2025 report. No newer date was found.
+- Any new step by Berlin or Moscow after 24 Dec.

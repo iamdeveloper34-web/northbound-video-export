@@ -1,0 +1,80 @@
+TF13 - FOOTAGE FILE (Terrafile only)
+Topic: Russia warned Germany; Germany approved €20 billion; two 18-year-olds
+VO about 17.5 min. Drive folder name: TF13 (set to "Anyone with the link")
+
+RULES
+- Do NOT use any clip that was in a Northbound (NB) video, and no clip from TF01-TF12.
+- Real footage first, official sources first: Bundeswehr, BMVg, Bundestag, KNDS, MBDA, Airbus, kremlin.ru, Russian MoD.
+- No TV news channel footage. No burned-in captions or logos.
+- At least 720p, 6 s or longer. Real date in the file name.
+- Add one txt: file name -> link + date.
+- Write a NOT FOUND list at the end.
+- PRIVACY: do not look for private photos, family photos or social media of Kirill Tretyakov or Golo Kirsch. We do not show their faces. The map and places tell their story.
+
+================================================
+⭐ ORIGINAL-AUDIO CLIPS (the person speaks, VO stops)
+Original sound, 1-2 s extra before and after. Foreign language: 6-8 s.
+================================================
+CLIP1  Boris Pistorius, 3 Dec 2026, press conference, speaking RUSSIAN to Putin about the drone near the embassy in Kyiv  (MOST IMPORTANT)
+CLIP2  Dmitry Peskov, 8 Dec 2026, on Germany's plan to give Ukraine intelligence ("hostile act")
+CLIP3  General Carsten Breuer on 2029 (any official 2025-26 clip, Bundeswehr channel; write the date)
+CLIP4  Andrei Belousov, 17 Dec 2026, Defence Ministry board: more than 400,000 contracts
+CLIP5  A speaker at the German school strike, 25 Sept 2026, adult and speaking in public to the media
+
+================================================
+⭐ REAL EXACT-MOMENT FOOTAGE
+================================================
+r1  Bundestag Budget Committee or Bundestag, 16 Dec 2026: building, room, members - 3 clips
+r2  Kyiv, 2 Dec 2026: street between the National Opera and the German embassy, burning cars, broken windows - 4 clips (no bodies)
+r3  Pistorius at the 3 Dec press conference, no speech needed - 2 clips
+r4  Student strike, 25 Sept 2026: Berlin, Hamburg, Kiel, wide crowd shots - 5 clips (wide only, no close-ups of children)
+r5  Putin and Belousov at the Defence Ministry board, 17 Dec 2026 - 3 clips
+r6  Bundesrat session, 18 Dec 2026 - 2 clips
+
+GERMANY
+r7  Leopard 2A8: KNDS presentation in Munich, Nov 2025, and any 2026 driving or firing - 5 clips
+r8  Leopard 2 crews training in the Bundeswehr, 2025-26 - 4 clips
+r9  Trophy protection system test (Rafael or KNDS) - 2 clips
+r10 EuroPULS / PULS launcher firing - 3 clips
+r11 Taurus on an aircraft, launch, bunker test (Bundeswehr or MBDA) - 4 clips
+r12 Eurofighter of the German Air Force, take-off and flight - 3 clips
+r13 New Bundeswehr recruits: arrival, uniform, medical check, oath - 6 clips
+r14 The questionnaire: letter, QR code, website on a phone (official) - 3 clips
+r15 IRIS-T SLM launcher - 2 clips
+r16 Kiel city and harbour, 2026 - 3 clips
+r17 BND headquarters, Berlin - 2 clips
+r18 Conscripts in West Germany, 1980s (ARCHIVE + date) - 2 clips
+
+RUSSIA
+r19 Buryatia: villages, steppe, Ulan-Ude, winter roads - 5 clips
+r20 Recruitment posters and contract offices, 2026 - 5 clips
+r21 Russian combat engineers at work (Russian MoD + date) - 4 clips
+r22 Saint Petersburg, Samara, Ulyanovsk streets - 1-2 clips each
+r23 Cars queueing at the Georgian border, Sept 2022 (ARCHIVE + date) - 2 clips
+r24 Kremlin and Red Square, December 2026 - 3 clips
+r25 Russian Embassy in Berlin, outside - 1-2 clips
+
+OTHER
+r26 Estonia-Russia border, Narva - 2 clips
+
+================================================
+OBJECTS FOR FREEZE + EXACT OUTLINE (objects only, never people)
+One sharp photo or clip each, whole object visible, nothing in front of it:
+h1 Leopard 2A8 (Trophy boxes on the turret visible)   h2 Taurus missile   h3 PULS launcher   h4 IRIS-T launcher
+
+================================================
+PNG FOR THE MAPS (AI-made) - folder TF13_PNG
+================================================
+Base prompt, change only the first part:
+"Photorealistic [OBJECT], seen exactly from directly above (top-down orthographic view), nose pointing up, whole object visible and centred, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 4:5 portrait, at least 2000 px high."
+p01 [OBJECT] = Taurus KEPD 350 cruise missile, in flight, wings open, square body, plain grey, no markings
+p02 [OBJECT] = Eurofighter Typhoon of the German Air Force, in flight, landing gear up, canards and delta wing, German crosses
+p03 [OBJECT] = Leopard 2A8 main battle tank, gun pointing up, Trophy boxes on both turret sides, German camouflage
+Side views on plain light grey (same quality lines, without "from above"):
+p04 PULS rocket launcher truck, launcher raised
+p05 Missile-warning satellite with two solar wings, infrared telescope, gold and black foil, no logos
+p06 White official letter in an open envelope, no readable text, no logo
+
+SATELLITE IMAGES: none needed from you. Claude makes the maps (Kamensk in Buryatia, Kiel, Berlin, Kyiv, Moscow).
+
+UPLOAD: "Altered or synthetic content" = Yes.
