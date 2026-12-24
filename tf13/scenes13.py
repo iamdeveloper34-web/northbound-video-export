@@ -160,7 +160,7 @@ def m_caps(t,d):
     return g.out()
 def m_end(t,d):   # the letter in Germany
     c=fly(t,d,(24,54,4.6),(10.5,51.6,5.9),0,2.2,.2);im=ground(c);im=country(im,c,'DE',eo(t/.4),.72);im=dim(im,.25*eo((t-2.6)/.6))
-    if HAS('letter') and t>3:im=obj(im,'letter',W/2+20,H*.52-60*(1-eo((t-3.2)/1.2)),520*back((t-3.2)/.6) if t>3.2 else 1,-4,eo((t-3.2)/.3),(18,26),1)
+    if HAS('letter') and t>3:im=obj(im,'letter',W/2+20,H*.52-60*(1-eo((t-3.2)/1.2)),450*back((t-3.2)/.6) if t>3.2 else 1,-4,eo((t-3.2)/.3),(18,26),1)
     return fin(im).out()
 # ---------------- the Earth and the warning satellites ----------------
 GLB=None
@@ -182,10 +182,10 @@ def i_sat(t,d):
     P=[(W*.20,H*.20),(W*.80,H*.20)];ov=np.zeros((H//2,W//2,3),np.uint8);k=eo((t-1.6)/.8)
     for i,(x,y) in enumerate(P):
         if k>0:
-            tx=cx+(-150 if i==0 else 150);q=np.array([[x,y+40],[x+(tx-130-x)*k,y+40+(cy-90-y)*k],[x+(tx+130-x)*k,y+40+(cy-90-y)*k]]);cv2.fillPoly(ov,[np.int32(q/2*16)],(70,52,20),cv2.LINE_AA,shift=4)
+            tx=cx+(-150 if i==0 else 150);q=np.array([[x,y+70],[x+(tx-130-x)*k,y+40+(cy-90-y)*k],[x+(tx+130-x)*k,y+40+(cy-90-y)*k]]);cv2.fillPoly(ov,[np.int32(q/2*16)],(70,52,20),cv2.LINE_AA,shift=4)
     im=cv2.add(im,cv2.resize(cv2.GaussianBlur(ov,(0,0),3),(W,H)))
     for i,(x,y) in enumerate(P):
-        if HAS('sat'):im=obj(im,'sat',x,y+6*math.sin(t*.9+i),250*back((t-.2-i*.35)/.5) if t>.2+i*.35 else 1,(8,-8)[i],eo((t-.2-i*.35)/.3),None,1)
+        if HAS('sat'):im=obj(im,'sat',x,y+6*math.sin(t*.9+i),185*back((t-.2-i*.35)/.5) if t>.2+i*.35 else 1,(8,-8)[i],eo((t-.2-i*.35)/.3),None,1)
     # a launch: small bright rise from the ground
     u=t-3.6
     if u>0:
@@ -225,9 +225,9 @@ def i_tl1(t,d):   # 331.2: first tanks 2027, 123 by 2030
     k=2028.2+.5*eio((t-4.8)/2.5);return tl(t,(k,330+10*t/d),[(TK,2027.05,2027.95,170,540,2.9,GRN,''),(TK,2028.0,2030.95,250,470,5.4,GRN,'123')]).out()
 def i_tl2(t,d):   # 343.3: 2031-33, 348.1 satellites, 351.2 Taurus
     a=eio((t-4.4)/1.6);b=eio((t-7.7)/1.4);k=2031.7-.4*a-1.0*b
-    return tl(t,(k,330-45*b),[(TK,2031.0,2033.95,250,470,1.2,RD[:3],'75'),('sat',2030.6,2032.4,200,250,5.2,BL,''),(TS,2029.05,2029.95,210,470,8.6,YL,'')],eo((t-13.3)/.5)).out()
+    return tl(t,(k,330-45*b),[(TK,2031.0,2033.95,250,470,1.2,RD[:3],'75'),('sat',2030.6,2032.4,200,250,5.2,BL,''),(TS,2029.05,2029.95,72,560,8.6,YL,'')],eo((t-13.3)/.5)).out()
 def i_tl3(t,d):   # 378: the warning year, and what comes after it
-    return tl(t+20,(2030.7,285+8*t/d),[(TK,2027.05,2030.95,190,560,0,GRN,''),(TS,2029.05,2029.95,170,330,0,YL,''),(TK,2031.0,2033.95,250,500,0,RD[:3],''),('sat',2030.6,2032.4,180,270,0,BL,'')],eo((t-.8)/.4),eio((t-4.4)/1.3)).out()
+    return tl(t+20,(2030.7,285+8*t/d),[(TK,2027.05,2030.95,190,560,0,GRN,''),(TS,2029.05,2029.95,62,400,0,YL,''),(TK,2031.0,2033.95,250,500,0,RD[:3],''),('sat',2030.6,2032.4,180,270,0,BL,'')],eo((t-.8)/.4),eio((t-4.4)/1.3)).out()
 def i_scale(t,d,pick=None,back0=False):   # zero to ten
     g=G(base());c=g.c;x0,x1=330,1590;y=560;c.rectangle(x0,y-5,(x1-x0)*eo(t/.7),10);c.set_source_rgba(1,1,1,.75);c.fill()
     pos=5+5*math.sin((t-.8)*1.9) if pick is None else 5*(1-eio((t-.3)/1.1));pos=5 if t<.8 and pick is None else pos
