@@ -9,10 +9,10 @@ def back(x):
     x=cl(x);c=1.5;return 1+(c+1)*(x-1)**3+c*(x-1)**2
 class G:
     def __init__(s,im):
-        s.b=np.empty((H,W,4),np.uint8);s.b[...,:3]=im;s.b[...,3]=255
+        s.b=cv2.cvtColor(np.ascontiguousarray(im),cv2.COLOR_BGR2BGRA)
         s.sf=C.ImageSurface.create_for_data(memoryview(s.b).cast('B') if False else s.b,C.FORMAT_RGB24,W,H);s.c=C.Context(s.sf)
         s.c.set_line_join(C.LINE_JOIN_ROUND);s.c.set_line_cap(C.LINE_CAP_ROUND)
-    def out(s):s.sf.flush();return s.b[...,:3]
+    def out(s):s.sf.flush();return cv2.cvtColor(s.b,cv2.COLOR_BGRA2BGR)
 def path(c,pts,close=False):
     c.new_path();c.move_to(*pts[0])
     for p in pts[1:]:c.line_to(*p)
