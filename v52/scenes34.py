@@ -82,11 +82,11 @@ def m_kal(t,d):
     g=fin(im)
     return g.out()
 def m_210(t,d):
-    c=push(t,d,(21.2,54.7,7.6),(21.19,54.30,8.75),1.0);im=ground(c);im=country(im,c,'KAL',1,.5);im=glow(im,c.pts(BK),(50,50,255),eio((t-.2)/1.5),8);im=name(im,c,'KALININGRAD',21.5,54.62,62,1);im=name(im,c,'POLAND',21.2,54.06,40,1)
+    c=push(t,d,(21.2,54.7,7.6),(21.19,54.30,8.75),1.0);im=ground(c);im=country(im,c,'KAL',1,.5);im=glow(im,c.pts(BK),(50,50,255),eio((t-.2)/1.5),8);im=name(im,c,'KALININGRAD',21.5,54.62,62,1)
     g=fin(im);P=c.pts(BK);A,B=P[0],P[-1];L=float(np.hypot(*(B-A)));q=t-4.0;bigL(g,f'~{int(210*eio((t-.2)/1.5))} KM',W/2,H*.63,t-.3,104)
     if q>0:
         px=L/210*2;x0=W/2-L/2;y=835;c2=g.c;k=eo(q/.4);c2.new_path();c2.rectangle(x0,y,L*k,12);c2.set_source_rgba(1,1,1,.9);c2.fill();c2.rectangle(x0-2,y-14,max(px,9)+4,40);c2.set_source_rgb(*RUC);c2.fill()
-        pillL(g,'2 KM',x0+px/2,y-52,RUC,fa(q-.2));pillL(g,'210 KM',x0+L-40,y-52,(1,1,1),fa(q-.2))
+        pillL(g,'2 KM',x0+px/2,y-52,RUC,fa(q-.2));0
     return g.out()
 def line470(c,t):
     return
@@ -113,7 +113,7 @@ def m_around(t,d):
     # smooth curve
     u=np.linspace(0,len(P)-1,140);Q=np.stack([np.interp(u,range(len(P)),P[:,i]) for i in(0,1)],1);k=np.ones(21)/21;R=np.vstack([np.repeat(Q[:1],10,0),Q,np.repeat(Q[-1:],10,0)]);Q=np.stack([np.convolve(R[:,i],k,'valid') for i in(0,1)],1)
     f=eio((t-1.0)/4.2)*.97;im=glow(im,Q,(40,180,255),f,8);i=min(int(f*139),138);v=Q[min(i+2,139)]-Q[max(i-2,0)];rot=math.degrees(math.atan2(v[1],v[0]))+90
-    im=obj(cv2.convertScaleAbs(im),'p1_tank_ru',*Q[i],235*s,rot,eo(t/.4),(10,14));g=fin(im);bot(g,'ILLUSTRATION',t-.5);return g.out()
+    im=obj(cv2.convertScaleAbs(im),'p1_tank_ru',*Q[i],235*s,rot,eo(t/.4),(10,14));g=fin(im);0;return g.out()
 def m_night(t,d):
     c=push(t,d,(20.8,54.8,7.4),(21.0,54.36,8.9),1.3);im=ground(c);im=country(im,c,'KAL',1,.55);im=cv2.multiply(im,np.full_like(im,(120,82,62)),scale=1/255)
     p=.6+.4*math.sin(t*5);im=glow(im,c.pts(BK),(60,60,255),1,8,p*eo(t/.5));im=name(im,c,'KALININGRAD',21.2,54.68,60,1);im=name(im,c,'POLAND',21.0,54.08,36,1)
@@ -147,7 +147,7 @@ def m_balt(t,d):
 def m_il76(t,d):
     c=push(t,d,(25.5,57.3,5.4),(23.6,56.6,6.0),1.0);im=ground(c);im=country(im,c,'KAL',1,.9);im=country(im,c,'RU',.8,.5);A,Bz,C_=np.array(c.pt(28.6,59.95)),np.array(c.pt(20.2,59.3)),np.array(c.pt(20.8,54.9))
     u=np.linspace(0,1,80)[:,None];Q=(1-u)**2*A+2*u*(1-u)*Bz+u*u*C_;f=eio((t-.2)/(d-.4))*.96;im=glow(im,Q,(230,230,255),f,5);i=min(int(f*79),78);v=Q[i+1]-Q[max(i-1,0)];im=obj(im,'p9_il76',*Q[i],190,math.degrees(math.atan2(v[1],v[0]))+90+IL,1,(16,22))
-    g=fin(im);bot(g,'ROUTE ILLUSTRATIVE',t-.7);return g.out()
+    g=fin(im);0;return g.out()
 IL=0
 # ---------------- illustrated line ----------------
 GR=None
@@ -195,23 +195,23 @@ def ill(cy,z,tank=None,mines=-1,dash=0,rot=180):
     A=np.float64([[z,0,W/2-960*z],[0,z,H/2-cy*z]]);return cv2.warpAffine(im,A,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
 ILC=''
 def i_ditch(t,d):
-    e=eio(t/(d*.95));g=fin(ill(420+190*e,1.0+.05*e,(960,60+350*eo(t/2.2))),ILC);bot(g,'ILLUSTRATION',t-.3);return g.out()
+    e=eio(t/(d*.95));g=fin(ill(420+190*e,1.0+.05*e,(960,60+350*eo(t/2.2))),ILC);0;return g.out()
 def i_strip(t,d):
-    e=eio(t/1.6);g=fin(ill(1180+400*e+20*t/d,1.03-.03*e+.03*t/d,None,-1,eo((t-1.3)/.5)),ILC);bot(g,'ILLUSTRATION',t-.3);return g.out()
+    e=eio(t/1.6);g=fin(ill(1180+400*e+20*t/d,1.03-.03*e+.03*t/d,None,-1,eo((t-1.3)/.5)),ILC);0;return g.out()
 def i_mines(t,d):
-    g=fin(ill(1660+60*t/d,1.04+.05*t/d,None,t-1.0,1),ILC);bot(g,'ILLUSTRATION',t-.5);return g.out()
+    g=fin(ill(1660+60*t/d,1.04+.05*t/d,None,t-1.0,1),ILC);0;return g.out()
 def i_strip2(t,d):
-    e=eio(t/1.6);g=fin(ill(1320+320*e+20*t/d,1.1+.03*t/d,None,-1,1),ILC);bot(g,'ILLUSTRATION',t-.3);return g.out()
+    e=eio(t/1.6);g=fin(ill(1320+320*e+20*t/d,1.1+.03*t/d,None,-1,1),ILC);0;return g.out()
 def i_stop(t,d):
-    e=eio(t/(d*.9));g=fin(ill(560+210*e,1.0,(960,300+170*eo(t/1.4))),ILC);bot(g,'ILLUSTRATION',t-.4);return g.out()
+    e=eio(t/(d*.9));g=fin(ill(560+210*e,1.0,(960,300+170*eo(t/1.4))),ILC);0;return g.out()
 def i_order(t,d):
     b=cv2.GaussianBlur(ill(1740,1.5+.06*t/d),(0,0),5);b=cv2.convertScaleAbs(b,alpha=.72)
     n=0
     for r in range(3):
         for q in range(6):b=obj(b,'p7_mine',590+q*165-(80 if r%2 else 0)+10*t/d,330+r*215,158*back((t-.5-n*.07)/.35) if t>.5+n*.07 else 0,q*40+r*15,1 if t>.5+n*.07 else 0,(10,14),1);n+=1
-    g=fin(b,ILC);bot(g,'ILLUSTRATION',t-1.4);bigL(g,'DELIVERY 2027–2029',W/2,150,t-6.6,100);return g.out()
+    g=fin(b,ILC);0;bigL(g,'DELIVERY 2027–2029',W/2,150,t-6.6,100);return g.out()
 def i_last(t,d):
-    g=fin(ill(1700-40*t/d,1.0+.05*t/d,None,t-2.9,1),ILC);bot(g,'ILLUSTRATION',t-.4);return g.out()
+    g=fin(ill(1700-40*t/d,1.0+.05*t/d,None,t-2.9,1),ILC);0;return g.out()
 # ---------------- satellite image with Molin's analysis ----------------
 MI=cv2.imread('/home/claude/work/n34/r14_01.jpg');MB=cv2.resize(MI,None,fx=2,fy=2,interpolation=cv2.INTER_LANCZOS4);MB=cv2.addWeighted(MB,1.35,cv2.GaussianBlur(MB,(0,0),1.8),-.35,0)
 DIT=[(238,0),(262,18),(310,52),(430,103),(530,143),(628,181),(700,199),(790,223),(885,246),(985,270),(1100,301)]
@@ -249,19 +249,19 @@ def h_obj(k,title,sub,xy,steps,capt,al='l',s1=70):
         T0,T1=min(.5,FS[k][1]),d-.35;c,ft=FS[k]
         if t<T0:g=G(gain(k,fr(c,ft-T0+t)));capP(g,capt);return g.out()
         F_=fz(k);F_.d=.03*cl((t-T0)/d);q=eo((t-T0)/.4)*(1-eio((t-T1)/.3));im=flash(F_.draw(q),.5*(1-cl((t-T0)/.16)));g=G(im);o=1-eo((t-T1)/.2)
-        p=F_.tr(F_.pts,q);border(g,p,eio((t-T0-.1)/1.0),AM,7,o);title and tag(g,*xy,title,sub,t-T0-.55,AM,None,s1,34,al,out=t-T1 if t>T1 else None)
+        p=F_.tr(F_.pts,q);border(g,p,eio((t-T0-.1)/1.0),AM,7,o);title and tag(g,*xy,title,sub,t-T0-.55,AM,None,38,20,al,out=t-T1 if t>T1 else None)
         for a,b,t1,t2,pxy,pal,pts in steps:
             if t>a:
                 for j,pt in enumerate(pts):
                     x,y=F_.tr([pt],q)[0]
                     if j:
                         r=eo((t-a-.12*j)/.25)*o;g.c.new_path();g.c.arc(x,y,12*r,0,7);g.c.set_source_rgba(*AM,o);g.c.fill_preserve();g.c.set_line_width(3);g.c.set_source_rgba(1,1,1,o);g.c.stroke()
-                tag(g,*pxy,t1,t2,t-a,AM,F_.tr([pts[0]],q)[0],50,29,pal,out=t-min(b,T1) if t>min(b,T1) else None)
+                tag(g,*pxy,t1,t2,t-a,AM,F_.tr([pts[0]],q)[0],32,18,pal,out=t-min(b,T1) if t>min(b,T1) else None)
         capP(g,capt);return g.out()
     f.fz=1;return f
 h_tank=h_obj('tk','','',(110,820),[],'Obstacle test · Polska Zbrojna · October 2024, archive')
 h_hedge=h_obj('hh','A "HEDGEHOG"','HEAVY CONCRETE ANTI-TANK BLOCK',(1290,130),[],'East Shield site, Poland · Super Express · November 2026')
-h_baobab=h_obj('bb','BAOBAB-K','MINE-LAYING TRUCK',(1300,110),[(3.0,9,'MINE LAUNCHERS','THROW MINES ONTO THE GROUND',(1360,800),'l',[(1230,420),(420,400),(830,400)])],'Baobab-K · HSW · 2023, archive',s1=84)
+h_baobab=h_obj('bb','BAOBAB-K','MINE-LAYING TRUCK',(1300,110),[],'Baobab-K · HSW · 2023, archive',s1=84)
 def _fr(c,t,_={}):
     if c not in _:_[c]=cv2.VideoCapture('/home/claude/northbound-video-export/foot/v52/'+c+'.mp4')
     _[c].set(1,round(t*30));return _[c].read()[1]

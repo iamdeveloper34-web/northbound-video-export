@@ -12,23 +12,10 @@ mus=load(D+'bgm.m4a')[:n];mus=np.pad(mus,((0,n-len(mus)),(0,0)))
 ev=[];o=N.o
 for i,s in enumerate(N.SH):
     t,k,nm=s[0],s[2],s[3] if len(s)>3 else ''
-    if k=='M':ev.append(('whoosh_long',t-.1,-32))
-    if k=='I':ev.append(('whoosh_short',t,-31))
-    if k=='H':ev+=[('hit',t+.5,-25),('marker',t+.62,-28),('tag',t+1.15,-27)]+([('tick',t+(2.6 if nm=='hedge' else 3.0),-27),('tag',t+(2.85 if nm=='hedge' else 3.25),-28)] if nm!='tank' else [])
-    if k=='S':
-        ev.append(('radar',t+.1,-31))
-        if nm=='molin':ev+=[('marker',t+2,-28),('tag',t+2.6,-29),('marker',t+3.6,-28),('tag',t+4.2,-29),('marker',t+5.2,-28),('tag',t+7.5,-28),('hit',t+11.2,-26)]
-    if nm=='mines':ev+=[('tick',t+1+j*.045,-34) for j in range(0,44,2)]
-    if nm=='last':ev+=[('tick',t+2.9+j*.045,-34) for j in range(0,40,2)]
-    if nm=='order':ev+=[('tick',t+.5+j*.07,-32) for j in range(18)]+[('tag',t+1.6,-28),('hit',t+7.1,-26)]
-    if nm in('kal','210','470','bar','block','troops','art5','balt','il76','night','rutka'):ev.append(('tag',t+{'kal':2.9,'210':.3,'470':.3,'bar':1.0,'block':1,'troops':.6,'art5':.5,'balt':1.8,'il76':.7,'night':1.4,'rutka':2.8}[nm],-28))
-    if nm=='end':ev+=[('hit',t+3.0,-24),('tag',t+4.4,-28)]
-secs={round(o(x),2) for x in(56.0,110.0,205.5,288.4,401.5,441.8,498.7,568.0,609.7)}
-for a,b,f in N.OV:
-    if f is N.nowwait:ev+=[('tag',a+.1,-25),('tag',a+.55,-25)]
-    elif f is N.subs:ev+=[('tag',a,-26),('tick',a+1.5,-20)]
-    elif round(a,2) in secs:ev.append(('hit',a,-27))
-    else:ev.append(('tag',a+.15,-31))
+    if k=='H':ev+=[('hit',t+.5,-25),('marker',t+.62,-28)]
+    if k=='S' and nm=='molin':ev+=[('marker',t+2,-28),('marker',t+3.6,-28),('marker',t+5.2,-28)]
+    if nm in('mines','last'):ev+=[('tick',t+(1 if nm=='mines' else 2.9)+j*.045,-36) for j in range(0,44,3)]
+for r_ in(2.3,55.95,109.8,205.2,288.0,401.3,441.4,498.4,567.9,609.4):ev.append(('whoosh_long',o(r_)-.05,-30))
 fx=np.zeros((n,2),np.float32);C={}
 for nm,t,db in sorted(ev,key=lambda e:e[1]):
     if nm not in C:x=load(LIB+nm+'.wav');C[nm]=x/np.abs(x).max()

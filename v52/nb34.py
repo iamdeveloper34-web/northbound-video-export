@@ -77,7 +77,6 @@ def subT(g,s_,t):
 OV=[secT(55.95,'1 · THE DITCH'),secT(109.8,'2 · THE CONCRETE'),secT(205.2,'3 · THE EMPTY LINE'),secT(288.0,'4 · SEEN FROM SPACE'),secT(401.3,'5 · THE LINE IN THE SKY'),secT(441.4,'6 · THE NIGHT OF THE FLASHLIGHTS'),secT(498.4,'7 · WHAT MOSCOW SEES'),secT(567.9,'8 · BEFORE NATO DECIDES'),secT(609.4,'9 · SO, IS THE TANK STOPPED?'),
 P_(186.5,191.2,'NOW OR WAIT? COMMENT BELOW'),
 P_(199.5,205.2,'SUBSCRIBE TO NORTHBOUND'),
-P_(326.9,330.3,'ILLUSTRATIVE'),
 (o(668.6),END,lambda g,t,d:bot(g,'SUBSCRIBE TO NORTHBOUND',t)),
 (VM['clips']['tusk'][0]-.3,VM['clips']['tusk'][1]+.3,lambda g,t,d:(bot(g,'DONALD TUSK, 3 NOV 2026',t-.2,None,H-242),subT(g,'"Individuals with flashlights."',t-.2))),
 (VM['clips']['putin'][0]-.3,VM['clips']['putin'][1]+.3,lambda g,t,d:(bot(g,'VLADIMIR PUTIN, 10 DEC 2026',t-.2,None,H-242),subT(g,'"We will strengthen the military component for the defense of Kaliningrad."',t-.2))),
@@ -141,7 +140,7 @@ def shot(n,T):
         key=s[3];im=FRS(re.sub('b$','',key) if key=='h1b' else key,s[4]+t*s[5],s[5]==1)
         if grp(key) in('n','fl'):im=cv2.LUT(im,NIGHT)
         z=1.0+.09*t/d
-        im=cv2.warpAffine(im,np.float64([[z,0,W/2*(1-z)],[0,z,H/2*(1-z)]]),(W,H),flags=cv2.INTER_LINEAR);cp=CP['h' if key=='h1b' else grp(key)];g=G(look(im,T,t,s[0]));hud(g,T,False);capP(g,cp);return g
+        im=cv2.warpAffine(im,np.float64([[z,0,W/2*(1-z)],[0,z,H/2*(1-z)]]),(W,H),flags=cv2.INTER_LINEAR);cp=CP['h' if key=='h1b' else grp(key)]+(' · another section, illustrative' if key=='ro3' and s[4]>2 else '');g=G(look(im,T,t,s[0]));hud(g,T,False);capP(g,cp);return g
     if k in 'MIS':return G(SCN[s[3]](t,d))
     if k=='H':return G(SCN[s[3]](t,d,FRS))
     if k=='P':
@@ -187,7 +186,7 @@ if __name__=='__main__':
         while len(r)%4:r.append(r[0]*0)
         cv2.imwrite(sys.argv[4],np.vstack([np.hstack(r[i:i+4]) for i in range(0,len(r),4)]),[1,84])
     else:
-        a,b=int(sys.argv[2]),int(sys.argv[3]);p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-crf','22','-maxrate','5M','-bufsize','14M','-g','60','-preset','veryfast','-threads','1','-pix_fmt','yuv420p','-color_range','tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',sys.argv[4]],stdin=subprocess.PIPE)
+        a,b=int(sys.argv[2]),int(sys.argv[3]);p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-crf','22','-maxrate','4600k','-bufsize','14M','-g','60','-preset','veryfast','-threads','1','-pix_fmt','yuv420p','-color_range','tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',sys.argv[4]],stdin=subprocess.PIPE)
         import time;t0=time.time()
         for i in range(a,b):
             p.stdin.write(cv2.cvtColor(np.ascontiguousarray(frame(i/30)),cv2.COLOR_BGR2RGB).tobytes())
