@@ -67,6 +67,7 @@ def fig(im,n,x,y,h,mode='c',a=1):
     if k not in _FG:
         b=cv2.imread(M.PN+f'c_{n}.png',cv2.IMREAD_UNCHANGED);b=cv2.resize(b,(max(int(b.shape[1]*h/b.shape[0]),1),h),interpolation=cv2.INTER_AREA)
         if mode=='g':q=cv2.cvtColor(b[...,:3],cv2.COLOR_BGR2GRAY);b[...,:3]=cv2.merge([q]*3)//5*2+np.array([22,16,11],np.uint8)
+        if mode=='d':q=cv2.convertScaleAbs(cv2.cvtColor(b[...,:3],cv2.COLOR_BGR2GRAY),alpha=1.05,beta=42);b[...,:3]=cv2.merge([cv2.add(q,16),cv2.add(q,8),q])
         if mode=='s':
             e=cv2.dilate(b[...,3],np.ones((5,5),np.uint8));e=cv2.subtract(e,cv2.erode(b[...,3],np.ones((3,3),np.uint8)));b[...,3]=cv2.max(cv2.convertScaleAbs(b[...,3],alpha=.28),e);b[...,:3]=235;b[e<60,:3]=12
         _FG[k]=(b[...,:3].astype(np.uint16),b[...,3:].astype(np.uint16))
@@ -77,7 +78,7 @@ def var(p):return [n for n in(p,p+'2',p+'3') if HAS(n)]
 _mx=np.random.default_rng(13).integers(0,3,400)
 def pick(v,i):return v[int(_mx[i%400])%len(v)]
 def crowd(v,lab,yr,n,x0,cols,t,t0,h=118,dx=52,dy=100,base_y=800,im=None,dark=False):
-    for i in range(n-1,-1,-1):fig(im,pick(v,i+(7 if dark else 0)),x0+(i%cols)*dx,base_y-(i//cols)*dy,h,'g' if dark else 'c',eo((t-t0-.022*i)/.25))
+    for i in range(n-1,-1,-1):fig(im,pick(v,i+(7 if dark else 0)),x0+(i%cols)*dx,base_y-(i//cols)*dy,h,'d' if dark else 'c',eo((t-t0-.022*i)/.25))
 # ---------------- maps (t = seconds since the scene started) ----------------
 def m_axis(t,d):   # Moscow warns Berlin
     c=push(t,d,(30,56,4.0),(26.5,54.2,4.75),1.2);im=ground(c);im=country(im,c,'RUA',eo((t-.7)/.4),.68);im=country(im,c,'DE',eo((t-2.0)/.4),.85)

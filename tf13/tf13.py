@@ -15,7 +15,8 @@ CP=json.load(open(os.path.dirname(os.path.abspath(__file__))+'/captions.json'))
 def cap_of(k):
     if k in CP:return CP[k]
     p=re.match(r'[a-z]+',k)[0];return CP[p]
-CROP=lambda k:.88 if k[:2] in('ar','as') or k=='ky3' else 1
+CR={'ky':(.945,.4,.95),'ar':(.88,.4,.4),'as':(.88,.4,.4),'tb':(.965,.5,0),'tr1':(.88,1,1),'bi3':(.915,.5,0),'bt1':(.95,1,1),'bt3':(.95,1,1),'pu3':(.94,.4,0)}
+CROP=lambda k:CR.get(k) or CR.get(k[:2]) or (1,.5,.5)
 NF={}
 def dur(k):
     if k not in NF:NF[k]=int(cv2.VideoCapture(FT+k+'.mp4').get(7))/30
@@ -81,7 +82,7 @@ def rd(path,x):
             for q in[q for q in c[2] if q<j-2 or q>j+2]:del c[2][q]
         out.append(c[2][j])
     return out[0] if len(out)==1 or f<.08 else cv2.addWeighted(out[0],1-f,out[1],f,0)
-GR_=('scale','write0','100','kluge','loss','bonus','army')
+GR_=('scale','write0','100','kluge','loss','bonus','army','tl1','tl2','tl3')
 FZ={}
 HI={'irist':('IRIS-T SLM','GERMAN AIR-DEFENSE LAUNCHER',(1010,150),(560,760),'IRIS-T SLM launcher · Diehl Defence',.03),
     'puls':('PULS','ROCKET LAUNCHER',(1080,840),(980,600),'PULS launcher, the base of EuroPULS · Elbit Systems · Jan 2025',.02),
@@ -98,7 +99,7 @@ def hi(k,t,d):
 def shot(n,T):
     s=SH[n];t=T-s[0];d=s[1]-s[0];kind,k=s[2],s[3]
     if kind=='C':
-        im=rd(FT+k+'.mp4',(s[4]+t*s[5])*30);c=CROP(k);z=(1.0+.055*t/max(d,3))/c;cx,cy=(W/2,H/2) if c==1 else (W*.40,H*(.95 if k=='ky3' else .40))
+        im=rd(FT+k+'.mp4',(s[4]+t*s[5])*30);c,ax,ay=CROP(k);z=(1.0+.055*t/max(d,3))/c;cx,cy=(W/2,H/2) if c==1 else (W*ax,H*ay)
         im=cv2.warpAffine(im,np.float64([[z,0,cx*(1-z)],[0,z,cy*(1-z)]]),(W,H),flags=cv2.INTER_LINEAR);g=G(look(im));capP(g,cap_of(k));return g.out()
     if kind=='M':
         im=SC.SCN[k](t+s[4],SC.DUR[k] if s[4] or d<SC.DUR[k]*.8 else d)
@@ -142,7 +143,7 @@ if __name__=='__main__':
         while len(r)%6:r.append(r[0]*0)
         cv2.imwrite(sys.argv[4],np.vstack([np.hstack(r[i:i+6]) for i in range(0,len(r),6)]),[1,84])
     else:
-        a,b=int(sys.argv[2]),int(sys.argv[3]);p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-crf','21','-maxrate','3000k','-bufsize','12M','-g','90','-preset','faster','-threads','1','-pix_fmt','yuv420p','-color_range','tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',sys.argv[4]],stdin=subprocess.PIPE)
+        a,b=int(sys.argv[2]),int(sys.argv[3]);p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-crf','20','-maxrate','6000k','-bufsize','12M','-g','60','-preset','veryfast','-threads','1','-pix_fmt','yuv420p','-color_range','tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',sys.argv[4]],stdin=subprocess.PIPE)
         import time;t0=time.time()
         for i in range(a,b):
             p.stdin.write(cv2.cvtColor(np.ascontiguousarray(frame(i/30)),cv2.COLOR_BGR2RGB).tobytes())
