@@ -157,11 +157,11 @@ ILC='Illustration · not to scale'
 def i_ditch(t,d):
     e=eio(t/(d*.95));g=fin(ill(420+190*e,1.0+.05*e,(960,60+350*eo(t/2.2))),ILC);tag(g,1200,250,'1 · THE DITCH','DUG TO TRAP IT',t-.45,AM,(1130,H/2+(660-420-190*e)*(1+.05*e)),74,34);return g.out()
 def i_strip(t,d):
-    e=eio(t/1.6);g=fin(ill(1180+420*e,1.03-.03*e,None,-1,eo((t-1.3)/.5)),ILC);tag(g,110,150,'3 · OPEN GROUND','LOOKS COMPLETELY EMPTY',t-1.5,AM,None,74,34);return g.out()
+    e=eio(t/1.6);g=fin(ill(1180+400*e+20*t/d,1.03-.03*e+.03*t/d,None,-1,eo((t-1.3)/.5)),ILC);tag(g,110,150,'3 · OPEN GROUND','LOOKS COMPLETELY EMPTY',t-1.5,AM,None,74,34);return g.out()
 def i_mines(t,d):
     g=fin(ill(1660+60*t/d,1.04+.05*t/d,None,t-1.0,1),ILC);tag(g,110,120,'A MINEFIELD','"IN A MATTER OF HOURS" · POLISH MILITARY',t-1.6,RD,None,80,34);return g.out()
 def i_strip2(t,d):
-    e=eio(t/1.6);g=fin(ill(1320+340*e,1.1,None,-1,1),ILC);tag(g,110,150,'STILL EMPTY','FOR NOW',t-1.3,AM,None,80,36);return g.out()
+    e=eio(t/1.6);g=fin(ill(1320+320*e+20*t/d,1.1+.03*t/d,None,-1,1),ILC);tag(g,110,150,'STILL EMPTY','FOR NOW',t-1.3,AM,None,80,36);return g.out()
 def i_stop(t,d):
     e=eio(t/(d*.9));g=fin(ill(560+210*e,1.0,(960,300+170*eo(t/1.4))),ILC);tag(g,110,120,'AT RUTKA','SLOWED, AND SLOWED HARD',t-1.4,AM,None,80,36);return g.out()
 def i_order(t,d):
