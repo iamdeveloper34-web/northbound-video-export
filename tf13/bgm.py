@@ -86,6 +86,8 @@ for a,b in zip(idx[:-1],idx[1:]):
 lo,hi=10**(-16/20),10**(-9/20);tg=np.where(sp>0,lo,hi);g=np.zeros_like(tg);cur=hi
 for i,v in enumerate(tg): cur+=(v-cur)*(.067 if v<cur else .017);g[i]=cur
 gt=np.interp(np.arange(N)/SR,np.arange(len(g))/100,g,right=hi).astype(np.float32);L*=gt;R*=gt
-np.stack([L,R],1).astype(np.float32).tofile(D+'bgm.f32')
-subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i',D+'bgm.f32','-c:a','aac','-b:a','192k',D+'bgm.m4a'],check=True)
+# piped straight into ffmpeg: the raw file would need 360 MB of disk
+p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','aac','-b:a','192k',D+'bgm.m4a'],stdin=subprocess.PIPE)
+for i in range(0,N,SR*10):p.stdin.write(np.stack([L[i:i+SR*10],R[i:i+SR*10]],1).astype(np.float32).tobytes())
+p.stdin.close();p.wait()
 print('TF bgm ok',END,'bpm',BPM,'key',KEY)

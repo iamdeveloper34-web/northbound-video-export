@@ -230,7 +230,7 @@ def bars(g,it,t,ymax,x0,bw,gap,base_y=840,hh=560):
         if k>0:bigL(g,lab,x+bw/2,base_y-h-60,t-t0-.2,84);T0(c,yr,x+bw/2,base_y+66,40,'OswaldHL700',(.86,.90,.96),fa(t-t0),'c')
     g.c.rectangle(260,base_y,W-520,5);g.c.set_source_rgba(1,1,1,.7);g.c.fill()
 def i_kluge(t,d):
-    g=G(base());bars(g,[(371,(.50,.56,.66),'371,000','JAN–NOV 2025',.3),(327,(.94,.30,.25),'327,000','JAN–NOV 2026',1.4)],t,400,500,340,240);bigL(g,'−12%',1545,430,t-5.6,110,None,YL);capP(g,'Contract sign-ups, estimate by Janis Kluge, SWP · Dec 2026');return g.out()
+    g=G(base());bars(g,[(371,(.50,.56,.66),'371,000','JAN–NOV 2025',.3),(327,(.94,.30,.25),'327,000','JAN–NOV 2026',1.4)],t,400,500,340,240);bigL(g,'−12%',1660,560,t-5.6,110,None,YL);capP(g,'Contract sign-ups, estimate by Janis Kluge, SWP · Dec 2026');return g.out()
 def i_loss(t,d):
     g=G(base());bars(g,[(68.1,(.94,.30,.25),'68,000','LOSSES, KYIV SAYS',0),(29.7,(.50,.56,.66),'~30,000','SIGNED, MONTHLY AVERAGE',2.0)],t,72,500,340,240);capP(g,'November losses: Ukrainian claim, not verified · Sign-ups: Janis Kluge, Jan–Nov 2026 average');return g.out()
 def i_bonus(t,d):
