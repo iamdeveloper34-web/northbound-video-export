@@ -1,0 +1,29 @@
+TF13 - PNG PROMPTS (copy and paste, one prompt = one image)
+Drive folder: TF13_PNG. File name = the name before the prompt.
+Check every image before sending: right shape, wheels up on the jet, no text, no logo, nothing cut off at the edge.
+
+p01_taurus_top
+"Photorealistic Taurus KEPD 350 cruise missile, seen exactly from directly above (top-down orthographic view), nose pointing up, whole missile visible and centred, in flight, long body with flat square sides, two straight wings opened from the top of the body, four small tail fins, plain light grey paint, no markings, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 4:5 portrait, at least 2000 px high."
+
+p02_eurofighter_top
+"Photorealistic Eurofighter Typhoon of the German Air Force, seen exactly from directly above (top-down orthographic view), nose pointing up, whole aircraft visible and centred, in flight with landing gear up, large delta wing, two small canard wings near the cockpit, one single tail fin, two engine nozzles, light grey paint, German iron cross markings on the wings, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 4:5 portrait, at least 2000 px high."
+
+p03_leopard_top
+"Photorealistic Leopard 2A8 main battle tank of the German Army, seen exactly from directly above (top-down orthographic view), gun pointing straight up, whole tank visible and centred, wedge-shaped turret armour, Trophy active protection boxes on both sides of the turret, green brown and black German camouflage, both tracks visible, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 4:5 portrait, at least 2000 px high."
+
+p04_puls_side
+"Photorealistic PULS rocket artillery launcher on a military truck, exact side view, truck facing left, launcher raised at about 45 degrees with two rocket pods, whole vehicle visible and centred, dark green military paint, no crew, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 16:9 landscape, at least 3000 px wide."
+
+p05_satellite
+"Photorealistic missile-warning satellite in space condition, three-quarter view, box-shaped body with gold and black foil, one large round infrared telescope pointing down, two long blue solar wings left and right, whole satellite visible and centred, no logos, no flags, soft even light, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 16:9 landscape, at least 3000 px wide."
+
+p06_letter
+"Photorealistic white official letter half pulled out of an open white window envelope, seen from directly above, whole envelope visible and centred, paper shows only soft blurred grey lines that cannot be read, no logo, no name, no stamp, soft even light, plain light grey background, no shadow on the background, no readable text, no watermark, ultra sharp, 4:3 landscape, at least 2500 px wide."
+
+p07_leopard_side   (needed for the delivery-date timeline)
+"Photorealistic Leopard 2A8 main battle tank of the German Army, exact side view, facing left, whole tank and full gun barrel visible and centred, wedge-shaped turret armour, Trophy active protection box on the turret side, green brown and black German camouflage, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 16:9 landscape, at least 3000 px wide."
+
+p08_taurus_side   (needed for the delivery-date timeline)
+"Photorealistic Taurus KEPD 350 cruise missile, exact side view, nose pointing left, whole missile visible and centred, long body with flat square sides, wings opened, small tail fins, plain light grey paint, no markings, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 16:9 landscape, at least 3000 px wide."
+
+UPLOAD: YouTube "Altered or synthetic content" = Yes.
