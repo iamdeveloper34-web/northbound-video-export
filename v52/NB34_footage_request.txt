@@ -1,0 +1,86 @@
+NB34 — FOOTAGE FILE
+Script: Poland's three defense lines on the Kaliningrad border (ditch, concrete, empty strip for mines)
+Video length: ~11–12 min
+Drive folder name: NB34 (keep it "Anyone with the link")
+
+RULES
+- MORE REAL FOOTAGE, LESS ARCHIVE. The first 4 minutes need a new real clip about every 20 seconds.
+- No logos, burned-in subtitles, ads or watermarks if a clean version exists. No TV-news footage. Find the original uploader.
+- DIFFERENT shots please, not many cuts of the same face or place.
+- No AI maps, no AI satellite images, no AI video. AI is ONLY for the PNG list and the thumbnail below.
+- Do not send anything from the TerraFile folders. NB and TF stay separate.
+- Add a small txt: file name → post link + date. Mark ARCHIVE clips.
+
+────────────────────────────────────────
+⭐ ORIGINAL-AUDIO CLIPS (the VO stops, the person speaks)
+Clean clip WITH original sound, 1–2 s extra before and after. I add the English subtitle.
+────────────────────────────────────────
+CLIP1  Donald Tusk, cabinet meeting, 3 Nov 2026 — the "individuals with flashlights" line (Polish PM's office, KPRM). At ~8:10 in the video.
+CLIP2  Vladimir Putin, 10 Dec 2026, year-end Q&A (Direct Line) — "We will strengthen the military component for the defense of Kaliningrad" (kremlin.ru). ~9:00
+CLIP3  Władysław Kosiniak-Kamysz, press conference, 1 Dec 2026 — "Poland will provide such support on its own" (Polish defense ministry). ~11:00
+CLIP4  (extra, if clean) Gen. Valery Gerasimov, 18 Dec 2026, briefing for military attachés — the Kaliningrad blockade line (Russian MoD). ~9:25
+CLIP5  (extra, if clean) Major Karol Frankowski at Rutka, Dec 2026 — "better to be prepared than surprised" (only from the Polish army / 16th Mechanized Division, NOT the Reuters video). ~1:30
+
+────────────────────────────────────────
+⭐ REAL FOOTAGE (most important)
+────────────────────────────────────────
+r1  Rutka, East Shield, December 2026 — ditch, three rows of hedgehogs, the empty strip — 5–6 clips. THIS OPENS THE VIDEO. (Polish army, 16th Mechanized Division, Polish MoD)
+r2  Anti-tank ditch: digging, drone view, close view — 4 clips
+r3  Concrete hedgehogs: being lifted, placed by crane, on trucks — 5–6 clips
+r4  Storage sites full of concrete barriers (Podlaskie, Biała Podlaska) — 3–4 clips
+r5  Dąbrówka section, East Shield (KPRM / MoD, 30 Nov 2024, mark ARCHIVE) — 3 clips
+r6  Tank or armoured vehicle test against hedgehogs or a ditch (Polish army trials) — 3 clips. Very important for the first 2 minutes.
+r7  Baobab-K truck throwing mines, exercise — 4–5 clips; delivery in July 2026 — 2 clips (HSW, PGZ, Polish MoD)
+r8  Anti-tank mines MR-123 / MN-123: factory or training (BELMA, Polish army) — 2–3 clips
+r9  Polish border guards on the Kaliningrad border at night, November 2026 — 3–4 clips (Straż Graniczna, police)
+r10 Kaliningrad border fence, border posts, drone view — 3 clips
+r11 Russian cargo planes (Il-76, An-124) landing in Kaliningrad, December 2026 — 3 clips (eyewitness)
+r12 Missile that came down in Poland, 20 Nov 2026 — NEW angles only, not the ones used in NB04 — 2–3 clips
+r13 SAN counter-drone system: radars, guns, launchers (APS, PGZ, Polish MoD) — 4 clips
+r14 Clément Molin's satellite post on East Shield, July 2026 — screenshot with the link — 2–3 images
+
+────────────────────────────────────────
+OTHER B-ROLL
+────────────────────────────────────────
+o1  Polish tanks (Abrams, K2, Leopard) moving in the field, 2026 — 5 clips, different shots
+o2  Polish soldiers in trenches or on the border in winter — 4 clips
+o3  Russian tanks moving, Russian MoD, exercise — 4 clips (mark ARCHIVE)
+o4  Swamps, rivers and forest in north-east Poland, drone view — 3 clips
+o5  Kaliningrad city and Baltiysk port — 3 clips
+o6  Tusk at the border or in cabinet; Tomczyk in parliament — 1–2 clips each
+o7  NATO headquarters, council meeting (NATO official) — 2 clips
+o8  Kremlin exterior; Russian embassy in Warsaw — 1–2 clips each
+o9  Gen. Krzysztof Nolbert (Polish official source) — 1 clip or photo
+
+────────────────────────────────────────
+⭐ AI PNG LIST (for the maps — I do the animation)
+Make these with AI. Folder: NB34/PNG. One object in each image.
+────────────────────────────────────────
+BASE PROMPT (change only the part in brackets)
+"Photorealistic [OBJECT], seen exactly from directly above (top-down orthographic view), front pointing up, whole object visible and centred, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no logos, no watermark, ultra sharp, 4:5 portrait, at least 2000 px high."
+
+p1  p1_tank_ru       [Russian T-72B3M main battle tank, dark green, gun pointing straight ahead]
+p2  p2_bmp_ru        [Russian BMP-2 infantry fighting vehicle, dark green]
+p3  p3_abrams_pl     [Polish M1A2 Abrams main battle tank, green, gun pointing straight ahead]
+p4  p4_baobab        [Polish Baobab-K mine-laying truck, Jelcz 8x8 chassis with armoured cab, six mine-launcher units with rows of tubes on the rear bed, green]
+p5  p5_truck         [military 8x8 flatbed truck carrying concrete anti-tank hedgehogs, green]
+p6  p6_hedgehog      [one concrete anti-tank hedgehog, light grey reinforced concrete, thick arms pointing in different directions]
+p7  p7_mine          [one round anti-tank mine, olive green]
+p8  p8_kh101         [Russian Kh-101 cruise missile in flight, long grey body, two thin straight wings, small tail fins]
+p9  p9_il76          [Russian Ilyushin Il-76 cargo plane, four engines under swept wings, T-shaped tail, grey, landing gear up]
+p10 p10_drone        [Geran-2 / Shahed-136 delta-wing attack drone, dark grey, rear propeller]
+
+For p6, also make ONE side view: use the same prompt, but replace "seen exactly from directly above (top-down orthographic view), front pointing up" with "seen from the side at eye level".
+Please check: no wrong flags, no US stars, no extra wings or wheels.
+
+────────────────────────────────────────
+THUMBNAIL (AI images, no text inside the image)
+────────────────────────────────────────
+1) A Russian tank facing three rows of concrete hedgehogs in light snow, an empty flat field behind the concrete, seen from low behind the hedgehogs. No explosion.
+2) Drone view of a long anti-tank ditch and three rows of concrete hedgehogs across a snowy field, one tank stopped at the ditch. No explosion.
+(There has been no attack, so please no fire and no blasts.)
+
+UPLOAD: "Altered or synthetic content" = Yes.
+Description line: "Vehicle and aircraft images on the maps are AI-made illustrations."
+
+NOT FOUND list: write which CLIP and r-numbers had little or no real footage.
