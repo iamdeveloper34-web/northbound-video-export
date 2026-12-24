@@ -2,7 +2,7 @@ import cv2,numpy as np,json,math,os,sys,re
 sys.path.insert(0,'/home/claude/work/hl')
 import cairocffi as C
 W,H=1920,1080
-T='/home/claude/work/tl13/';PN='/home/claude/northbound-video-export/tf13/png/';AS='/home/claude/northbound-video-export/v51/assets/'
+T='/home/claude/work/tl13/';PN=os.environ.get('TF_PNG','/home/claude/northbound-video-export/tf13/png/');AS='/home/claude/northbound-video-export/v51/assets/'
 def mx(lo):return (lo+180)/360
 def my(la):r=math.radians(la);return (1-math.log(math.tan(r)+1/math.cos(r))/math.pi)/2
 cl=lambda x:0. if x<0 else 1. if x>1 else x

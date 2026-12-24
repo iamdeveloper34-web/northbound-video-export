@@ -58,6 +58,26 @@ def pin(g,x,y,t,col=RD,dead=0):
     c.new_path();c.arc(x,y,17*k,0,7);c.set_source_rgb(*col);c.fill_preserve();c.set_source_rgb(1,1,1);c.set_line_width(5);c.stroke()
 def dim(im,k):return cv2.convertScaleAbs(im,alpha=1-k)
 KAM=(106.583,51.983);KIE=(10.135,54.323);BER=(13.40,52.52);MOS=(37.62,55.75);KYI=(30.52,50.45)
+# ---- photo figures (AI-made cut-outs); without the files the plain icons stay ----
+_FG={}
+def fig(im,n,x,y,h,mode='c',a=1):
+    """stand a cut-out figure with its middle at x,y; mode c colour, g grey and dark, s empty shape"""
+    if a<=0:return
+    h=int(h);k=(n,h,mode)
+    if k not in _FG:
+        b=cv2.imread(M.PN+f'c_{n}.png',cv2.IMREAD_UNCHANGED);b=cv2.resize(b,(max(int(b.shape[1]*h/b.shape[0]),1),h),interpolation=cv2.INTER_AREA)
+        if mode=='g':q=cv2.cvtColor(b[...,:3],cv2.COLOR_BGR2GRAY);b[...,:3]=cv2.merge([q]*3)//5*2+np.array([22,16,11],np.uint8)
+        if mode=='s':
+            e=cv2.dilate(b[...,3],np.ones((5,5),np.uint8));e=cv2.subtract(e,cv2.erode(b[...,3],np.ones((3,3),np.uint8)));b[...,3]=cv2.max(cv2.convertScaleAbs(b[...,3],alpha=.28),e);b[...,:3]=235;b[e<60,:3]=12
+        _FG[k]=(b[...,:3].astype(np.uint16),b[...,3:].astype(np.uint16))
+    c,al=_FG[k];hh,w=c.shape[:2];x0,y0=int(x-w/2),int(y-hh/2)
+    if x0<0 or y0<0 or x0+w>W or y0+hh>H:return
+    A=al if a>=1 else (al*a).astype(np.uint16);q=im[y0:y0+hh,x0:x0+w];im[y0:y0+hh,x0:x0+w]=((c*A+q.astype(np.uint16)*(255-A))//255).astype(np.uint8)
+def var(p):return [n for n in(p,p+'2',p+'3') if HAS(n)]
+_mx=np.random.default_rng(13).integers(0,3,400)
+def pick(v,i):return v[int(_mx[i%400])%len(v)]
+def crowd(v,lab,yr,n,x0,cols,t,t0,h=118,dx=52,dy=100,base_y=800,im=None,dark=False):
+    for i in range(n-1,-1,-1):fig(im,pick(v,i+(7 if dark else 0)),x0+(i%cols)*dx,base_y-(i//cols)*dy,h,'g' if dark else 'c',eo((t-t0-.022*i)/.25))
 # ---------------- maps (t = seconds since the scene started) ----------------
 def m_axis(t,d):   # Moscow warns Berlin
     c=push(t,d,(30,56,4.0),(26.5,54.2,4.75),1.2);im=ground(c);im=country(im,c,'RUA',eo((t-.7)/.4),.68);im=country(im,c,'DE',eo((t-2.0)/.4),.85)
@@ -122,8 +142,12 @@ def helmet(c,x,y,s,a,full=0):
     c.set_source_rgba(1,1,1,a*(.95 if full else .85));c.set_line_width(max(2.5,s*.045));c.stroke()
 def m_muy(t,d):
     c=fly(t,d,(98,57,4.4),(111.2,54.4,6.15),.2,1.8,.12);im=ground(c);im=country(im,c,'RUA',(1-eo((t-1.0)/.8))*.9,.5);im=glowr(im,c,'BUR',eo((t-.6)/.6));im=name(im,c,'BURYATIA',108.4,52.35,520,eo((t-1.4)/.4)*(1-eo((t-4.7)/.4)));im=dim(im,.35*eo((t-5.0)/.5))
+    v=var('ru_soldier')
+    if v:
+        im=im.copy()
+        for i in range(8):fig(im,pick(v,i),W/2-7*85+i*170,H*.76,300,'s',eo((t-5.2-i*.12)/.3))
     g=fin(im);x,y=c.pt(*MUY);pin(g,x,y,t-2.4)
-    for i in range(8):helmet(g.c,W/2-7*85+i*170,H*.80,130,eo((t-5.2-i*.12)/.3))
+    for i in range(0 if v else 8):helmet(g.c,W/2-7*85+i*170,H*.80,130,eo((t-5.2-i*.12)/.3))
     if t>9.2:bigL(g,'0',W/2,H*.40,t-9.2,220,None,(1,.32,.27))
     return g.out()
 def m_side(t,d):
@@ -213,7 +237,18 @@ def i_scale(t,d,pick=None,back0=False):   # zero to ten
     return g.out()
 def i_write0(t,d):return i_scale(t,d,0)
 def i_100(t,d):   # 78 of 100 choose zero, then 1.6 of 100 choose ten
-    g=G(base());c=g.c;n=0;q=t-9.4;z=78*eio((t-.8)/3.2)
+    q=t-9.4;z=78*eio((t-.8)/3.2);v=var('young')
+    if v:
+        im=base()
+        for i in range(100):
+            r=i//20;k=i%20;x=170+k*83.2;y=205+r*150;a=eo((t-.004*i)/.3);last=i>=98;off=cl(z-i) if q<=0 else (0 if last else 1)
+            fig(im,pick(v,i),x,y,150,'c',a)
+            if off>0:fig(im,pick(v,i),x,y,150,'g',a*off)
+        g=G(im)
+        if t>1.0:bigL(g,f'{int(round(z))}%',W/2,985,t-1.0,110,q if q>0 else None,(1,.42,.36))
+        if q>.4:bigL(g,'1.6%',W/2,985,q-.4,110,None,YL)
+        return g.out()
+    g=G(base());c=g.c;n=0
     for r in range(5):
         for k in range(20):
             i=r*20+k;x=170+k*83.2;y=250+r*140;a=eo((t-.004*i)/.3);on=cl(z-i);last=i>=98
@@ -230,17 +265,43 @@ def bars(g,it,t,ymax,x0,bw,gap,base_y=840,hh=560):
         if k>0:bigL(g,lab,x+bw/2,base_y-h-60,t-t0-.2,84);T0(c,yr,x+bw/2,base_y+66,40,'OswaldHL700',(.86,.90,.96),fa(t-t0),'c')
     g.c.rectangle(260,base_y,W-520,5);g.c.set_source_rgba(1,1,1,.7);g.c.fill()
 def i_kluge(t,d):
+    v=var('ru_soldier')
+    if v:
+        im=base()
+        for n,x0,t0,dk in ((37,330,.3,True),(33,1130,1.4,False)):crowd(v,'','',n,x0,9,t,t0,im=im,dark=dk,base_y=770)
+        g=G(im)
+        for lab,yr,x,y,t0 in (('371,000','JAN–NOV 2025',540,230,.3),('327,000','JAN–NOV 2026',1340,230,1.4)):bigL(g,lab,x,y,t-t0-.3,96);T0(g.c,yr,x,900,40,'OswaldHL700',(.86,.90,.96),fa(t-t0),'c')
+        bigL(g,'−12%',1720,600,t-5.6,96,None,YL);capP(g,'Contract sign-ups, estimate by Janis Kluge, SWP · Dec 2026 · One figure = 10,000');return g.out()
     g=G(base());bars(g,[(371,(.50,.56,.66),'371,000','JAN–NOV 2025',.3),(327,(.94,.30,.25),'327,000','JAN–NOV 2026',1.4)],t,400,500,340,240);bigL(g,'−12%',1660,560,t-5.6,110,None,YL);capP(g,'Contract sign-ups, estimate by Janis Kluge, SWP · Dec 2026');return g.out()
 def i_loss(t,d):
+    v=var('ru_soldier')
+    if v:
+        im=base()
+        for n,x0,t0,dk in ((68,250,0,True),(30,1120,2.0,False)):crowd(v,'','',n,x0,14,t,t0,im=im,dark=dk,base_y=770)
+        g=G(im)
+        for lab,yr,x,y,t0 in (('68,000','LOSSES, KYIV SAYS',590,230,.0),('~30,000','SIGNED, MONTHLY AVERAGE',1460,230,2.0)):bigL(g,lab,x,y,t-t0-.3,96);T0(g.c,yr,x,900,40,'OswaldHL700',(.86,.90,.96),fa(t-t0),'c')
+        capP(g,'November losses: Ukrainian claim, not verified · Sign-ups: Janis Kluge, Jan–Nov 2026 average · One figure = 1,000');return g.out()
     g=G(base());bars(g,[(68.1,(.94,.30,.25),'68,000','LOSSES, KYIV SAYS',0),(29.7,(.50,.56,.66),'~30,000','SIGNED, MONTHLY AVERAGE',2.0)],t,72,500,340,240);capP(g,'November losses: Ukrainian claim, not verified · Sign-ups: Janis Kluge, Jan–Nov 2026 average');return g.out()
 def i_bonus(t,d):
-    g=G(base());c=g.c;v=4.5*eio((t-.3)/3.9)-(3.7*eio((t-6.6)/.9));n=int(round(max(v,0)*10));w,h=132,62
+    im=base();v=4.5*eio((t-.3)/3.9)-(3.7*eio((t-6.6)/.9));n=int(round(max(v,0)*10));w,h=132,62;mo=HAS('money')
+    if mo:
+        for i in range(n):fig(im,'money',W/2-4*150+i%9*150,700-i//9*78,96)
+    g=G(im);c=g.c
+    if mo:n=0
     for i in range(n):
         r=i//9;k=i%9;x=W/2-4.5*(w+16)+k*(w+16)+8;y=700-r*(h+16);c.rectangle(x,y,w,h);c.set_source_rgb(.72,.24,.20);c.fill_preserve();c.set_source_rgba(1,.8,.74,.9);c.set_line_width(3);c.stroke();c.new_path();c.arc(x+w/2,y+h/2,18,0,7);c.set_source_rgba(1,.86,.8,.9);c.set_line_width(3);c.stroke()
     if t>.4:bigL(g,f'{max(v,.8 if t>7.5 else 0):.1f}M' if v>=1 else '800,000',W/2,250,t-.4,120);T0(c,'ROUBLES',W/2,360,40,'OswaldHL700',(.86,.90,.96),fa(t-.5),'c')
     capP(g,'St Petersburg, maximum signing bonus · Meduza, Dec 2026');return g.out()
 def i_army(t,d):  # 1990 >500,000 ; 2001 ~300,000 ; conscripts > a third ; 2011 stop. one figure = 10,000
-    g=G(base());c=g.c;k=eio((t-5.2)/1.1);n=50-20*k;q=t-9.2;s=112
+    k=eio((t-5.2)/1.1);n=50-20*k;q=t-9.2;v=var('de_soldier');im=base()
+    if v:
+        for i in range(50):
+            r=i//10;j=i%10;x=W/2-4.5*150+j*150;y=170+r*160;a=eo((t-.2-i*.012)/.3)*(1-cl(i-n+1) if i>=30 else 1);con=19<=i<30;f=eo(q/.6);off=eo((t-13.4)/.5) if con else 0
+            fig(im,pick(v,i),x,y,190,'c',a*(1-off))
+            if not con and q>0:fig(im,pick(v,i),x,y,190,'g',a*.62*f*(1-eo((t-13.4)/.5)))
+            if off>0:fig(im,pick(v,i),x,y,190,'s',a*off*.55)
+        g=G(im);bigL(g,'1990' if t<5.2 else '2001' if t<13.4 else '2011',W/2,1010,t-.3 if t<5.2 else t-5.2 if t<13.4 else t-13.4,100);return g.out()
+    g=G(im);c=g.c
     for i in range(50):
         r=i//10;j=i%10;x=W/2-4.5*150+j*150;y=250+r*140;a=eo((t-.2-i*.012)/.3)*(1-cl(i-n+1) if i>=30 else 1)
         if a<=0:continue

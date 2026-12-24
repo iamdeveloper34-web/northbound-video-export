@@ -26,4 +26,40 @@ p07_leopard_side   (needed for the delivery-date timeline)
 p08_taurus_side   (needed for the delivery-date timeline)
 "Photorealistic Taurus KEPD 350 cruise missile, exact side view, nose pointing left, whole missile visible and centred, long body with flat square sides, wings opened, small tail fins, plain light grey paint, no markings, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 16:9 landscape, at least 3000 px wide."
 
+================================================
+PEOPLE FOR THE ILLUSTRATIONS (added 25 Dec)
+Invented people only. Never use a photo or a name of a real person.
+The three pictures in a group must show three different people, same size and same standing pose.
+================================================
+
+p09_german_soldier_1
+"Photorealistic adult German Army soldier, about 25 years old, modern five-colour Flecktarn camouflage uniform, combat helmet with matching cover, tactical vest, black boots, no weapon, no name tag, small German flag on the sleeve, full body from head to boots visible and centred, standing straight, facing the camera, arms at the sides, invented person who does not look like any real or famous person, soft even daylight, plain light grey background, no shadow on the background, no text, no logo, no watermark, ultra sharp, 9:16 portrait, at least 2500 px high."
+
+p10_german_soldier_2
+"Photorealistic adult German Army soldier, about 25 years old, modern five-colour Flecktarn camouflage uniform, combat helmet with matching cover, tactical vest, black boots, no weapon, no name tag, small German flag on the sleeve, slightly taller, light beard, full body from head to boots visible and centred, standing straight, facing the camera, arms at the sides, invented person who does not look like any real or famous person, soft even daylight, plain light grey background, no shadow on the background, no text, no logo, no watermark, ultra sharp, 9:16 portrait, at least 2500 px high."
+
+p11_german_soldier_3
+"Photorealistic adult female German Army soldier, about 25 years old, modern five-colour Flecktarn camouflage uniform, combat helmet with matching cover, tactical vest, black boots, no weapon, no name tag, small German flag on the sleeve, full body from head to boots visible and centred, standing straight, facing the camera, arms at the sides, invented person who does not look like any real or famous person, soft even daylight, plain light grey background, no shadow on the background, no text, no logo, no watermark, ultra sharp, 9:16 portrait, at least 2500 px high."
+
+p12_russian_soldier_1
+"Photorealistic adult Russian Army soldier, about 25 years old, green digital camouflage uniform, helmet with matching cover, body armour, black boots, no weapon, no badges, no letters or symbols on the uniform, full body from head to boots visible and centred, standing straight, facing the camera, arms at the sides, invented person who does not look like any real or famous person, soft even daylight, plain light grey background, no shadow on the background, no text, no logo, no watermark, ultra sharp, 9:16 portrait, at least 2500 px high."
+
+p13_russian_soldier_2
+"Photorealistic adult Russian Army soldier, about 25 years old, green digital camouflage uniform, helmet with matching cover, body armour, black boots, no weapon, no badges, no letters or symbols on the uniform, slightly older, short beard, full body from head to boots visible and centred, standing straight, facing the camera, arms at the sides, invented person who does not look like any real or famous person, soft even daylight, plain light grey background, no shadow on the background, no text, no logo, no watermark, ultra sharp, 9:16 portrait, at least 2500 px high."
+
+p14_russian_soldier_3
+"Photorealistic adult Russian Army soldier, about 25 years old, green digital camouflage uniform, helmet with matching cover, body armour, black boots, no weapon, no badges, no letters or symbols on the uniform, slim, younger adult face, full body from head to boots visible and centred, standing straight, facing the camera, arms at the sides, invented person who does not look like any real or famous person, soft even daylight, plain light grey background, no shadow on the background, no text, no logo, no watermark, ultra sharp, 9:16 portrait, at least 2500 px high."
+
+p15_young_man_1
+"Photorealistic adult young man, 20 years old, European student, blue hoodie, jeans, white sneakers, full body from head to boots visible and centred, standing straight, facing the camera, arms at the sides, invented person who does not look like any real or famous person, soft even daylight, plain light grey background, no shadow on the background, no text, no logo, no watermark, ultra sharp, 9:16 portrait, at least 2500 px high."
+
+p16_young_man_2
+"Photorealistic adult young man, 20 years old, European student, dark red jacket, black trousers, sneakers, full body from head to boots visible and centred, standing straight, facing the camera, arms at the sides, invented person who does not look like any real or famous person, soft even daylight, plain light grey background, no shadow on the background, no text, no logo, no watermark, ultra sharp, 9:16 portrait, at least 2500 px high."
+
+p17_young_man_3
+"Photorealistic adult young man, 20 years old, European student, grey sweater, beige trousers, backpack over one shoulder, full body from head to boots visible and centred, standing straight, facing the camera, arms at the sides, invented person who does not look like any real or famous person, soft even daylight, plain light grey background, no shadow on the background, no text, no logo, no watermark, ultra sharp, 9:16 portrait, at least 2500 px high."
+
+p18_money_bundle
+"Photorealistic single bundle of reddish-orange banknotes held by a white paper band, seen slightly from above, generic invented banknote design with no readable numbers, no portraits, no text, whole bundle visible and centred, soft even daylight, plain light grey background, no shadow on the background, no watermark, ultra sharp, 3:2 landscape, at least 2000 px wide."
+
 UPLOAD: YouTube "Altered or synthetic content" = Yes.
