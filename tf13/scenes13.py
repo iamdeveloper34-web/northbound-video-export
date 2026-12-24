@@ -285,7 +285,7 @@ def i_loss(t,d):
 def i_bonus(t,d):
     im=base();v=4.5*eio((t-.3)/3.9)-(3.7*eio((t-6.6)/.9));n=int(round(max(v,0)*10));w,h=132,62;mo=HAS('money')
     if mo:
-        for i in range(n):fig(im,'money',W/2-4*150+i%9*150,700-i//9*78,96)
+        for i in range(n):fig(im,'money',W/2-4*150+i%9*150,800-i//9*78,96)
     g=G(im);c=g.c
     if mo:n=0
     for i in range(n):
