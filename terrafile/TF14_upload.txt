@@ -1,12 +1,13 @@
 TERRAFILE 14 - UPLOAD TEXT
 
-TITLE (locked by owner)
-Russia Held His Funeral… While He Was Still Alive
+TITLE (chosen by owner, 26 Dec 2026)
+Russian Prisoner Finds Out He’s Dead: “My Own Government Buried Me”
+(before: Russia Held His Funeral… While He Was Still Alive)
 
 THUMBNAIL TEXT
-WHO IS IN HIS GRAVE?
+“I DON’T EXIST”
 
-"Altered or synthetic content" = YES (illustrated soldiers on the dark graphics)
+"Altered or synthetic content" = YES (illustrated soldiers on the dark graphics, AI-made thumbnail picture)
 
 DESCRIPTION
 In July 2025, people in Chelyabinsk, Russia, said goodbye to Fyodor Lyubaev. The zinc coffin stayed closed. But Fyodor was alive, in a prisoner of war camp in Ukraine.
