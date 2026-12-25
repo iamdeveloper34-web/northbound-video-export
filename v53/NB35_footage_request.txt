@@ -1,0 +1,85 @@
+NB35 - FOOTAGE FILE
+Script: Crimea, five ways in (bridge road, trains, ferries, highway R-280, Arabat Spit)
+Video length: ~11-12 min
+Drive folder name: NB35 (keep it "Anyone with the link")
+
+RULES
+- MORE REAL FOOTAGE, LESS ARCHIVE. The first 4 minutes need a new real clip about every 20 seconds.
+- NB30 also used this bridge and lost viewers because of old, repeated bridge shots. Please send NEW material from November and December 2026.
+- No logos, burned-in subtitles, ads or watermarks if a clean version exists. No TV-news footage. Find the original uploader.
+- DIFFERENT shots please, not many cuts of the same place.
+- No AI maps, no AI satellite images, no AI video. AI is ONLY for the PNG list and the thumbnail.
+- Do not send anything from the TerraFile folders. NB and TF stay separate.
+- Add a small txt: file name -> post link + date. Mark ARCHIVE clips.
+
+----------------------------------------
+ORIGINAL-AUDIO CLIPS (the person speaks)
+Clean clip WITH original sound, 1-2 s extra before and after. I add the English subtitle.
+----------------------------------------
+CLIP1  Vladimir Putin, 10 Dec 2026, Direct Line - "Neither munitions nor materiel nor fuel... nothing was transported over the Crimean Bridge" (kremlin.ru)
+CLIP2  Mykhailo Drapatyi, first press briefing, 6 Dec 2026 - "relying on ferries, but we will reach those as well" (Ukrainian General Staff)
+CLIP3  Dmitry Peskov - "There is no doubt that the bridge will be restored and will be even better than before" (November or December 2026, no TV logo)
+CLIP4  Yevhenii Khmara, Ukraine's defence minister, about 20 Dec 2026 - "The only place where the Kerch Bridge truly belongs is at the bottom of the Black Sea" (only if he says it on video; a written post is not needed)
+
+----------------------------------------
+REAL FOOTAGE (most important)
+----------------------------------------
+r1  25 DEC 2026: cars driving on the railway part of the Crimean Bridge - dashcam, phone, Telegram (Crimean Wind, Kerch channels) - as many as you can. THIS OPENS THE VIDEO.
+r2  Satellite images of the bridge, 19-25 Dec 2026: track removed, two concrete connectors - 3-4 images with links
+r3  Work near the arch, cranes on the bridge, 19-24 Dec 2026 - 3 clips
+r4  Collapsed road arch lying in the water, November 2026 - 3-4 clips, different angles
+r5  Strikes on the bridge, 17 Nov, 18 Dec and 20 Dec 2026 - 4-5 clips (eyewitness or Ukrainian forces)
+r6  Three-car commuter train on the bridge, or filmed from inside it - 3 clips
+r7  Crowds at Taman and Krasnodar stations, 20-22 Dec 2026 - 3-4 clips
+r8  Kerch ferry: boarding, boats at sea, passengers, December 2026 - 4 clips
+r9  Drone strikes on Kerch ferries, summer 2026 (Ukrainian Unmanned Systems Forces) - 3-4 clips
+r10 Private barges carrying cars or trucks across the strait - 2-3 clips
+r11 Storm in the Kerch Strait, December 2026 - 2 clips
+r12 Highway R-280: dashcam, trucks, anti-drone nets, burned trucks (no bodies) - 6-8 clips
+r13 Chonhar and Armiansk: destroyed bridges and pontoon bridges, 2026 - 4 clips
+r14 Syvash railway bridge strike, 22 Dec 2026 (Ukrainian General Staff) - 1-2 clips
+r15 Henichesk bridge strike, 21 Dec 2026 (HUR video) - 2 clips
+r16 Arabat Spit road, drone view or dashcam - 2-3 clips
+r17 Crimea without power: dark streets, generators, petrol queues, autumn/winter 2026 - 5 clips
+r18 Romania: ships hit on 18 Dec 2026 near Sulina - NEW angles, not the NB30 ones - 2 clips
+r19 The copy of the bridge that Fire Point built - 2 clips or photos (not from The Sun's video; look for the company's own material)
+
+----------------------------------------
+OTHER B-ROLL
+----------------------------------------
+o1  Fuel trucks and military trucks on the road, Russian MoD - 4 clips (mark ARCHIVE)
+o2  Flamingo and Neptune missile launches, 2026 - 3 clips
+o3  Ukrainian long-range drone launches at night - 3 clips
+o4  Russian air defence firing near Kerch, 2026 - 2-3 clips
+o5  Kerch port and Port Kavkaz, drone view - 2 clips
+o6  Aksyonov and Khusnullin - 1 clip each. Balitsky, Saldo - 1 photo each
+o7  Kremlin exterior; Romanian president Nicusor Dan at a briefing - 1 clip each
+
+----------------------------------------
+AI PNG LIST (for the maps - I do the animation). Folder: NB35/PNG
+----------------------------------------
+BASE PROMPT (change only the part in brackets)
+"Photorealistic [OBJECT], seen exactly from directly above (top-down orthographic view), front pointing up, whole object visible and centred, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no logos, no watermark, ultra sharp, 4:5 portrait, at least 2000 px high."
+
+p1  p1_fueltruck   [Russian 6x6 military fuel tanker truck, dark green, cylindrical tank]  <- THE MAIN TRUCK, used in the whole video
+p2  p2_car         [ordinary silver family sedan car]
+p3  p3_train3      [three-car electric commuter train, red and grey, straight line]
+p4  p4_ferry       [car ferry ship, white superstructure, open vehicle deck with cars and trucks]
+p5  p5_barge       [flat river barge carrying one truck, pushed by a small tug]
+p6  p6_flamingo    [large cruise missile, straight wings, one jet engine on top of the rear body, light grey]
+p7  p7_drone       [Ukrainian long-range attack drone, straight wings, twin tail, grey, propeller at the front]
+p8  p8_pontoon     [short section of a military pontoon bridge, dark green floating segments]
+
+For p1, also make ONE side view: use the same prompt, but replace "seen exactly from directly above (top-down orthographic view), front pointing up" with "seen from the side at eye level".
+Please check: no flags, no letters, no extra wheels.
+
+----------------------------------------
+THUMBNAIL (AI background, no text inside the image)
+----------------------------------------
+1) Drone view of a long sea bridge in winter light: a line of ordinary cars driving on the railway part under one tall steel arch, and next to it a broken road deck ending over the water. No fire, no explosion.
+2) One green fuel truck stopped at the edge of a broken bridge road above grey sea, a steel railway arch behind it. No fire, no explosion.
+
+UPLOAD: "Altered or synthetic content" = Yes.
+Description line: "Vehicle, ship and aircraft images on the maps are AI-made illustrations."
+
+NOT FOUND list: write which CLIP and r-numbers had little or no real footage.
