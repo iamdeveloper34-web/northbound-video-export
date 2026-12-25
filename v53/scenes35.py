@@ -161,9 +161,10 @@ def m_pont(t,d):
     M.W,M.H=im.shape[1],im.shape[0]
     try:
         for i in range(n):im=obj(im,'p8_pontoon',565+L*(i+.5),675,L*1.02,90,1,(10,16),1)
+        im=im if n==0 else cv2.addWeighted(im,1,im,0,0)
         for j in range(10):
-            x=2330-j*520-34*t+520*2
-            if -200<x<2600:im=obj(im,'p1_fueltruck' if j%3==1 else 'p5_truck',x,675,250,-90,1,(10,14),1)
+            x=2330-j*430-70*t+430*4
+            if -200<x<2600:im=obj(im,'p1_fueltruck' if j%4==1 else 'wtruck',x,675,265,-90,1,(10,14),1)
     finally:M.W,M.H=W,H
     z=1.02+.12*t/d;A=np.float64([[z,0,W/2-1200*z],[0,z,H/2-675*z]]);return G(vig(cv2.warpAffine(im,A,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT))).out()
 def m_syv(t,d):
@@ -221,7 +222,7 @@ def cars(im,c,fs,sp='p2_car',size=46,rev=False):
     # the steel of the arch stays in front of the cars
     m=np.zeros((H,W),np.uint8);cv2.fillPoly(m,[np.int32(c.T(ARCH))],255);g=cv2.cvtColor(o0,cv2.COLOR_BGR2GRAY);w=cv2.bitwise_and(cv2.convertScaleAbs(cv2.subtract(g,np.full_like(g,165)),alpha=4),m);w3=cv2.merge([cv2.GaussianBlur(w,(3,3),0)]*3);return cv2.add(cv2.multiply(o0,w3,scale=1/255),cv2.multiply(im,255-w3,scale=1/255))
 def s_hook(t,d):
-    c=sc(S1,mix((1280,740,2540),(1450,600,1750),eo(t/1.1)*.55+.45*cl(t/d)));im=c.im(S1)
+    c=sc(S1,mix((1280,740,2540),(1500,590,1480),eo(t/1.1)*.5+.5*cl(t/max(d,1))));im=c.im(S1)
     if t>1.2:im=cars(im,c,[.12+.115*(t-1.2)-.055*j for j in range(5)])
     return sfin(im).out()
 def dimo(im,c,p,k):
