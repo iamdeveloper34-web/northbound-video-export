@@ -36,7 +36,7 @@ for k,l in used.items():
     if len(l)>2:err.append(('uses',k,l))
     for a,b in zip(l,l[1:]):
         if b[0]-a[0]<25:err.append(('close',k,a,b))
-SEC=[(88.0,'1 · FYODOR'),(272.3,'2 · NAZAR'),(390.35,'3 · THE DNA TEST'),(451.5,'4 · THE RETURN'),(531.2,'5 · THE PAPER MACHINE'),(782.45,'6 · WHAT WE KNOW'),(873.2,'7 · WHO IS IN THE GRAVE?'),(961.65,'8 · WHAT TO WATCH')]
+SEC=[(88.0,'1 · FYODOR'),(274.5,'2 · NAZAR'),(390.35,'3 · THE DNA TEST'),(451.5,'4 · THE RETURN'),(531.2,'5 · THE PAPER MACHINE'),(782.45,'6 · WHAT WE KNOW'),(873.2,'7 · WHO IS IN THE GRAVE?'),(961.65,'8 · WHAT TO WATCH')]
 def secT(g,s_,t,d=4.6):
     q=min(cl(t/.25),1-cl((t-d+.6)/.5));p=eo(t/.45)
     if q<=0:return
@@ -53,7 +53,7 @@ SP={'ph':(['xa1','xa2'],'FYODOR LYUBAEV, PRISONER OF WAR',[(0,'“I don’t exis
     'cry':(['xd1'],None,[(0,'“I’d like to see who cried the most.”')],'Podrobytsi · Mar 2026'),
     'rise':(['xe1','xe2'],None,[(0,'“To rise from the dead…”'),(1.7,'“Interesting. I’ve never tried it.”')],'Recorded in captivity · Project “I Want to Find”, Ukraine · Jan 2026 · Face blurred')}
 def P_(a,b,s_):return (o(a),o(b),s_)
-PL=[P_(210.6,216.3,'WOULD YOU OPEN IT? YES OR NO'),P_(221.7,226.3,'SUBSCRIBE TO TERRAFILE'),P_(953.1,955.9,'251 BODIES TO UKRAINE'),P_(956.1,958.3,'22 BODIES TO RUSSIA'),P_(894.5,897.0,'UKRAINE’S ACCOUNT'),(o(1044.2),END,'SUBSCRIBE TO TERRAFILE')]
+PL=[P_(210.6,216.3,'WOULD YOU OPEN IT? YES OR NO'),P_(221.7,226.3,'SUBSCRIBE TO TERRAFILE'),P_(953.1,955.9,'251 BODIES TO UKRAINE'),P_(956.1,958.3,'22 BODIES TO RUSSIA'),P_(894.5,897.0,'UKRAINE’S ACCOUNT'),P_(1000.9,1011.0,'HOME SINCE 5 FEBRUARY 2026'),(o(1044.2),END,'SUBSCRIBE TO TERRAFILE')]
 # ------------ Terrafile clip look: soft film grade and a light vignette, nothing else -------------
 _x=np.arange(256)/255.
 LUTG=np.stack([np.clip(((_x-.5)*1.06+.5-.006)+c_*(_x*(1-_x)*4),0,1)*255 for c_ in(.014,0,.008)],1).astype(np.uint8).reshape(1,256,3)

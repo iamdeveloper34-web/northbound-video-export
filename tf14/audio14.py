@@ -28,5 +28,5 @@ for a,b,_ in N.VM['clips'].values():
 e=int(1.2*SR);mus[-e:]*=np.linspace(1,0,e)[:,None]
 tot=vo+mus+fx*.55;wavfile.write(W+'mix.wav',SR,(np.clip(tot,-1,1)*32767).astype(np.int16))
 o1=subprocess.run(['ffmpeg','-nostdin','-i',W+'mix.wav','-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr;I=float(re.findall(r'I:\s+(-?[\d.]+) LUFS',o1)[-1])
-subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',W+'mix.wav','-af',f'volume={-14.5-I:.2f}dB,alimiter=limit=0.84:attack=3:release=60:level=0','-c:a','aac','-b:a','192k','/dev/shm/f/audio.m4a'],check=True)
-o2=subprocess.run(['ffmpeg','-nostdin','-i','/dev/shm/f/audio.m4a','-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr;print(len(ev),'events',I,re.findall(r'(I:\s+-?[\d.]+ LUFS|Peak:\s+-?[\d.]+ dBFS|LRA:\s+[\d.]+ LU)',o2)[-3:]);os.remove(W+'mix.wav');subprocess.run(['rm','-rf',D])
+subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',W+'mix.wav','-af',f'volume={-14.5-I:.2f}dB,alimiter=limit=0.76:attack=3:release=60:level=0','-c:a','flac','-sample_fmt','s16','/dev/shm/f/audio.flac'],check=True)
+o2=subprocess.run(['ffmpeg','-nostdin','-i','/dev/shm/f/audio.flac','-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr;print(len(ev),'events',I,re.findall(r'(I:\s+-?[\d.]+ LUFS|Peak:\s+-?[\d.]+ dBFS|LRA:\s+[\d.]+ LU)',o2)[-3:]);os.remove(W+'mix.wav');subprocess.run(['rm','-rf',D])
