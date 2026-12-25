@@ -1,0 +1,60 @@
+TF14 - TITLES, THUMBNAIL, PRONUNCIATION, SOURCES
+(Terrafile only)
+
+TITLE (locked by owner, 25 Dec 2026)
+Russia Held His Funeral… While He Was Still Alive
+Thumbnail text: WHO IS IN HIS GRAVE?
+Backup: Russian Families Buried Their Soldiers… Then They Came Back Alive / THEY BURIED HIM
+Picture idea: closed zinc coffin with a Russian flag, a soldier in shadow behind it, no face. No real prisoner's face.
+
+PRONUNCIATION (the script itself has the real spellings)
+Fyodor Lyubaev      FYOH-dor lyoo-BAH-yeff
+Chelyabinsk         chel-YAH-binsk
+Vladivostok         vlah-dee-vah-STOK
+iStories            eye-stories
+Igor Kosimov        EE-gor koh-SEE-moff
+Tyumen              tyoo-MEN
+Nazar Daletskyi     nah-ZAR dah-LET-skee
+Velykyi Doroshiv    veh-LEE-kee doh-ROH-sheev
+Lviv                l'VEEV
+Luhansk             loo-HANSK
+Nataliia            nah-TAH-lee-yah
+Kupiansk            KOOP-yansk
+Kharkiv             HAR-keev
+Mediazona           meh-dee-ah-ZOH-nah
+Andrei Belousov     an-DRAY beh-loh-OO-soff
+Anna Tsivilyova     AH-nah tsee-vee-LYOH-vah
+Dmitry Gainulin     DMEE-tree guy-NOO-lin
+Yeniseysk           yeh-nee-SAYSK
+Volgograd           VOL-goh-grad
+Buryatia            boor-YAH-tee-uh
+Olena Herhel        oh-LEH-nah HER-hel
+
+SOURCES
+Lyubaev: own interview, project I Want to Find   https://www.youtube.com/watch?v=ABxZui-GSt4
+Lyubaev: funeral 14 July 2025, unit              https://militarnyi.com/en/news/russian-soldier-declared-dead-and-buried-while-still-held-in-ukrainian-captivity/
+Dmitry (Vladivostok); 7 court cases; Volgograd, Omsk, Buryatia; Herhel   https://theins.press/en/news/301052
+Dmitry: second report                            https://novayagazeta.eu/articles/2026/12/24/vo-vladivostoke-pokhoronili-mobilizovannogo-priznannogo-pogibshim-po-dnk-ekspertize-pozdnee-on-vernulsia-v-rossiiu-iz-ukrainskogo-plena-news
+Sealed coffins, lawyer, 64 names                 https://meduza.io/en/feature/2024/08/06/buried-alive
+Kosimov                                          https://theins.ru/news/276555   https://cheltoday.ru/articles/proisshestviya/v-chelyabinskoy-oblasti-pereputali-tela-pogibshikh-na-svo-voennosluzhashchikh/
+Nazar: his own words                             https://www.youtube.com/watch?v=FVyiJZDw20A
+Nazar: DNA, convoy, daughter's test              https://censor.net/en/resonance/3600964/identification-of-the-deceased-by-dna-nazar-daletskyi
+Nazar: 99.99987%, exhumation                     https://www.youtube.com/watch?v=dKA29EtUBSw   https://mezha.net/eng/bukvy/exhumation-in-lviv-raises-questions-about-soldier-nazar-daletsky-s-identity/
+Nazar: mother, own grave                         https://www.thestar.com.my/news/focus/2026/04/17/the-soldier-who-came-back-from-the-dead
+Nazar: May 2023 burial, birthday                 https://nashaniva.com/en/387759
+Investigation found no violations                https://112.ua/en/mvs-pidtverdilo-pomilkovu-ekspertizu-pro-smert-bijca-so-vidomo-pisla-povernenna-z-polonu-161390
+90,000 claims, 2,500 a week                      https://en.zona.media/article/2025/12/05/mia
+Belousov, "every second"                         https://en.zona.media/article/2025/12/17/mod
+Cases removed in 50 regions                      https://en.zona.media/article/2025/12/30/war_2025
+48,000 relatives                                 https://novayagazeta.eu/en/articles/2024/12/04/russian-authorities-received-48000-requests-for-dna-tests-to-search-for-missing-soldiers-en-news
+Gainulin: interview and call                     https://www.youtube.com/watch?v=ATx_gAR7Zf8
+24 Dec exchange of bodies, 251 and 22            https://www.themoscowtimes.com/2026/12/24/russia-returns-bodies-of-251-to-ukraine-in-exchange-deal-a812611
+
+NOTES
+- Dmitry of Vladivostok: first name only, as most outlets do.
+- Gainulin's capture date differs by source (1 Oct or 1 Nov 2025), so the script says "that autumn".
+- The Insider says all 64 men had been buried. iStories, the original source, says dead or missing. The script uses iStories.
+- Prisoners' faces blurred unless the owner decides otherwise.
+
+CHECK AGAIN ON UPLOAD DAY
+- Has Lyubaev been exchanged? Has the Vladivostok grave been opened? Has Nazar's unknown man been named?
