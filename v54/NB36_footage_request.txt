@@ -1,0 +1,87 @@
+NB36 - FOOTAGE FILE
+Script: Finland shoots down a likely Russian cruise missile (23 December 2026), minute by minute
+Video length: ~10-11 min
+Drive folder name: NB36 (keep it "Anyone with the link")
+
+RULES
+- REAL FOOTAGE FIRST. The first 4 minutes need a new real clip about every 20 seconds.
+- There may be no video of the shot itself. If you find one, check that it is really 23 December 2026. Do NOT send an old Hornet video as "the interception".
+- No logos, burned-in subtitles, ads or watermarks if a clean version exists. No TV-news footage. Find the original uploader.
+- DIFFERENT shots please, not many cuts of the same place.
+- No AI maps, no AI satellite images, no AI video. AI is ONLY for the PNG list and the thumbnail.
+- Nothing from the TerraFile folders (TF12 used Finnish jets too: do not reuse those clips).
+- Add a small txt: file name -> post link + date. Mark ARCHIVE clips.
+
+----------------------------------------
+ORIGINAL-AUDIO CLIPS (the person speaks)
+Clean clip WITH original sound, 1-2 s extra before and after. I add the English subtitle.
+----------------------------------------
+CLIP1  Alexander Stubb, press conference 25 Dec 2026 - "highly likely a Russian Kh-101 cruise missile and it contained explosives" (president's office / Finnish government channel; English part if he says it in English)
+CLIP2  Major General Timo Herranen, 25 Dec 2026 - the missile flew in a completely straight line / shot down without being seen (Finnish government or Defence Forces channel)
+CLIP3  Dmitry Peskov, 24 Dec 2026 - the object "could have come from anywhere" (no TV logo)
+CLIP4  Alexander Stubb, 25 Dec 2026 - "the risk of unintended escalation is real"
+CLIP5  Mark Rutte on Finland, 25-26 Dec 2026 - only if he says it on video; a written post is not needed
+
+----------------------------------------
+REAL EXACT-MOMENT FOOTAGE (most important)
+----------------------------------------
+r1  Photo or video taken by the Finnish fighter pilot: smoke and fire in the forest, 23 Dec 2026 (Finnish Air Force / Ilmavoimat). THIS OPENS THE VIDEO.
+r2  Wreckage and crash site from the air, 24 Dec 2026 (Finnish Border Guard / Rajavartiolaitos) - all photos and videos
+r3  Phone videos from residents near Pyhajarvi, Pihtipudas, Haapajarvi: sound of jets, bang, smoke - as many as you can
+r4  Police, Border Guard and army at the site, roadblocks, 23-25 Dec 2026 - 4-5 clips
+r5  The controlled explosion on 25 Dec 2026, or the team before it - 1-2 clips
+r6  Press conference on 25 Dec 2026: Stubb, Orpo, Herranen, Hassinen, Hakkanen - 4 different shots
+r7  Leningrad region missile alert on 23 Dec 2026: phone screen, sirens, or local video - 2 clips
+r8  Christmas Day evening: Finnish jets over Turku or Tampere, 25 Dec 2026, phone video - 2 clips
+r9  Russian ambassador / Finnish foreign ministry, 25 Dec 2026 - 1-2 clips
+r10 Poland, 20 Nov 2026: crash sites at Nowy Lipowiec, Rudnik nad Sanem, Molodycz - 3 clips or photos (new angles)
+
+----------------------------------------
+OTHER B-ROLL (mark ARCHIVE + year)
+----------------------------------------
+o1  Finnish F/A-18 Hornets: take-off in winter, cockpit view, flying in and above cloud (Ilmavoimat) - 10 different clips
+o2  AMRAAM missile launch from a Hornet (US Navy / USAF, public domain) - 3 clips
+o3  Kh-101 launch from Tu-95 or Tu-160 (Russian MoD) - 4 clips
+o4  Kh-101 in flight filmed from the ground in Ukraine - 3 clips
+o5  Finnish radar station or air operations room - 3 clips
+o6  St Petersburg control tower or airport, exterior - 2 clips
+o7  Lake Ladoga in winter, drone view - 2 clips
+o8  Parikkala: border, road, forest in winter - 2-3 clips
+o9  Haapajarvi town in winter - 2 clips (NOT the inside of the military depot)
+o10 Finnish winter forest from the air, small villages, houses with lights - 5 clips
+o11 Swedish Gripens on NATO duty in Poland, 2026 - 2-3 clips
+o12 Kremlin exterior; Stubb, Store and Putin separately, 2026 - 1-2 clips each
+o13 Porvoo and the Gulf of Finland, winter - 2 clips
+o14 Finnish border guard helicopter and patrol boat - 2 clips
+o15 NATO headquarters exterior - 1 clip
+
+----------------------------------------
+SATELLITE IMAGES
+----------------------------------------
+s1  Clear satellite image of the forest area near Havukkamaki / Pyhajarvi, if one exists after 23 Dec 2026 - with the provider's name and date
+
+----------------------------------------
+AI PNG LIST (for the maps - I do the animation). Folder: NB36/PNG
+----------------------------------------
+BASE PROMPT (change only the part in brackets)
+"Photorealistic [OBJECT], seen exactly from directly above (top-down orthographic view), front pointing up, whole object visible and centred, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no logos, no watermark, ultra sharp, 4:5 portrait, at least 2000 px high."
+
+p1  p1_kh101    [Russian Kh-101 air-launched cruise missile in flight, slim light grey body, two straight wings, small engine hanging below the rear, tail fins]  <- used in the whole video
+p2  p2_hornet   [Finnish F/A-18C Hornet fighter jet, plain light grey, twin tails]
+p3  p3_amraam   [AIM-120 AMRAAM air-to-air missile, white, four fins]
+p4  p4_tu95     [Tu-95MS bomber, silver-grey, four propeller engines, swept wings]
+p5  p5_gripen   [JAS 39 Gripen fighter jet, light grey, delta wing with canards]
+
+For p1 and p2, also make ONE side view: use the same prompt, but replace "seen exactly from directly above (top-down orthographic view), front pointing up" with "seen from the side at eye level".
+Please check: no flags, no letters, correct number of engines.
+
+----------------------------------------
+THUMBNAIL (AI background, no text inside the image, no real person's face)
+----------------------------------------
+1) Seen from behind a grey fighter jet in thick winter cloud: the dark shape of a cruise missile ahead, a snowy forest showing through a gap below. No explosion.
+2) A grey cruise missile flying low over a dark snowy Finnish forest, two fighter jets behind it, cold morning light. No explosion.
+
+UPLOAD: "Altered or synthetic content" = Yes.
+Description line: "Missile and aircraft images on the maps are AI-made illustrations. Routes are approximate."
+
+NOT FOUND list: write which CLIP and r-numbers had little or no real footage.
